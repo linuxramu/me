@@ -3772,3 +3772,624 @@ section {
     transform: translateY(0);
   }
 }
+
+or: var(--heading-color);
+  margin-bottom: 10px;
+}
+
+.timeline-content p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #666;
+  margin-bottom: 12px;
+}
+
+.timeline-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.highlight-item .timeline-content {
+  background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%);
+  border-left-color: #764ba2;
+  border-left-width: 6px;
+}
+
+.highlight-item:nth-child(even) .timeline-content {
+  border-right-color: #764ba2;
+  border-right-width: 6px;
+}
+
+.timeline-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.highlight-badge {
+  padding: 4px 10px;
+  background: white;
+  border-radius: 15px;
+  font-size: 11px;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.current-item .timeline-content {
+  background: linear-gradient(135deg, #fff5e6 0%, #ffe6cc 100%);
+  border-left-color: #ff9800;
+}
+
+.current-item:nth-child(even) .timeline-content {
+  border-right-color: #ff9800;
+}
+
+.current-badge {
+  background: linear-gradient(135deg, #ff9800 0%, #ff6f00 100%);
+  animation: currentPulse 2s ease-in-out infinite;
+}
+
+@keyframes currentPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Journey Stats */
+.journey-stats .stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border-top: 4px solid #667eea;
+}
+
+.journey-stats .stat-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2);
+}
+
+.journey-stats .stat-icon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.journey-stats .stat-number {
+  font-size: 32px;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 5px;
+}
+
+.journey-stats .stat-label {
+  font-size: 14px;
+  color: #666;
+  font-weight: 500;
+}
+
+/* Mobile Responsive Styles for Journey */
+@media (max-width: 991px) {
+  .journey-map {
+    height: 250px;
+  }
+  
+  .marker-label {
+    font-size: 10px;
+    padding: 4px 8px;
+  }
+  
+  .marker-dot {
+    width: 15px;
+    height: 15px;
+  }
+  
+  .journey-timeline::before {
+    left: 30px;
+  }
+  
+  .timeline-item {
+    flex-direction: row !important;
+    padding-left: 70px;
+  }
+  
+  .timeline-item:nth-child(even) {
+    flex-direction: row !important;
+  }
+  
+  .timeline-marker {
+    left: 30px;
+    transform: translateX(-50%);
+  }
+  
+  .marker-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+  
+  .timeline-content {
+    width: 100% !important;
+    margin: 0 !important;
+    border-left: 4px solid #667eea !important;
+    border-right: none !important;
+  }
+  
+  .timeline-item:nth-child(even) .timeline-content {
+    border-left: 4px solid #667eea !important;
+    border-right: none !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .journey-map {
+    height: 200px;
+  }
+  
+  .timeline-content {
+    padding: 20px;
+  }
+  
+  .timeline-content h4 {
+    font-size: 18px;
+  }
+  
+  .timeline-content p {
+    font-size: 13px;
+  }
+  
+  .journey-stats .stat-card {
+    padding: 20px;
+  }
+  
+  .journey-stats .stat-number {
+    font-size: 28px;
+  }
+}
+
+/* About Section Timeline Fix */
+.about .journey-timeline .timeline-item .description p {
+  margin-top: 8px;
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+/* Mobile Responsive Improvements */
+@media (max-width: 991px) {
+  /* Hero Section */
+  .hero {
+    padding: 80px 0 60px;
+    min-height: auto;
+  }
+  
+  .hero .hero-content {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .hero .hero-image {
+    padding: 40px 20px;
+  }
+  
+  .hero .floating-card {
+    display: none;
+  }
+  
+  /* About Section */
+  .about .skills-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  /* Skills Section */
+  .skills .skills-grid .row {
+    margin: 0;
+  }
+  
+  .skills .skills-grid .col-md-6 {
+    padding: 0 0 20px 0;
+  }
+  
+  /* Resume Section */
+  .resume .experience-card {
+    padding: 1.5rem !important;
+  }
+  
+  .resume .experience-card .card-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .resume .experience-card .duration {
+    align-self: flex-start;
+  }
+  
+  /* Portfolio Section */
+  .portfolio .portfolio-filters {
+    gap: 8px;
+    margin-bottom: 30px;
+  }
+  
+  .portfolio .portfolio-filters li {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+  
+  /* Flute & Charity Sections */
+  #flute .col-lg-6,
+  #charity .col-lg-6 {
+    margin-bottom: 30px;
+  }
+  
+  #flute .ratio,
+  #charity .card {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Global Typography */
+  h1 {
+    font-size: 2rem !important;
+  }
+  
+  h2 {
+    font-size: 1.75rem !important;
+  }
+  
+  h3 {
+    font-size: 1.5rem !important;
+  }
+  
+  /* Section Padding */
+  section,
+  .section {
+    padding: 40px 0;
+  }
+  
+  .section-title {
+    padding-bottom: 40px;
+  }
+  
+  .section-title h2 {
+    font-size: 28px;
+  }
+  
+  .section-title p {
+    font-size: 14px;
+  }
+  
+  /* Hero Section */
+  .hero .hero-title {
+    font-size: 2rem !important;
+  }
+  
+  .hero .lead {
+    font-size: 1rem;
+  }
+  
+  .hero .hero-stats {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .hero .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .hero .hero-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+  
+  /* About Section */
+  .about .intro h2 {
+    font-size: 1.75rem !important;
+  }
+  
+  .about .skills-grid .skill-item {
+    padding: 15px;
+  }
+  
+  .about .skills-grid .skill-item .skill-icon {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .about .skills-grid .skill-item .skill-icon i {
+    font-size: 20px;
+  }
+  
+  .about .skills-grid .skill-item h4 {
+    font-size: 16px;
+  }
+  
+  .about .skills-grid .skill-item p {
+    font-size: 13px;
+  }
+  
+  /* Skills Section */
+  .skills .skills-summary {
+    margin-top: 30px;
+  }
+  
+  .skills .skills-summary h3 {
+    font-size: 20px;
+  }
+  
+  .skills .skills-summary p {
+    font-size: 14px;
+  }
+  
+  /* Resume Section */
+  .resume .section-header h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  .resume .experience-card .card-header .role-info h3 {
+    font-size: 1.1rem;
+  }
+  
+  .resume .experience-card .card-header .role-info h4 {
+    font-size: 0.95rem;
+  }
+  
+  .resume .experience-card .card-body p {
+    font-size: 0.9rem;
+  }
+  
+  .resume .experience-card .card-body .achievements li {
+    font-size: 0.85rem;
+  }
+  
+  /* Portfolio Section */
+  .portfolio .portfolio-entry .entry-content .entry-title {
+    font-size: 1rem;
+  }
+  
+  .portfolio .portfolio-entry .entry-content p {
+    font-size: 0.85rem;
+  }
+  
+  /* Contact Section */
+  .contact .info-box,
+  .contact .contact-form {
+    padding: 2rem 1.5rem;
+  }
+  
+  .contact .info-box h3,
+  .contact .contact-form h3 {
+    font-size: 1.5rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  /* Extra Small Devices */
+  .container {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+  
+  /* Hero Section */
+  .hero {
+    padding: 60px 0 40px;
+  }
+  
+  .hero .hero-title {
+    font-size: 1.75rem !important;
+  }
+  
+  .hero .hero-stats .stat-item .purecounter {
+    font-size: 1.5rem;
+  }
+  
+  .hero .hero-stats .stat-item .stat-label {
+    font-size: 0.8rem;
+  }
+  
+  /* About Section */
+  .about .intro h2 {
+    font-size: 1.5rem !important;
+  }
+  
+  .about .journey-timeline .timeline-item {
+    padding: 12px;
+  }
+  
+  .about .journey-timeline .timeline-item .year {
+    font-size: 16px;
+    min-width: 70px;
+  }
+  
+  .about .journey-timeline .timeline-item .description {
+    font-size: 14px;
+  }
+  
+  /* Skills Section */
+  .skills .skills-grid .skill-card {
+    padding: 20px 15px;
+  }
+  
+  .skills .skills-grid .skill-card .skill-header h3 {
+    font-size: 16px;
+  }
+  
+  .skills .skills-grid .skill-card .skill-item .skill-info .skill-name {
+    font-size: 13px;
+  }
+  
+  .skills .skills-grid .skill-card .skill-item .skill-info .skill-percentage {
+    font-size: 12px;
+  }
+  
+  /* Resume Section */
+  .resume .experience-card {
+    padding: 1.2rem !important;
+  }
+  
+  .resume .experience-card .card-header .role-info h3 {
+    font-size: 1rem;
+  }
+  
+  .resume .experience-card .card-header .role-info h4 {
+    font-size: 0.9rem;
+  }
+  
+  .resume .experience-card .card-header .duration {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.6rem;
+  }
+  
+  /* Portfolio Section */
+  .portfolio .portfolio-filters li {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+  
+  .portfolio .portfolio-entry .entry-image {
+    min-height: 180px !important;
+  }
+  
+  /* Flute Section */
+  #flute h3 {
+    font-size: 1.5rem !important;
+  }
+  
+  #flute h4 {
+    font-size: 1.2rem !important;
+  }
+  
+  #flute .lead {
+    font-size: 1rem;
+  }
+  
+  #flute .card-body {
+    padding: 1rem;
+  }
+  
+  /* Charity Section */
+  #charity h3 {
+    font-size: 1.5rem !important;
+  }
+  
+  #charity h4 {
+    font-size: 1.2rem !important;
+  }
+  
+  #charity .card-body {
+    padding: 1.5rem 1rem !important;
+  }
+  
+  #charity .btn {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .navbar,
+  .scroll-top,
+  .hero .hero-actions,
+  .hero .social-links,
+  .portfolio-filters,
+  #contact {
+    display: none !important;
+  }
+  
+  body {
+    font-size: 12pt;
+  }
+  
+  section {
+    page-break-inside: avoid;
+  }
+  
+  .experience-card,
+  .timeline-item {
+    page-break-inside: avoid;
+  }
+}
+
+/* Accessibility Improvements */
+.skip-to-content {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--accent-color);
+  color: white;
+  padding: 8px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-to-content:focus {
+  top: 0;
+}
+
+/* Focus Styles */
+a:focus,
+button:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  :root {
+    --accent-color: #0000ff;
+    --heading-color: #000000;
+    --default-color: #000000;
+  }
+  
+  .btn,
+  .badge,
+  .card {
+    border: 2px solid #000000;
+  }
+}
+
+/* Dark Mode Support (Optional) */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background-color: #1a1a1a;
+    --default-color: #e0e0e0;
+    --heading-color: #ffffff;
+    --surface-color: #2a2a2a;
+  }
+  
+  .hero::before {
+    opacity: 0.15;
+  }
+  
+  .card,
+  .skill-card,
+  .experience-card {
+    background: var(--surface-color);
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+}
