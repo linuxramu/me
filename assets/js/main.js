@@ -241,3 +241,64 @@
   document.addEventListener('scroll', navmenuScrollspy);
 
 })();
+
+
+/**
+ * Contact Form Handler
+ */
+document.addEventListener('DOMContentLoaded', function() {
+  const contactForm = document.getElementById('contactForm');
+  
+  if (contactForm) {
+    contactForm.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      const formData = new FormData(contactForm);
+      const loadingDiv = contactForm.querySelector('.loading');
+      const errorDiv = contactForm.querySelector('.error-message');
+      const successDiv = contactForm.querySelector('.sent-message');
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      
+      // Show loading
+      loadingDiv.style.display = 'block';
+      errorDiv.style.display = 'none';
+      successDiv.style.display = 'none';
+      submitBtn.disabled = true;
+      
+      try {
+        const response = await fetch(contactForm.action, {
+          method: 'POST',
+          body: formData,
+          headers: {
+            'Accept': 'application/json'
+          }
+        });
+        
+        const result = await response.json();
+        
+        loadingDiv.style.display = 'none';
+        
+        if (response.ok && result.success) {
+          // Success
+          successDiv.style.display = 'block';
+          contactForm.reset();
+          
+          // Hide success message after 5 seconds
+          setTimeout(() => {
+            successDiv.style.display = 'none';
+          }, 5000);
+        } else {
+          // Error
+          errorDiv.textContent = result.message || 'Something went wrong. Please try again or email directly at ramuoncloud@gmail.com';
+          errorDiv.style.display = 'block';
+        }
+      } catch (error) {
+        loadingDiv.style.display = 'none';
+        errorDiv.textContent = 'Network error. Please try again or email directly at ramuoncloud@gmail.com';
+        errorDiv.style.display = 'block';
+      } finally {
+        submitBtn.disabled = false;
+      }
+    });
+  }
+});

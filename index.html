@@ -1731,7 +1731,17 @@
               <h3>Send a Message</h3>
               <p>Interested in discussing leadership opportunities, consulting engagements, or speaking opportunities? Let's connect.</p>
 
-              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <form action="https://api.web3forms.com/submit" method="POST" id="contactForm" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+                <!-- Web3Forms Access Key - Get yours at https://web3forms.com -->
+                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                
+                <!-- Email Configuration -->
+                <input type="hidden" name="subject" value="New Contact Form Submission from Portfolio">
+                <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                
+                <!-- Redirect after submission (optional) -->
+                <input type="hidden" name="redirect" value="https://linuxramu.github.io/me/#contact">
+                
                 <div class="row gy-4">
                   <div class="col-md-6">
                     <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
@@ -1749,10 +1759,13 @@
                     <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
                   </div>
 
+                  <!-- Honeypot Spam Protection -->
+                  <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
                   <div class="col-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Thank you! I'll get back to you soon.</div>
+                    <div class="loading" style="display: none;">Sending...</div>
+                    <div class="error-message" style="display: none;"></div>
+                    <div class="sent-message" style="display: none;">Thank you! I'll get back to you soon.</div>
                     <button type="submit" class="btn">Send Message</button>
                   </div>
                 </div>
