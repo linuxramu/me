@@ -1,0 +1,21 @@
+# Redirects and rewrites
+
+# Redirect root to index.html
+/  /index.html  200
+
+# Clean URLs - remove .html extension
+/about  /index.html#about  200
+/skills  /index.html#skills  200
+/resume  /index.html#resume  200
+/portfolio  /index.html#portfolio  200
+/contact  /index.html#contact  200
+/journey  /index.html#journey  200
+/flute  /index.html#flute  200
+/charity  /index.html#charity  200
+
+# Resume shortcuts
+/resume/full  /resumes/full-resume.html  200
+/resume/single  /resumes/single-page-resume.html  200
+
+# 404 fallback
+/*  /index.html  404

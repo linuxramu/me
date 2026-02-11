@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramu Gurrapu - Full Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 11pt;
+            line-height: 1.5;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20mm;
+            background: white;
+        }
+        
+        .download-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #065cc2;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(6, 92, 194, 0.3);
+            z-index: 1000;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .download-button:hover {
+            background: #0449a0;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(6, 92, 194, 0.4);
+        }
+        
+        .download-button svg {
+            width: 20px;
+            height: 20px;
+        }
+        
+        @media print {
+            .download-button {
+                display: none;
+            }
+        }
+        
+        .header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 4px solid #065cc2;
+        }
+        
+        .profile-pic {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-right: 25px;
+            object-fit: cover;
+            border: 4px solid #065cc2;
+        }
+        
+        .header-content {
+            flex: 1;
+        }
+        
+        h1 {
+            font-size: 28pt;
+            color: #065cc2;
+            margin-bottom: 8px;
+        }
+        
+        .title {
+            font-size: 14pt;
+            color: #666;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            font-size: 10pt;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        .contact-info div {
+            margin-bottom: 3px;
+        }
+        
+        .contact-info a {
+            color: #065cc2;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        .certifications {
+            background: #f0f7ff;
+            padding: 12px 15px;
+            margin: 15px 0;
+            border-left: 5px solid #065cc2;
+            font-size: 10pt;
+        }
+        
+        h2 {
+            font-size: 16pt;
+            color: #065cc2;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            padding-bottom: 5px;
+            border-bottom: 3px solid #065cc2;
+        }
+        
+        h3 {
+            font-size: 13pt;
+            color: #065cc2;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        
+        .summary {
+            font-size: 11pt;
+            text-align: justify;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .skills-section {
+            margin-bottom: 20px;
+        }
+        
+        .skill-category {
+            margin-bottom: 12px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-left: 4px solid #065cc2;
+        }
+        
+        .skill-category strong {
+            color: #065cc2;
+            font-size: 11pt;
+        }
+        
+        .experience-item {
+            margin-bottom: 20px;
+            page-break-inside: avoid;
+        }
+        
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 8px;
+            background: #f0f7ff;
+            padding: 10px;
+            border-left: 4px solid #065cc2;
+        }
+        
+        .job-title {
+            font-weight: bold;
+            font-size: 12pt;
+            color: #065cc2;
+        }
+        
+        .company {
+            font-size: 11pt;
+            color: #555;
+            margin-top: 2px;
+        }
+        
+        .duration {
+            font-size: 10pt;
+            color: #888;
+            font-style: italic;
+            white-space: nowrap;
+        }
+        
+        .project-name {
+            font-weight: bold;
+            color: #333;
+            margin-top: 5px;
+            font-size: 10.5pt;
+        }
+        
+        .experience-item ul {
+            margin-left: 25px;
+            margin-top: 8px;
+        }
+        
+        .experience-item li {
+            font-size: 10.5pt;
+            margin-bottom: 5px;
+            line-height: 1.5;
+        }
+        
+        .education-item {
+            margin-bottom: 12px;
+            padding: 10px;
+            background: #f8f9fa;
+            border-left: 4px solid #065cc2;
+        }
+        
+        .degree {
+            font-weight: bold;
+            font-size: 11pt;
+            color: #065cc2;
+        }
+        
+        .institution {
+            font-size: 10pt;
+            color: #666;
+            margin-top: 3px;
+        }
+        
+        .page-break {
+            page-break-before: always;
+        }
+        
+        @media print {
+            body {
+                padding: 15mm;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="#" class="download-button" onclick="window.print(); return false;">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+        </svg>
+        Download as PDF
+    </a>
+    <div class="header">
+        <img src="../assets/img/profile/photo.jpg" alt="Ramu Gurrapu" class="profile-pic">
+        <div class="header-content">
+            <h1>Ramu Gurrapu</h1>
+            <div class="title">Azure/AWS/GCP DevOps & Data Engineer | Cloud Strategy Leader</div>
+            <div class="contact-info">
+                <div>📧 Email: <a href="mailto:ramuoncloud@gmail.com">ramuoncloud@gmail.com</a></div>
+                <div>📱 UK: <a href="tel:+447778642927">+44 777 864 2927</a> | India: <a href="tel:+919299991020">+91 9299991020</a></div>
+                <div>🔗 LinkedIn: <a href="https://linkedin.com/in/ramugurrapu" target="_blank">linkedin.com/in/ramugurrapu</a></div>
+                <div>💻 GitHub: <a href="https://github.com/linuxramu" target="_blank">github.com/linuxramu</a> | <a href="https://github.com/techslateramu" target="_blank">github.com/techslateramu</a></div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="certifications">
+        <strong>Professional Certifications:</strong><br>
+        • Microsoft Certified: Azure Administrator (AZ-104)<br>
+        • Microsoft Certified: Azure Fundamentals (AZ-900)<br>
+        • HashiCorp Certified: Terraform Associate
+    </div>
+    
+    <h2>Professional Summary</h2>
+    <div class="summary">
+        Accomplished technology leader with 23+ years of extensive experience in the IT industry, including 8+ years as a DevOps Engineer working with Microsoft Azure, AWS, GCP, and 4+ years as a dedicated Data Engineer. Proven expertise in multi-cloud architecture, DevOps automation, Infrastructure as Code, container orchestration, and data pipeline engineering. Founder & CEO of TechSlate Limited, an EdTech platform that has successfully mentored 100+ students with a 50% job placement success rate. Skilled in leading cross-functional teams, implementing DevSecOps practices, and driving digital transformation across FinTech, Banking, Insurance, Healthcare, Telecom, and Public Sector industries. Strong ability to collaborate with diverse teams and actively participate in Agile ceremonies.
+    </div>
+    
+    <h2>Core Technical Competencies</h2>
+    <div class="skills-section">
+        <div class="skill-category">
+            <strong>Cloud Platforms:</strong> Microsoft Azure (VMs, AKS, Functions, App Service, Storage, Networking, AAD, RBAC, Key Vault), AWS (EC2, Lambda, EKS, ECS, RDS, S3, VPC, IAM), Google Cloud Platform (Compute Engine, GKE, Cloud Storage, Cloud SQL)
+        </div>
+        <div class="skill-category">
+            <strong>Container & Orchestration:</strong> Kubernetes (AKS, EKS, GKE), Docker, Docker Swarm, Helm Charts, Istio, StatefulSets, ConfigMaps, Secrets, HPA
+        </div>
+        <div class="skill-category">
+            <strong>Infrastructure as Code:</strong> Terraform (Multi-Cloud), Ansible, ARM Templates, Bicep, CloudFormation
+        </div>
+        <div class="skill-category">
+            <strong>CI/CD & DevOps:</strong> Jenkins (Declarative Pipelines, Shared Libraries), Azure DevOps (YAML Pipelines, Boards, Repos), GitOps (FluxCD, ArgoCD), Git (GitHub, GitLab, Bitbucket)
+        </div>
+        <div class="skill-category">
+            <strong>Data Engineering:</strong> Azure Databricks, Azure Data Factory, Azure Data Lake, AWS Glue, AWS Redshift, SQL/NoSQL, CosmosDB, DataOps
+        </div>
+        <div class="skill-category">
+            <strong>Programming & Scripting:</strong> Python (Flask, FastAPI), Java, Shell Scripting, PowerShell, Groovy, Go, Ruby
+        </div>
+        <div class="skill-category">
+            <strong>Monitoring & Observability:</strong> ELK Stack (Elasticsearch, Logstash, Kibana), Prometheus, Grafana, Azure Monitor, Application Insights, Nagios
+        </div>
+        <div class="skill-category">
+            <strong>Additional Tools:</strong> SonarQube, Selenium, Nginx, API Management, Service Mesh, Linux Administration, Networking (VNets, Subnets, VPN, Load Balancers)
+        </div>
+    </div>
+    
+    <div class="page-break"></div>
+    
+    <h2>Professional Experience</h2>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Founder & CEO</div>
+                <div class="company">TechSlate Limited</div>
+            </div>
+            <div class="duration">Nov 2021 - Present</div>
+        </div>
+        <div class="project-name">EdTech Leadership & Business Strategy</div>
+        <ul>
+            <li>Founded and built an experiential digital platform to train fresh graduates and job seekers in IT, focusing on cloud technologies, DevOps, and data engineering</li>
+            <li>Personally mentored over 100 students with a 50% job placement success rate in the UK Digital Sector</li>
+            <li>Developed comprehensive curriculum and technical roadmap covering Azure, AWS, GCP, Kubernetes, Terraform, and CI/CD</li>
+            <li>Implemented horizontal and vertical scaling strategies to generate significant revenue and business growth</li>
+            <li>Created AI-driven automated learning platform enabling students to build real-world skills and track progress intelligently</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Lead DevOps Engineer</div>
+                <div class="company">HSBC via Mansion House Consulting, UK</div>
+            </div>
+            <div class="duration">Sep 2023 - Feb 2025</div>
+        </div>
+        <div class="project-name">Financial Planning Platform (FPU)</div>
+        <ul>
+            <li>Led technical design and transformation of the FPU platform, aligning with tactical and strategic business needs</li>
+            <li>Implemented development, DevSecOps, orchestration, and containerization standards for FPU solutions</li>
+            <li>Provided expertise in integration of financial data processing frameworks, ensuring seamless data flow and analytics</li>
+            <li>Automated build, deployment, and monitoring processes using CI/CD tools (Ansible, Jenkins)</li>
+            <li>Wrote shell scripts for file merging and data masking/unmasking; used Python libraries for Avro format conversion</li>
+            <li>Integrated financial planning tools with data platforms for efficient data processing and reporting</li>
+            <li>Leveraged GCP to manage financial data processing, storage, and security</li>
+            <li>Ensured compliance with financial regulations, security protocols, and industry standards</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Lead DevOps Engineer</div>
+                <div class="company">Royal Horticultural Society via Client Server, UK</div>
+            </div>
+            <div class="duration">Aug 2022 - Sep 2023</div>
+        </div>
+        <div class="project-name">Cloud Design & Migration (RHS Grow)</div>
+        <ul>
+            <li>Led GCP to Azure migration, defining and administering landing zones while governing teams throughout the process</li>
+            <li>Used Terraform for Infrastructure as Code (IaC), creating reusable cloud modules with tagging across multiple teams</li>
+            <li>Orchestrated development of scalable data pipelines using Python and SQL, implementing DataOps methodologies</li>
+            <li>Developed CI/CD pipelines for .NET Core applications and created AKS clusters using Terraform</li>
+            <li>Deployed workloads (deployments, services, ingress) through Azure Pipelines</li>
+            <li>Created and managed API Management services integrating with Function Apps and Web Apps</li>
+            <li>Enabled external applications (mobile apps) to connect via B2C tenants</li>
+            <li>Configured VNets, subnets, delegations, route tables, and NSGs aligned with application needs</li>
+            <li>Set up comprehensive monitoring through Azure Application Insights, Container Insights, and Log Analytics</li>
+            <li>Built data pipelines using Azure Data Factory and Azure ML Studio</li>
+        </ul>
+    </div>
+    
+    <div class="page-break"></div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">DevOps Engineer</div>
+                <div class="company">Credit Suisse via Synechron (CitiHub)</div>
+            </div>
+            <div class="duration">Jan 2021 - May 2022</div>
+        </div>
+        <div class="project-name">DBaaS - Database as Service</div>
+        <ul>
+            <li>Utilized Terraform for provisioning infrastructure across multiple clouds (Azure, AWS, GCP) for database management</li>
+            <li>Packaged Database-as-a-Service (DBaaS) solutions with built-in capabilities, guardrails, policies, and governance</li>
+            <li>Developed Azure DevOps pipelines to automate deployments and infrastructure management</li>
+            <li>Created and maintained Terraform modules applying best practices for reusability and governance</li>
+            <li>Packaged databases into products and added them to service catalog for streamlined delivery</li>
+            <li>Hands-on experience with AKS including writing manifest files, deployment pipelines, and kubectl operations</li>
+            <li>Participated in technical discussions with development teams for cloud migration readiness assessments</li>
+            <li>Actively participated in architectural discussions and agile ceremonies</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Azure DevOps Engineer</div>
+                <div class="company">EBRD via Cigniti-UK</div>
+            </div>
+            <div class="duration">Apr 2019 - Dec 2021</div>
+        </div>
+        <div class="project-name">Journey to Cloud (J2C/Monarch)</div>
+        <ul>
+            <li>Collaborated as Cloud Engineer within DevOps Scrum Team with Cloud Engineers, DevOps Engineers, and Network Engineers</li>
+            <li>Utilized Terraform for provisioning Azure infrastructure including AKS clusters, VMs, storage, network resources</li>
+            <li>Used Bicep and ARM templates to provision Azure PaaS components efficiently</li>
+            <li>Developed Jenkins pipelines for Angular, Java Spring Boot, and Python applications</li>
+            <li>Created Azure DevOps pipelines for infrastructure deployment including Azure Functions</li>
+            <li>Wrote Dockerfiles for multiple tech stacks ensuring consistent environments</li>
+            <li>Extensive hands-on experience with AKS including manifest files and kubectl operations</li>
+            <li>Developed and maintained Helm charts for Kubernetes deployments</li>
+            <li>Initiated and participated in development of self-service portal for operational efficiency</li>
+            <li>Set up ELK stack with Kibana for centralized logging and monitoring</li>
+            <li>Conducted training sessions for internal teams on Git workflows and DevOps services</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">DevOps Consultant</div>
+                <div class="company">Cigniti-India (Multiple Clients)</div>
+            </div>
+            <div class="duration">Mar 2017 - Mar 2019</div>
+        </div>
+        <div class="project-name">Clients: Fidelis CyberSecurity (US), AeroHive Networks (US), UMUC (US), Teranet (Canada)</div>
+        <ul>
+            <li>Migrated projects from on-premises TFS to Azure DevOps (VSO), ensuring smooth transitions</li>
+            <li>Generated approximately $2M in revenue by winning back clients through rapid Proof of Concepts</li>
+            <li>Automated build and deployment processes, writing and continuously improving pipelines</li>
+            <li>Configured TFS Build Service, setting up build agents and controllers for continuous integration</li>
+            <li>Developed Jenkins pipelines and reviewed Ansible Playbooks for deployment automation</li>
+            <li>Wrote Helm charts and managed AKS deployments for Kubernetes-based applications</li>
+            <li>Designed tailored CI/CD solutions for different customers optimizing deployment workflows</li>
+            <li>Developed Docker-based solutions for deploying multiple applications efficiently</li>
+            <li>Created custom Kibana dashboards and set up ELK stack for monitoring and logging</li>
+            <li>Led regular training sessions for clients on Azure DevOps and Git workflows</li>
+        </ul>
+    </div>
+    
+    <div class="page-break"></div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">DevOps & Technical Delivery Manager</div>
+                <div class="company">UnitedHealth Group (Optum)</div>
+            </div>
+            <div class="duration">Aug 2013 - Mar 2017</div>
+        </div>
+        <div class="project-name">Intelligent Directory - Health Information Exchange</div>
+        <ul>
+            <li>Contributed to development of Health Information Exchange (HIE) platform</li>
+            <li>Designed architecture, conducted code reviews, and set up CI/CD tools</li>
+            <li>Led technical delivery and managed cross-functional teams</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Frontend Developer</div>
+                <div class="company">CSC, India</div>
+            </div>
+            <div class="duration">Dec 2011 - Aug 2013</div>
+        </div>
+        <div class="project-name">Clients: Sylvan, UMUC</div>
+        <ul>
+            <li>Developed responsive frontend interfaces for educational sector clients</li>
+            <li>Ensured cross-browser compatibility and optimized UI performance</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Lead - Automation</div>
+                <div class="company">Rofous, India</div>
+            </div>
+            <div class="duration">Nov 2010 - Dec 2011</div>
+        </div>
+        <div class="project-name">Client: LinkedIn</div>
+        <ul>
+            <li>Led automation testing initiatives for high-traffic social platform features</li>
+            <li>Designed, maintained, and executed automated test scripts to ensure release quality</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">QA Lead</div>
+                <div class="company">Persistent Systems Pvt Ltd, India</div>
+            </div>
+            <div class="duration">Feb 2010 - Oct 2010</div>
+        </div>
+        <div class="project-name">Client: LabVantage</div>
+        <ul>
+            <li>Managed Quality Assurance processes for Laboratory Information Management Systems (LIMS)</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">QA Lead</div>
+                <div class="company">Capgemini, India</div>
+            </div>
+            <div class="duration">Jun 2007 - Jan 2010</div>
+        </div>
+        <div class="project-name">Clients: Morgan Stanley, 21st Century, AIG</div>
+        <ul>
+            <li>Led QA teams for major financial and insurance sector clients</li>
+            <li>Oversaw User Acceptance Testing (UAT) and compliance validation</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Quality Analyst</div>
+                <div class="company">Cadsys India Pvt Limited</div>
+            </div>
+            <div class="duration">Mar 2003 - Jan 2006</div>
+        </div>
+        <div class="project-name">Client: Apex Covantage</div>
+        <ul>
+            <li>Conducted quality analysis and data validation for engineering projects</li>
+            <li>Maintained strict adherence to quality standards and reporting metrics</li>
+        </ul>
+    </div>
+    
+    <h2>Education</h2>
+    <div class="education-item">
+        <div class="degree">Bachelor of Technology (B.Tech) - Information Technology</div>
+        <div class="institution">Jawaharlal Nehru Technological University (JNTU), Hyderabad, India</div>
+    </div>
+    
+    <div class="education-item">
+        <div class="degree">Diploma in Mining Engineering</div>
+        <div class="institution">Hyderabad, India</div>
+    </div>
+    
+    <h2>Key Achievements</h2>
+    <ul>
+        <li>Founded TechSlate Limited, successfully training 100+ students with 50% job placement rate</li>
+        <li>Generated $2M in revenue through rapid POCs and client wins at Cigniti</li>
+        <li>Led successful GCP to Azure migration for Royal Horticultural Society</li>
+        <li>Implemented enterprise-scale DBaaS platform across multiple clouds for Credit Suisse</li>
+        <li>Designed and deployed DevSecOps standards for HSBC's Financial Planning Platform</li>
+    </ul>
+</body>
+</html>

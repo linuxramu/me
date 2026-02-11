@@ -5,10 +5,10 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <title>Ramu Gurrapu - Cloud Strategist & Founder</title>
   
-    <meta name="description" content="Technology Leader & Founder with 23+ years experience in Cloud Strategy, DevOps, Data Engineering, and Platform Architecture. Actively seeking roles in Cloud Strategy Leadership and Enterprise Platform Modernization.">
-    <meta name="keywords" content="Cloud Architecture, DevOps, Azure, AWS, GCP, Data Engineering, Platform Engineering, Cloud Strategy Leadership, Platform Modernization, TechSlate">
+    <meta name="description" content="Technology Leader & Founder with 23+ years experience in Cloud Strategy, DevOps, Data Engineering, and Platform Architecture. Microsoft Certified Azure Administrator (AZ-104) & Azure Fundamentals (AZ-900). HashiCorp Certified Terraform Associate. Actively seeking VP/Director roles in Cloud Strategy Leadership and Enterprise Platform Modernization.">
+    <meta name="keywords" content="Cloud Architecture, DevOps, Azure, AWS, GCP, Data Engineering, Platform Engineering, Cloud Strategy Leadership, Platform Modernization, TechSlate, Kubernetes, Terraform, AKS, EKS, Docker, CI/CD, Jenkins, Azure DevOps">
   
-    <link href="assets/img/favicon3.ico" rel="icon">
+    <link href="assets/img/favicon.png" rel="icon">
     <link href="https://fonts.googleapis.com" rel="preconnect">
     <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Open+Sans:wght@300;400;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -24,57 +24,7 @@
 
 <body class="index-page">
 
-  <script>
-    function validateCode() {
-        const encodedSecret = "MTIzNA=="; 
-        
-        const secret = atob(encodedSecret); 
-        
-        const input = document.getElementById('accessCodeInput').value;
-        const lockScreen = document.getElementById('site-lock');
-        const errorMsg = document.getElementById('error-msg');
 
-        if (input === secret) {
-            // Fade out effect
-            lockScreen.style.opacity = '0';
-            lockScreen.style.transition = 'opacity 0.5s ease';
-            
-            // Remove the lock screen from the page after the fade
-            setTimeout(() => {
-                lockScreen.style.display = 'none';
-            }, 500);
-        } else {
-            // Show error message
-            errorMsg.style.display = 'block';
-            // Shake animation (optional visual feedback)
-            document.getElementById('accessCodeInput').classList.add('is-invalid');
-        }
-    }
-</script>
-
-<div id="site-lock" style="position: fixed; top: 0; left: 0; width: 100%; height: 100vh; background-color: #ffffff; z-index: 99999; display: flex; justify-content: center; align-items: center;">
-  <div class="card shadow-lg p-4" style="max-width: 400px; width: 90%;">
-      <div class="card-body text-center">
-
-          <h3 class="mb-2">
-              <i class="bi bi-lock-fill text-primary"></i> Protected
-          </h3>
-
-
-          <p class="text-muted">Please enter the access code to view this portfolio.</p>
-          
-          <div class="mb-3">
-              <input type="password" id="accessCodeInput" class="form-control text-center" placeholder="Enter Code" onkeydown="if(event.key==='Enter'){validateCode()}">
-          </div>
-          
-          <button onclick="validateCode()" class="btn btn-primary w-100">Unlock</button>
-          
-          <p id="error-msg" class="text-danger mt-2" style="display: none; font-size: 0.9rem;">
-              <i class="bi bi-exclamation-circle me-1"></i> Incorrect code. Try again.
-          </p>
-      </div>
-  </div>
-</div>
 
 
   <nav id="header" class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
@@ -124,12 +74,12 @@
                 </a>
                 <ul class="dropdown-menu" aria-labelledby="downloadsDropdown">
                     <li>
-                        <a class="dropdown-item" href="Full_Resume.pdf" target="_blank">
-                            <i class="bi bi-file-earmark-pdf me-2"></i>Full Resume
+                        <a class="dropdown-item" href="resumes/full-resume.html" target="_blank">
+                            <i class="bi bi-file-earmark-pdf me-2"></i>Full Resume (Multi-Page)
                         </a>
                     </li>
                     <li>
-                        <a class="dropdown-item" href="Single_Page_Resume.pdf" target="_blank">
+                        <a class="dropdown-item" href="resumes/single-page-resume.html" target="_blank">
                             <i class="bi bi-file-earmark-text me-2"></i>Single Page Resume
                         </a>
                     </li>
@@ -143,7 +93,7 @@
             <a href="https://linkedin.com/in/ramugurrapu" class="mx-2 text-dark" target="_blank"><i class="bi bi-linkedin fs-5"></i></a>
             <a href="https://github.com/linuxramu?tab=repositories" class="mx-2 text-dark" target="_blank"><i class="bi bi-github fs-5"></i></a>
             <a href="https://github.com/techslateramu?tab=repositories" class="mx-2 text-dark" target="_blank"><i class="bi bi-github fs-5"></i></a>
-            <a href="tel:+919299991020" class="mx-2 text-dark"><i class="bi bi-telephone fs-5"></i></a>
+            <a href="tel:+447778642927" class="mx-2 text-dark" title="UK Phone"><i class="bi bi-telephone fs-5"></i></a>
         </div>
     
     </div>
@@ -161,7 +111,7 @@
             <div class="content-wrapper">
               <h1 class="hero-title">Technology Leader <span class="typed" data-typed-items="Multi-Cloud Strategist, EdTech Founder, DevOps Excellence, Platform Engineering, Solution Architect"></span></h1>
               <p class="lead">
-                Visionary technology leader with 23+ years driving digital transformation and architecting enterprise cloud, DevOps, and data platforms across Azure, AWS, and GCP. Skilled in delivering large-scale modernization, AI-driven automation, and secure, high-performance cloud solutions across industries including FinTech, Banking, Insurance, eCommerce, Healthcare, Telecom, and Public Sector. As Founder of TechSlate Limited, I provide next-generation cloud training and consulting powered by an AI-driven automated learning platform that enables students to build real-world skills, track progress intelligently, and crack interviews—becoming job-ready with speed and confidence.                            
+                Visionary technology leader with 23+ years driving digital transformation and architecting enterprise cloud, DevOps, and data platforms across Azure, AWS, and GCP. Specialized in delivering large-scale modernization, AI-driven automation, and secure, high-performance cloud solutions across FinTech, Banking, Insurance, eCommerce, Healthcare, Telecom, and Public Sector. Microsoft Certified Azure Administrator (AZ-104) & Azure Fundamentals (AZ-900). HashiCorp Certified Terraform Associate. As Founder of TechSlate Limited, I provide next-generation cloud training and consulting powered by an AI-driven automated learning platform.
               </p>
               <div class="hero-stats" data-aos="fade-up" data-aos-delay="200">
                 <div class="stat-item">
@@ -241,8 +191,9 @@
             <div class="about-content">
               <div class="intro">
                 <h2>Ramu Gurrapu - Cloud Leader & Founder</h2>
-                <p>With over two decades of diverse experience, I bridge the gap between high-level enterprise architecture and hands-on engineering. I specialize in transforming traditional IT operations into modern, cloud-native ecosystems powered by DevOps culture.</p>
-                <p>Beyond my corporate achievements with clients like HSBC and Credit Suisse, I am the <strong>Founder & CEO of TechSlate Limited</strong>. I created an experiential digital platform to train graduates in IT, personally mentoring over 100 students with a 50% job placement success rate, contributing directly to the growth of the UK's digital workforce.</p>
+                <p>With over two decades of diverse experience spanning DevOps, Data Engineering, Cloud Architecture, and Technical Leadership, I bridge the gap between high-level enterprise architecture and hands-on engineering. I specialize in transforming traditional IT operations into modern, cloud-native ecosystems powered by DevOps culture.</p>
+                <p>My journey includes <strong>8+ years as a DevOps Engineer</strong> working with Microsoft Azure, AWS, and GCP, and <strong>4+ years as a dedicated Data Engineer</strong> specializing in designing and optimizing data pipelines using Azure Databricks, Azure Data Lake, Azure Data Factory, AWS Redshift, and AWS Glue.</p>
+                <p>Beyond my corporate achievements with clients like HSBC, Credit Suisse, Royal Horticultural Society, and EBRD, I am the <strong>Founder & CEO of TechSlate Limited</strong>. I created an experiential digital platform to train graduates in IT, personally mentoring over 100 students with a 50% job placement success rate, contributing directly to the growth of the UK's digital workforce.</p>
               </div>
 
               <div class="skills-grid">
@@ -251,21 +202,28 @@
                     <i class="bi bi-cloud-check"></i>
                   </div>
                   <h4>Multi-Cloud Strategist</h4>
-                  <p>Azure, AWS & GCP architecture, migrations, and optimization </p>
+                  <p>8+ years with Azure, AWS & GCP - architecture, migrations, IaaS/PaaS/SaaS, and optimization across hybrid and multi-cloud environments</p>
                 </div>
                 <div class="skill-item" data-aos="zoom-in" data-aos-delay="450">
                   <div class="skill-icon">
                     <i class="bi bi-gear-fill"></i>
                   </div>
-                  <h4>DevOps & Automation</h4>
-                  <p>CI/CD, IaC, Kubernetes, Terraform at enterprise scale </p>
+                  <h4>DevOps & Automation Excellence</h4>
+                  <p>CI/CD pipelines, IaC (Terraform, Bicep, ARM), Kubernetes, Docker, Jenkins, Azure DevOps, GitOps, and enterprise-scale automation</p>
                 </div>
                 <div class="skill-item" data-aos="zoom-in" data-aos-delay="500">
                   <div class="skill-icon">
+                    <i class="bi bi-database-fill"></i>
+                  </div>
+                  <h4>Data Engineering & Analytics</h4>
+                  <p>4+ years designing scalable data pipelines with Databricks, Azure Data Factory, AWS Glue, Redshift, and implementing DataOps methodologies</p>
+                </div>
+                <div class="skill-item" data-aos="zoom-in" data-aos-delay="550">
+                  <div class="skill-icon">
                     <i class="bi bi-people-fill"></i>
                   </div>
-                  <h4>Mentorship & Leadership</h4>
-                  <p>Founder of TechSlate, leading teams and training future talent </p>
+                  <h4>Leadership & Mentorship</h4>
+                  <p>Founder of TechSlate, leading cross-functional teams, Agile ceremonies, and training the next generation of cloud professionals</p>
                 </div>
               </div>
 
@@ -316,6 +274,217 @@
                 </div> -->
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Global Journey Section -->
+    <section id="journey" class="section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Global Journey</h2>
+        <p>23 years of professional growth across continents - from Hyderabad to London and back</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row">
+          <div class="col-lg-12">
+            
+            <!-- Journey Map Visual -->
+            <div class="journey-map mb-5" data-aos="zoom-in" data-aos-delay="200">
+              <div class="map-container">
+                <div class="location-marker india-marker" style="left: 70%; top: 45%;" data-aos="fade-in" data-aos-delay="300">
+                  <div class="marker-dot"></div>
+                  <div class="marker-label">India</div>
+                </div>
+                <div class="location-marker uk-marker" style="left: 48%; top: 25%;" data-aos="fade-in" data-aos-delay="400">
+                  <div class="marker-dot"></div>
+                  <div class="marker-label">London, UK</div>
+                </div>
+                <div class="location-marker us-marker" style="left: 20%; top: 30%;" data-aos="fade-in" data-aos-delay="500">
+                  <div class="marker-dot"></div>
+                  <div class="marker-label">USA & Canada</div>
+                </div>
+                <svg class="connection-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
+                  <path d="M 70 45 Q 60 35, 48 25" stroke="#065cc2" stroke-width="0.3" fill="none" stroke-dasharray="2,2" opacity="0.5"/>
+                  <path d="M 48 25 Q 35 28, 20 30" stroke="#065cc2" stroke-width="0.3" fill="none" stroke-dasharray="2,2" opacity="0.5"/>
+                </svg>
+              </div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="journey-timeline">
+              
+              <!-- 2003-2007: Hyderabad Start -->
+              <div class="timeline-item" data-aos="fade-right" data-aos-delay="300">
+                <div class="timeline-marker">
+                  <div class="marker-icon">🚀</div>
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2003 - 2007</div>
+                  <div class="timeline-location">
+                    <i class="bi bi-geo-alt-fill"></i> Hyderabad, India
+                  </div>
+                  <h4>The Beginning</h4>
+                  <p>Started career as Quality Analyst at Cadsys India, then moved to Capgemini. Worked with major clients like Morgan Stanley, 21st Century, and AIG. Built foundation in quality assurance and testing.</p>
+                  <div class="timeline-badge">Quality Assurance</div>
+                </div>
+              </div>
+
+              <!-- 2007-2009: Pune -->
+              <div class="timeline-item" data-aos="fade-left" data-aos-delay="400">
+                <div class="timeline-marker">
+                  <div class="marker-icon">📈</div>
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2007 - 2009</div>
+                  <div class="timeline-location">
+                    <i class="bi bi-geo-alt-fill"></i> Pune, India
+                  </div>
+                  <h4>Growth & Leadership</h4>
+                  <p>Continued at Capgemini as QA Lead, managing quality assurance for financial and insurance sector clients. Developed leadership skills and technical expertise.</p>
+                  <div class="timeline-badge">QA Leadership</div>
+                </div>
+              </div>
+
+              <!-- 2010-2013: Hyderabad -->
+              <div class="timeline-item" data-aos="fade-right" data-aos-delay="500">
+                <div class="timeline-marker">
+                  <div class="marker-icon">🎯</div>
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2010 - 2013</div>
+                  <div class="timeline-location">
+                    <i class="bi bi-geo-alt-fill"></i> Hyderabad, India
+                  </div>
+                  <h4>Automation & Development</h4>
+                  <p>Transitioned to automation at Rofous (LinkedIn client), then moved to frontend development at CSC. Worked on educational platforms for Sylvan and UMUC. Expanded skillset from QA to development.</p>
+                  <div class="timeline-badge">Automation & Frontend</div>
+                </div>
+              </div>
+
+              <!-- 2013: Bangalore -->
+              <div class="timeline-item" data-aos="fade-left" data-aos-delay="600">
+                <div class="timeline-marker">
+                  <div class="marker-icon">💼</div>
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2013 (Few Months)</div>
+                  <div class="timeline-location">
+                    <i class="bi bi-geo-alt-fill"></i> Bangalore, India
+                  </div>
+                  <h4>Brief Stint</h4>
+                  <p>Short engagement in Bangalore before returning to Hyderabad for a major opportunity with UnitedHealth Group.</p>
+                  <div class="timeline-badge">Transition</div>
+                </div>
+              </div>
+
+              <!-- 2013-2017: Hyderabad - UHG -->
+              <div class="timeline-item" data-aos="fade-right" data-aos-delay="700">
+                <div class="timeline-marker">
+                  <div class="marker-icon">🏥</div>
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2013 - 2017</div>
+                  <div class="timeline-location">
+                    <i class="bi bi-geo-alt-fill"></i> Hyderabad, India
+                  </div>
+                  <h4>DevOps Transformation</h4>
+                  <p>Joined UnitedHealth Group (Optum) as DevOps & Technical Delivery Manager. Led Health Information Exchange project. This marked the beginning of my DevOps journey and cloud expertise.</p>
+                  <div class="timeline-badge">DevOps & Healthcare</div>
+                </div>
+              </div>
+
+              <!-- 2017-2019: Travel & Consulting -->
+              <div class="timeline-item" data-aos="fade-left" data-aos-delay="800">
+                <div class="timeline-marker">
+                  <div class="marker-icon">✈️</div>
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2017 - 2019</div>
+                  <div class="timeline-location">
+                    <i class="bi bi-geo-alt-fill"></i> Hyderabad, India (with extensive travel to USA & Canada)
+                  </div>
+                  <h4>Global Consulting</h4>
+                  <p>DevOps Consultant at Cigniti-India serving international clients: Fidelis CyberSecurity (US), AeroHive Networks (US), UMUC (US), and Teranet (Canada). Extensive travel for client engagements. Generated $2M in revenue through rapid POCs.</p>
+                  <div class="timeline-badge">International Consulting</div>
+                </div>
+              </div>
+
+              <!-- 2019-2026: London -->
+              <div class="timeline-item highlight-item" data-aos="fade-right" data-aos-delay="900">
+                <div class="timeline-marker">
+                  <div class="marker-icon">🇬🇧</div>
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2019 - Jan 2026</div>
+                  <div class="timeline-location">
+                    <i class="bi bi-geo-alt-fill"></i> London, United Kingdom
+                  </div>
+                  <h4>UK Chapter - Peak Career & Entrepreneurship</h4>
+                  <p>Moved to London, marking a significant milestone. Worked with prestigious clients including EBRD, Credit Suisse, Royal Horticultural Society, and HSBC. Founded TechSlate Limited in 2021, mentoring 100+ students. Led major cloud migrations and DevOps transformations across Azure, AWS, and GCP.</p>
+                  <div class="timeline-highlights">
+                    <span class="highlight-badge">🏦 EBRD</span>
+                    <span class="highlight-badge">🏦 Credit Suisse</span>
+                    <span class="highlight-badge">🌱 RHS</span>
+                    <span class="highlight-badge">🏦 HSBC</span>
+                    <span class="highlight-badge">🎓 TechSlate Founder</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2026: Return to India -->
+              <div class="timeline-item current-item" data-aos="fade-left" data-aos-delay="1000">
+                <div class="timeline-marker">
+                  <div class="marker-icon">🏠</div>
+                </div>
+                <div class="timeline-content">
+                  <div class="timeline-date">2026 - Present</div>
+                  <div class="timeline-location">
+                    <i class="bi bi-geo-alt-fill"></i> India
+                  </div>
+                  <h4>Homecoming & New Horizons</h4>
+                  <p>Returned to India with 23+ years of global experience, ready to contribute to India's digital transformation. Seeking VP/Director level positions in Cloud Strategy Leadership and Enterprise Platform Modernization.</p>
+                  <div class="timeline-badge current-badge">Current</div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Journey Stats -->
+            <div class="journey-stats mt-5" data-aos="fade-up" data-aos-delay="1100">
+              <div class="row g-4">
+                <div class="col-md-3 col-6">
+                  <div class="stat-card">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Continents</div>
+                  </div>
+                </div>
+                <div class="col-md-3 col-6">
+                  <div class="stat-card">
+                    <div class="stat-icon">🏙️</div>
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Cities</div>
+                  </div>
+                </div>
+                <div class="col-md-3 col-6">
+                  <div class="stat-card">
+                    <div class="stat-icon">🏢</div>
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Companies</div>
+                  </div>
+                </div>
+                <div class="col-md-3 col-6">
+                  <div class="stat-card">
+                    <div class="stat-icon">📅</div>
+                    <div class="stat-number">23</div>
+                    <div class="stat-label">Years</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
           </div>
         </div>
       </div>
@@ -617,6 +786,44 @@
                   </div>
                 </div>
 
+                <div class="col-md-6" data-aos="flip-left" data-aos-delay="700">
+                  <div class="skill-card">
+                    <div class="skill-header">
+                      <i class="bi bi-tools"></i>
+                      <h3>Additional Tools & Technologies</h3>
+                    </div>
+                    <div class="skills-animation">
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Ansible & Configuration Management</span>
+                          <span class="skill-percentage">88%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" style="width: 88%" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">Nginx, Istio & Service Mesh</span>
+                          <span class="skill-percentage">82%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" style="width: 82%" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+                      <div class="skill-item">
+                        <div class="skill-info">
+                          <span class="skill-name">FluxCD & GitOps</span>
+                          <span class="skill-percentage">80%</span>
+                        </div>
+                        <div class="skill-bar progress">
+                          <div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
 
                 <div class="col-md-6" data-aos="flip-left" data-aos-delay="400">
                   <div class="skill-card">
@@ -700,7 +907,7 @@
           <div class="col-lg-4">
             <div class="skills-summary" data-aos="fade-left" data-aos-delay="200">
               <h3>Professional Excellence</h3>
-              <p>A unique blend of technical architect, hands-on engineer, and business founder. Proven ability to win clients, scale platforms, and train the next generation.</p>
+              <p>A unique blend of technical architect, hands-on engineer, and business founder with deep expertise across the entire DevOps and cloud ecosystem. Proven ability to win clients, scale platforms, and train the next generation.</p>
 
               <div class="summary-stats">
                 <div class="stat-item" data-aos="zoom-in" data-aos-delay="300">
@@ -715,6 +922,26 @@
 
                 <div class="stat-item" data-aos="zoom-in" data-aos-delay="400">
                   <div class="stat-circle">
+                    <i class="bi bi-cloud-check"></i>
+                  </div>
+                  <div class="stat-info">
+                    <span class="stat-number">8+</span>
+                    <span class="stat-label">Years DevOps Engineering</span>
+                  </div>
+                </div>
+
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="450">
+                  <div class="stat-circle">
+                    <i class="bi bi-database"></i>
+                  </div>
+                  <div class="stat-info">
+                    <span class="stat-number">4+</span>
+                    <span class="stat-label">Years Data Engineering</span>
+                  </div>
+                </div>
+
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="500">
+                  <div class="stat-circle">
                     <i class="bi bi-briefcase"></i>
                   </div>
                   <div class="stat-info">
@@ -723,7 +950,7 @@
                   </div>
                 </div>
 
-                <div class="stat-item" data-aos="zoom-in" data-aos-delay="500">
+                <div class="stat-item" data-aos="zoom-in" data-aos-delay="550">
                   <div class="stat-circle">
                     <i class="bi bi-people"></i>
                   </div>
@@ -737,11 +964,15 @@
               <div class="skills-badges" data-aos="fade-up" data-aos-delay="600">
                 <h4>Certifications</h4>
                 <div class="badge-list">
-                  <div class="skill-badge">Azure Administrator (AZ-104)</div>
-                  <div class="skill-badge">Azure Fundamentals (AZ-900)</div>
-                  <div class="skill-badge">HashiCorp Terraform</div>
-                  <div class="skill-badge">DevOps Expert</div>
+                  <div class="skill-badge">Microsoft Certified: Azure Administrator (AZ-104)</div>
+                  <div class="skill-badge">Microsoft Certified: Azure Fundamentals (AZ-900)</div>
+                  <div class="skill-badge">HashiCorp Certified: Terraform Associate</div>
                 </div>
+              </div>
+
+              <div class="mt-4" data-aos="fade-up" data-aos-delay="650">
+                <h4>Core Competencies</h4>
+                <p class="small text-muted mb-2">Multi-Cloud Architecture • DevOps & GitOps • DataOps & MLOps • AIOps & SecOps • Infrastructure as Code • Container Orchestration • CI/CD Automation • Agile & Scrum Leadership</p>
               </div>
             </div>
           </div>
@@ -882,9 +1113,13 @@
                   <div class="card-body">
                     <p><strong>Clients: Fidelis CyberSecurity, AeroHive Networks, UMUC, Teranet</strong></p>
                     <ul class="achievements">
-                      <li>Migrated projects from on-premises TFS to Azure DevOps (VSO).</li>
-                      <li>Generated approx. 2M in revenue by winning back clients through rapid Proof of Concepts.</li>
-                      <li>Automated build/deployment pipelines using Jenkins and Azure DevOps.</li>
+                      <li>Migrated projects from on-premises TFS to Azure DevOps (VSO), ensuring smooth transitions.</li>
+                      <li>Generated approx. $2M in revenue by winning back clients through rapid Proof of Concepts.</li>
+                      <li>Automated build/deployment pipelines using Jenkins and Azure DevOps for multiple tech stacks.</li>
+                      <li>Developed custom CI/CD solutions tailored to different customer requirements.</li>
+                      <li>Built Docker-based solutions for deploying multiple applications efficiently.</li>
+                      <li>Created custom Kibana dashboards and set up ELK stack for monitoring and logging.</li>
+                      <li>Conducted regular training sessions for clients on Azure DevOps and Git workflows.</li>
                     </ul>
                   </div>
                 </div>
@@ -1045,139 +1280,399 @@
             
             <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-startup">
               <article class="portfolio-entry">
-                <figure class="entry-image">
-                  <img src="assets/img/portfolio/portfolio-6.webp" class="img-fluid" alt="TechSlate EdTech" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">EdTech • Startup</div>
-                      <h3 class="entry-title">TechSlate Mentorship Platform</h3>
-                      <div class="entry-links">
-                        <a href="#" class="project-detail">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
+                <div class="entry-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+                  <div class="text-center text-white p-4">
+                    <i class="bi bi-mortarboard" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                    <h4>TechSlate</h4>
+                    <p class="mb-0">EdTech Platform</p>
                   </div>
-                </figure>
+                </div>
+                <div class="entry-content mt-3">
+                  <div class="entry-meta mb-2">
+                    <span class="badge bg-primary">EdTech</span>
+                    <span class="badge bg-success">Startup</span>
+                  </div>
+                  <h3 class="entry-title">TechSlate Mentorship Platform</h3>
+                  <p class="text-muted small">AI-driven learning platform training 100+ students with 50% job placement success in UK Digital Sector</p>
+                </div>
               </article>
             </div>
 
             <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-devops">
               <article class="portfolio-entry">
-                <figure class="entry-image">
-                  <img src="assets/img/portfolio/portfolio-1.webp" class="img-fluid" alt="HSBC FPU Platform" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">DevOps • FinTech</div>
-                      <h3 class="entry-title">HSBC Financial Planning Platform</h3>
-                      <div class="entry-links">
-                        <a href="#" class="project-detail">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
+                <div class="entry-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); min-height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+                  <div class="text-center text-white p-4">
+                    <i class="bi bi-bank" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                    <h4>HSBC</h4>
+                    <p class="mb-0">Financial Platform</p>
                   </div>
-                </figure>
+                </div>
+                <div class="entry-content mt-3">
+                  <div class="entry-meta mb-2">
+                    <span class="badge bg-danger">DevOps</span>
+                    <span class="badge bg-warning text-dark">FinTech</span>
+                  </div>
+                  <h3 class="entry-title">Financial Planning Platform (FPU)</h3>
+                  <p class="text-muted small">DevSecOps transformation with CI/CD automation, data masking, and GCP infrastructure for financial data processing</p>
+                </div>
               </article>
             </div>
 
             <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-cloud">
               <article class="portfolio-entry">
-                <figure class="entry-image">
-                  <img src="assets/img/portfolio/portfolio-10.webp" class="img-fluid" alt="RHS Cloud Migration" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Cloud Migration • Azure</div>
-                      <h3 class="entry-title">GCP to Azure Migration</h3>
-                      <div class="entry-links">
-                        <a href="#" class="project-detail">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
+                <div class="entry-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); min-height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+                  <div class="text-center text-white p-4">
+                    <i class="bi bi-cloud-arrow-up" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                    <h4>RHS</h4>
+                    <p class="mb-0">Cloud Migration</p>
                   </div>
-                </figure>
+                </div>
+                <div class="entry-content mt-3">
+                  <div class="entry-meta mb-2">
+                    <span class="badge bg-info text-dark">Cloud Migration</span>
+                    <span class="badge bg-primary">Azure</span>
+                  </div>
+                  <h3 class="entry-title">GCP to Azure Migration</h3>
+                  <p class="text-muted small">Led complete cloud migration with Terraform IaC, landing zones, B2C tenants, and API Management integration</p>
+                </div>
               </article>
             </div>
 
             <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-devops">
               <article class="portfolio-entry">
-                <figure class="entry-image">
-                  <img src="assets/img/portfolio/portfolio-4.webp" class="img-fluid" alt="DBaaS Platform" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Platform Engineering</div>
-                      <h3 class="entry-title">Credit Suisse DBaaS</h3>
-                      <div class="entry-links">
-                        <a href="#" class="project-detail">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
+                <div class="entry-image" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); min-height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+                  <div class="text-center text-white p-4">
+                    <i class="bi bi-database-fill-gear" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                    <h4>Credit Suisse</h4>
+                    <p class="mb-0">DBaaS Platform</p>
                   </div>
-                </figure>
+                </div>
+                <div class="entry-content mt-3">
+                  <div class="entry-meta mb-2">
+                    <span class="badge bg-success">Platform Engineering</span>
+                    <span class="badge bg-secondary">Multi-Cloud</span>
+                  </div>
+                  <h3 class="entry-title">Database as a Service (DBaaS)</h3>
+                  <p class="text-muted small">Multi-cloud database platform with Terraform, governance policies, and service catalog across Azure, AWS, GCP</p>
+                </div>
               </article>
             </div>
 
             <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-cloud">
               <article class="portfolio-entry">
-                <figure class="entry-image">
-                  <img src="assets/img/portfolio/portfolio-2.webp" class="img-fluid" alt="EBRD Journey to Cloud" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Cloud Transformation</div>
-                      <h3 class="entry-title">EBRD Journey to Cloud</h3>
-                      <div class="entry-links">
-                        <a href="#" class="project-detail">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
+                <div class="entry-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); min-height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+                  <div class="text-center text-white p-4">
+                    <i class="bi bi-building" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                    <h4>EBRD</h4>
+                    <p class="mb-0">Cloud Transformation</p>
                   </div>
-                </figure>
+                </div>
+                <div class="entry-content mt-3">
+                  <div class="entry-meta mb-2">
+                    <span class="badge bg-warning text-dark">Cloud Transformation</span>
+                    <span class="badge bg-primary">Azure</span>
+                  </div>
+                  <h3 class="entry-title">Journey to Cloud (J2C/Monarch)</h3>
+                  <p class="text-muted small">Azure infrastructure provisioning with Terraform, AKS deployments, CI/CD pipelines, and self-service portal development</p>
+                </div>
               </article>
             </div>
 
             <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-devops">
               <article class="portfolio-entry">
-                <figure class="entry-image">
-                  <img src="assets/img/portfolio/portfolio-11.webp" class="img-fluid" alt="Kubernetes Platform" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Container Orchestration</div>
-                      <h3 class="entry-title">AKS Platform Engineering</h3>
-                      <div class="entry-links">
-                        <a href="#" class="project-detail">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
+                <div class="entry-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%); min-height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+                  <div class="text-center text-dark p-4">
+                    <i class="bi bi-diagram-3" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                    <h4>Kubernetes</h4>
+                    <p class="mb-0">Container Platform</p>
                   </div>
-                </figure>
+                </div>
+                <div class="entry-content mt-3">
+                  <div class="entry-meta mb-2">
+                    <span class="badge bg-primary">Container Orchestration</span>
+                    <span class="badge bg-info text-dark">AKS</span>
+                  </div>
+                  <h3 class="entry-title">AKS Platform Engineering</h3>
+                  <p class="text-muted small">Enterprise Kubernetes platform with Helm charts, deployments, monitoring, and automated scaling across multiple environments</p>
+                </div>
               </article>
             </div>
 
             <div class="col-xl-3 col-lg-4 col-md-6 portfolio-item isotope-item filter-devops">
               <article class="portfolio-entry">
-                <figure class="entry-image">
-                  <img src="assets/img/portfolio/portfolio-5.webp" class="img-fluid" alt="Terraform IaC" loading="lazy">
-                  <div class="entry-overlay">
-                    <div class="overlay-content">
-                      <div class="entry-meta">Infrastructure as Code</div>
-                      <h3 class="entry-title">Multi-Cloud Terraform Modules</h3>
-                      <div class="entry-links">
-                        <a href="#" class="project-detail">
-                          <i class="bi bi-arrow-right"></i>
-                        </a>
-                      </div>
-                    </div>
+                <div class="entry-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); min-height: 250px; display: flex; align-items: center; justify-content: center; border-radius: 10px;">
+                  <div class="text-center text-dark p-4">
+                    <i class="bi bi-code-square" style="font-size: 4rem; margin-bottom: 1rem;"></i>
+                    <h4>Terraform</h4>
+                    <p class="mb-0">Infrastructure as Code</p>
                   </div>
-                </figure>
+                </div>
+                <div class="entry-content mt-3">
+                  <div class="entry-meta mb-2">
+                    <span class="badge bg-secondary">Infrastructure as Code</span>
+                    <span class="badge bg-success">Multi-Cloud</span>
+                  </div>
+                  <h3 class="entry-title">Multi-Cloud Terraform Modules</h3>
+                  <p class="text-muted small">Reusable Terraform modules for Azure, AWS, and GCP with best practices, governance, and automated deployments</p>
+                </div>
               </article>
             </div>
 
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- Flute Section -->
+    <section id="flute" class="section">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Musical Journey</h2>
+        <p>Where technology meets tradition - the art of Carnatic flute</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right" data-aos-delay="200">
+            <div class="mb-4 text-center">
+              <i class="bi bi-music-note-beamed" style="font-size: 4rem; color: var(--accent-color);"></i>
+            </div>
+            <h3 class="mb-4">A Dream Deferred, Not Denied</h3>
+            <p class="lead mb-4">
+              Music was always a passion that whispered in my heart, but life's early chapters didn't leave room for it. 
+              In my mid-30s, I made a decision that would transform not just my evenings, but my entire approach to learning.
+            </p>
+            <p class="mb-4">
+              I decided to learn the flute and immerse myself in the rich tradition of Carnatic classical music. 
+              What began as fulfilling a long-held dream became a profound journey of self-discovery. The discipline 
+              required to master ragas, the patience to perfect each note, and the dedication to practice daily - 
+              these weren't just musical lessons, they were life lessons.
+            </p>
+            <p class="mb-4">
+              Learning a complex art form in my mid-30s taught me something invaluable: <strong>the ability to learn 
+              quickly and deeply never diminishes with age</strong>. In fact, the maturity and focus I brought to my 
+              musical practice enhanced my learning capacity. This same quick-learning ability, now blended with passion 
+              and purpose, has become one of my greatest strengths in mastering new technologies and leading complex 
+              cloud transformations.
+            </p>
+            
+            <div class="alert alert-info" role="alert">
+              <i class="bi bi-lightbulb-fill me-2"></i>
+              <strong>The Parallel:</strong> Just as I learned to blend individual notes into harmonious ragas, 
+              I orchestrate diverse cloud technologies into seamless, enterprise-scale solutions.
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="mb-4">
+              <h4 class="mb-3"><i class="bi bi-star-fill text-warning me-2"></i>Performance Highlights</h4>
+              <p>
+                My dedication to Carnatic music has taken me beyond practice rooms to actual stages. I've had the 
+                privilege of performing at various cultural events and concerts, playing alongside talented musicians 
+                in group performances. Each performance is a reminder that stepping out of your comfort zone - whether 
+                on stage or in a boardroom - is where true growth happens.
+              </p>
+            </div>
+
+            <div class="ratio ratio-16x9 mb-4" style="border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+              <iframe 
+                src="https://www.youtube.com/embed/gcV_5v_htCQ?rel=0" 
+                title="Carnatic Flute Performance by Ramu Gurrapu" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="card border-0 shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title mb-3">
+                  <i class="bi bi-music-note-list me-2 text-primary"></i>What Music Taught Me
+                </h5>
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-2">
+                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                    <strong>Discipline & Consistency:</strong> Daily practice, like daily code commits, builds mastery
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                    <strong>Pattern Recognition:</strong> Understanding ragas mirrors understanding system architectures
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                    <strong>Collaboration:</strong> Group performances taught me the power of synchronized teamwork
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                    <strong>Continuous Learning:</strong> There's always a new raga to learn, a new technology to master
+                  </li>
+                  <li class="mb-0">
+                    <i class="bi bi-check-circle-fill text-success me-2"></i>
+                    <strong>Grace Under Pressure:</strong> Performing live is like deploying to production - preparation meets execution
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="mt-4 p-3" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 10px; color: white;">
+              <p class="mb-0 text-center">
+                <i class="bi bi-quote me-2"></i>
+                <em>"The same quick-learning skills that helped me master Carnatic music in my 30s now power my ability 
+                to rapidly adopt and implement cutting-edge cloud technologies. Passion is the ultimate accelerator of learning."</em>
+                <i class="bi bi-quote ms-2"></i>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Charity Section -->
+    <section id="charity" class="section light-background">
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Giving Back</h2>
+        <p>Contributing to society through education, community support, and honoring our teachers</p>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-start g-4">
+          
+          <!-- Left Column - TechSlate & Education -->
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="mb-4 text-center">
+              <i class="bi bi-heart-fill" style="font-size: 4rem; color: #667eea;"></i>
+            </div>
+            <h3 class="mb-4">Empowering Through Education</h3>
+            
+            <div class="card border-0 shadow-sm mb-4">
+              <div class="card-body">
+                <h4 class="card-title mb-3">
+                  <i class="bi bi-mortarboard-fill text-primary me-2"></i>TechSlate Limited - Building Careers
+                </h4>
+                <p class="mb-3">
+                  Through TechSlate Limited, I've made it my mission to provide accessible, high-quality IT education 
+                  to fresh graduates and job seekers. This isn't just a business venture - it's a commitment to 
+                  building the next generation of technology professionals and contributing to the UK's digital workforce.
+                </p>
+                <div class="row g-3 mt-3">
+                  <div class="col-md-6">
+                    <div class="p-3 text-center" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 10px; color: white;">
+                      <h2 class="mb-1">100+</h2>
+                      <p class="mb-0 small">Students Mentored</p>
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <div class="p-3 text-center" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 10px; color: white;">
+                      <h2 class="mb-1">50%</h2>
+                      <p class="mb-0 small">Job Placement Rate</p>
+                    </div>
+                  </div>
+                </div>
+                <p class="mt-3 mb-0">
+                  I believe in making quality education accessible and affordable. Many of my students come from 
+                  diverse backgrounds, and I take pride in helping them transform their careers through practical, 
+                  hands-on training in cloud technologies, DevOps, and platform engineering.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column - Guru Support -->
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="card border-0 shadow-lg" style="background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);">
+              <div class="card-body p-4">
+                <div class="text-center mb-4">
+                  <i class="bi bi-person-heart" style="font-size: 3.5rem; color: #667eea;"></i>
+                </div>
+                <h3 class="text-center mb-4" style="color: #2d3436;">Honoring My Guru</h3>
+                
+                <div class="mb-4 p-3" style="background: rgba(255, 255, 255, 0.7); border-radius: 10px; border-left: 4px solid #667eea;">
+                  <p class="mb-0" style="color: #2d3436; font-style: italic;">
+                    <i class="bi bi-quote me-2"></i>
+                    "गुरुर्ब्रह्मा गुरुर्विष्णुः गुरुर्देवो महेश्वरः। गुरुः साक्षात् परं ब्रह्म तस्मै श्री गुरवे नमः॥"
+                    <br><small class="mt-2 d-block">The Guru is Brahma, Vishnu, and Maheshwara. The Guru is the Supreme Absolute. Salutations to that Guru.</small>
+                  </p>
+                </div>
+
+                <p class="mb-3" style="color: #2d3436;">
+                  In Indian tradition, the relationship between a student and guru is sacred and eternal. 
+                  With deep respect and gratitude, I have adopted my guru, <strong>Somayya Achari</strong>, 
+                  a dedicated school teacher who has devoted his life to educating children.
+                </p>
+
+                <p class="mb-3" style="color: #2d3436;">
+                  I ensure his well-being by taking care of all his monthly expenses and needs. This is not charity - 
+                  it is my dharma, my duty, and my privilege. A guru gives us knowledge, wisdom, and direction in life. 
+                  Supporting him in his later years is the least I can do to honor the immeasurable gift of education 
+                  and guidance.
+                </p>
+
+                <div class="alert mb-3" style="background: rgba(255, 255, 255, 0.9); border: none; border-left: 4px solid #00b894; color: #2d3436;">
+                  <i class="bi bi-info-circle-fill me-2" style="color: #00b894;"></i>
+                  <strong>Commitment:</strong> Providing complete financial support including monthly expenses, 
+                  medical care, and ensuring a dignified and comfortable life for my respected guru.
+                </div>
+
+                <div class="text-center mt-4">
+                  <a href="https://linuxramu.github.io/somayya-achari/" target="_blank" class="btn btn-lg" style="background: #667eea; color: white; border: none; border-radius: 50px; padding: 12px 35px; font-weight: 600; box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3); transition: all 0.3s ease;">
+                    <i class="bi bi-heart-fill me-2"></i>Learn More About My Guru
+                  </a>
+                </div>
+
+                <div class="mt-4 p-3 text-center" style="background: rgba(255, 255, 255, 0.7); border-radius: 10px;">
+                  <p class="mb-0" style="color: #2d3436; font-size: 0.95rem;">
+                    <i class="bi bi-star-fill text-warning me-2"></i>
+                    <em>"True success is measured not by what we achieve for ourselves, but by how we uplift those who guided us to success."</em>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom Section - Philosophy -->
+        <div class="row mt-5" data-aos="fade-up" data-aos-delay="400">
+          <div class="col-lg-10 mx-auto">
+            <div class="card border-0 shadow-sm">
+              <div class="card-body p-4">
+                <h4 class="text-center mb-4">
+                  <i class="bi bi-lightbulb-fill text-warning me-2"></i>My Philosophy on Giving Back
+                </h4>
+                <div class="row g-4">
+                  <div class="col-md-4 text-center">
+                    <div class="mb-3">
+                      <i class="bi bi-people-fill" style="font-size: 2.5rem; color: var(--accent-color);"></i>
+                    </div>
+                    <h5>Education as Empowerment</h5>
+                    <p class="small text-muted mb-0">
+                      Providing quality IT training to help individuals transform their careers and contribute to the digital economy
+                    </p>
+                  </div>
+                  <div class="col-md-4 text-center">
+                    <div class="mb-3">
+                      <i class="bi bi-heart-fill" style="font-size: 2.5rem; color: #667eea;"></i>
+                    </div>
+                    <h5>Honoring Our Teachers</h5>
+                    <p class="small text-muted mb-0">
+                      Respecting and supporting those who dedicated their lives to education, ensuring their dignity and comfort
+                    </p>
+                  </div>
+                  <div class="col-md-4 text-center">
+                    <div class="mb-3">
+                      <i class="bi bi-arrow-repeat" style="font-size: 2.5rem; color: #00b894;"></i>
+                    </div>
+                    <h5>Creating a Cycle of Giving</h5>
+                    <p class="small text-muted mb-0">
+                      Inspiring others through action, showing that success comes with the responsibility to give back
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
     </section>
 
@@ -1202,8 +1697,8 @@
                 </div>
                 <div class="content">
                   <h4>Location</h4>
-                  <p>India</p>
-                  <p>Open to Remote & Hybrid</p>
+                  <p>United Kingdom & India</p>
+                  <p>Open to Remote, Hybrid & Relocation</p>
                 </div>
               </div>
 
@@ -1213,7 +1708,8 @@
                 </div>
                 <div class="content">
                   <h4>Phone</h4>
-                  <p>+91 9299991020</p>
+                  <p>UK: +44 777 864 2927</p>
+                  <p>India: +91 9299991020</p>
                 </div>
               </div>
 
