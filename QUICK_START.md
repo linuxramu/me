@@ -29,7 +29,7 @@ Your portfolio is ready to deploy! Follow these 3 simple steps:
 3. **Create Pages Project:**
    - Go to https://dash.cloudflare.com/pages
    - Click "Create a project" → "Direct Upload"
-   - Name it: `ramu-gurrapu-portfolio`
+   - Name it: `ramugurrapu`
    - Click "Create project"
 
 ### Step 2: Add GitHub Secrets (2 minutes)
@@ -42,7 +42,7 @@ Your portfolio is ready to deploy! Follow these 3 simple steps:
 |------------|-----------------|
 | `CLOUDFLARE_API_TOKEN` | From Step 1.2 above |
 | `CLOUDFLARE_ACCOUNT_ID` | From Step 1.1 above |
-| `CLOUDFLARE_PROJECT_NAME` | Use: `ramu-gurrapu-portfolio` |
+| `CLOUDFLARE_PROJECT_NAME` | Use: `ramugurrapu` |
 
 ### Step 3: Deploy! (1 minute)
 
@@ -61,7 +61,7 @@ git push origin main
 ## 🎉 Your Site Will Be Live At:
 
 ```
-https://ramu-gurrapu-portfolio.pages.dev
+https://ramugurrapu.pages.dev
 ```
 
 ## 🔧 Optional: Add Custom Domain

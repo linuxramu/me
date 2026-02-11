@@ -33,7 +33,7 @@ This guide will help you deploy Ramu Gurrapu's portfolio to Cloudflare Pages wit
 1. Go to [Cloudflare Pages](https://dash.cloudflare.com/pages)
 2. Click **"Create a project"**
 3. Choose **"Direct Upload"** (we'll use GitHub Actions)
-4. Enter project name: `ramu-gurrapu-portfolio` (or your preferred name)
+4. Enter project name: `ramugurrapu` (or your preferred name)
 5. Click **"Create project"**
 6. Note down the **Project Name** you used
 
@@ -49,7 +49,7 @@ This guide will help you deploy Ramu Gurrapu's portfolio to Cloudflare Pages wit
 |------------|-------------|---------|
 | `CLOUDFLARE_API_TOKEN` | API token from Step 1.2 | `xxxxx-xxxxxxxxx-xxxxx` |
 | `CLOUDFLARE_ACCOUNT_ID` | Account ID from Step 1.1 | `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx` |
-| `CLOUDFLARE_PROJECT_NAME` | Project name from Step 1.3 | `ramu-gurrapu-portfolio` |
+| `CLOUDFLARE_PROJECT_NAME` | Project name from Step 1.3 | `ramugurrapu` |
 
 ### How to Add Each Secret:
 
@@ -68,7 +68,7 @@ Once secrets are set, deployment happens automatically:
 1. Push code to `main` or `master` branch
 2. GitHub Actions will automatically deploy to Cloudflare Pages
 3. Check the **Actions** tab to see deployment progress
-4. Your site will be live at: `https://ramu-gurrapu-portfolio.pages.dev`
+4. Your site will be live at: `https://ramugurrapu.pages.dev`
 
 ### Manual Deployment
 
@@ -96,7 +96,7 @@ If your domain is on Cloudflare:
 - DNS records will be added automatically
 
 If your domain is elsewhere:
-- Add a CNAME record pointing to `ramu-gurrapu-portfolio.pages.dev`
+- Add a CNAME record pointing to `ramugurrapu.pages.dev`
 
 ## Step 5: Verify Deployment
 
