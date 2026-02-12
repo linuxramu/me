@@ -287,8 +287,9 @@ document.addEventListener('DOMContentLoaded', function() {
         loadingDiv.style.display = 'none';
         
         if (response.ok && result.success) {
-          // Success
+          // Success - show only the success message, hide any error
           successDiv.style.display = 'block';
+          errorDiv.style.display = 'none';
           contactForm.reset();
           
           // Hide success message after 5 seconds
@@ -296,14 +297,16 @@ document.addEventListener('DOMContentLoaded', function() {
             successDiv.style.display = 'none';
           }, 5000);
         } else {
-          // Error
-          errorDiv.textContent = result.message || 'Something went wrong. Please try again or email directly at ramuoncloud@gmail.com';
+          // Error - show error message
+          errorDiv.textContent = 'Something went wrong. Please try again or email directly at ramuoncloud@gmail.com';
           errorDiv.style.display = 'block';
+          successDiv.style.display = 'none';
         }
       } catch (error) {
         loadingDiv.style.display = 'none';
         errorDiv.textContent = 'Network error. Please try again or email directly at ramuoncloud@gmail.com';
         errorDiv.style.display = 'block';
+        successDiv.style.display = 'none';
       } finally {
         submitBtn.disabled = false;
       }
