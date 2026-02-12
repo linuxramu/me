@@ -4396,11 +4396,6 @@ select:focus {
 
 
 /* Vision & Mission Section */
-#vision-mission {
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white;
-}
-
 #vision-mission .section-title h2,
 #vision-mission .section-title p {
   color: var(--heading-color);
