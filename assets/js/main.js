@@ -250,13 +250,6 @@ document.addEventListener('DOMContentLoaded', function() {
   const contactForm = document.getElementById('contactForm');
   
   if (contactForm) {
-    // Hide setup notice if access key is configured
-    const accessKey = contactForm.querySelector('input[name="access_key"]');
-    const setupNotice = contactForm.querySelector('.setup-notice');
-    if (accessKey && accessKey.value !== 'YOUR_ACCESS_KEY_HERE' && setupNotice) {
-      setupNotice.style.display = 'none';
-    }
-    
     contactForm.addEventListener('submit', async function(e) {
       e.preventDefault();
       
@@ -265,14 +258,12 @@ document.addEventListener('DOMContentLoaded', function() {
       const errorDiv = contactForm.querySelector('.error-message');
       const successDiv = contactForm.querySelector('.sent-message');
       const submitBtn = contactForm.querySelector('button[type="submit"]');
-      const setupNoticeDiv = contactForm.querySelector('.setup-notice');
       
       // Check if access key is configured
       const accessKeyValue = formData.get('access_key');
       if (accessKeyValue === 'YOUR_ACCESS_KEY_HERE') {
         errorDiv.textContent = 'Contact form is not configured yet. Please email directly at ramuoncloud@gmail.com';
         errorDiv.style.display = 'block';
-        if (setupNoticeDiv) setupNoticeDiv.style.display = 'block';
         return;
       }
       
@@ -280,7 +271,6 @@ document.addEventListener('DOMContentLoaded', function() {
       loadingDiv.style.display = 'block';
       errorDiv.style.display = 'none';
       successDiv.style.display = 'none';
-      if (setupNoticeDiv) setupNoticeDiv.style.display = 'none';
       submitBtn.disabled = true;
       
       try {
