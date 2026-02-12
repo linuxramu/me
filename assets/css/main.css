@@ -47,12 +47,13 @@
 }
 
 .dark-background {
-  --background-color: #065cc2;
+  --background-color: #1a1a2e;
   --default-color: #ffffff;
   --heading-color: #ffffff;
   --accent-color: #afcdf1;
   --surface-color: #2973cc;
   --contrast-color: #ffffff;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
 }
 
 /* Smooth scroll */
