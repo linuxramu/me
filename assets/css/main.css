@@ -4494,7 +4494,7 @@ select:focus {
   color: #5a6c7d;
 }
 
-.process-step {
+.vision-process-step {
   background: white;
   padding: 30px 25px;
   border-radius: 15px;
@@ -4505,14 +4505,14 @@ select:focus {
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
 }
 
-.process-step:hover {
+.vision-process-step:hover {
   background: white;
   transform: translateY(-10px);
   border-color: #667eea;
   box-shadow: 0 15px 30px rgba(102, 126, 234, 0.2);
 }
 
-.step-number {
+.vision-step-number {
   width: 50px;
   height: 50px;
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
@@ -4527,14 +4527,14 @@ select:focus {
   box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
 }
 
-.process-step h5 {
+.vision-process-step h5 {
   color: #2d3436;
   font-size: 1.2rem;
   font-weight: 600;
   margin-bottom: 15px;
 }
 
-.process-step p {
+.vision-process-step p {
   color: #5a6c7d;
   font-size: 0.95rem;
   line-height: 1.6;
@@ -4573,7 +4573,7 @@ select:focus {
     padding: 15px;
   }
   
-  .process-step {
+  .vision-process-step {
     padding: 25px 20px;
     margin-bottom: 20px;
   }
@@ -4599,5 +4599,13 @@ select:focus {
   
   .thinking-process-card blockquote p {
     font-size: 1rem;
+  }
+  
+  .vision-process-step h5 {
+    font-size: 1rem;
+  }
+  
+  .vision-process-step p {
+    font-size: 0.9rem;
   }
 }
