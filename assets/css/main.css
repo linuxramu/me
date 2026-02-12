@@ -931,6 +931,21 @@ section {
   margin-bottom: 40px;
 }
 
+.about .about-content .intro .about-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--heading-color);
+  margin-bottom: 15px;
+}
+
+.about .about-content .intro .about-subtitle {
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--accent-color);
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
 .about .about-content .intro h2 {
   font-size: 2.5rem;
   margin-bottom: 20px;
@@ -938,6 +953,16 @@ section {
 }
 
 @media (max-width: 768px) {
+  .about .about-content .intro .about-name {
+    font-size: 2rem;
+    text-align: center;
+  }
+  
+  .about .about-content .intro .about-subtitle {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+  
   .about .about-content .intro h2 {
     font-size: 2rem;
     text-align: center;
