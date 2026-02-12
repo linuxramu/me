@@ -4617,3 +4617,114 @@ select:focus {
     font-size: 0.9rem;
   }
 }
+
+
+/* Global Locations Grid */
+.global-locations-grid {
+  padding: 20px 0;
+}
+
+.location-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px 25px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid color-mix(in srgb, var(--accent-color), transparent 90%);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+.location-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--accent-color);
+  box-shadow: 0 15px 30px rgba(6, 92, 194, 0.2);
+}
+
+.location-card.highlight-location {
+  background: linear-gradient(135deg, #fff5f5 0%, #ffe8e8 100%);
+  border-color: #f5576c;
+}
+
+.location-card.highlight-location:hover {
+  background: linear-gradient(135deg, #ffe8e8 0%, #ffd6d6 100%);
+  border-color: #f5576c;
+  box-shadow: 0 15px 30px rgba(245, 87, 108, 0.3);
+}
+
+.location-flag {
+  font-size: 4rem;
+  margin-bottom: 15px;
+  line-height: 1;
+}
+
+.location-card h4 {
+  color: var(--heading-color);
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.cities-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-bottom: 15px;
+  min-height: 80px;
+  align-items: flex-start;
+}
+
+.city-badge {
+  background: linear-gradient(135deg, #f0f7ff 0%, #e8f4ff 100%);
+  color: var(--accent-color);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 85%);
+  transition: all 0.3s ease;
+}
+
+.city-badge:hover {
+  background: var(--accent-color);
+  color: white;
+  transform: scale(1.05);
+}
+
+.location-years {
+  color: var(--default-color);
+  font-size: 0.9rem;
+  margin: 0;
+  font-style: italic;
+}
+
+.location-label {
+  display: inline-block;
+  background: #f5576c;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .location-flag {
+    font-size: 3rem;
+  }
+  
+  .location-card h4 {
+    font-size: 1.1rem;
+  }
+  
+  .cities-list {
+    min-height: 60px;
+  }
+  
+  .city-badge {
+    font-size: 0.8rem;
+    padding: 5px 10px;
+  }
+}

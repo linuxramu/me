@@ -44,6 +44,6 @@ wkhtmltopdf full-resume.html full-resume.pdf
 
 ## Notes
 
-- The HTML files reference the profile photo from `../assets/img/profile/photo.jpg`
+- The HTML files reference the profile photo from `../assets/img/profile/photo1.jpg`
 - Make sure the photo exists for proper display
 - Both files are designed to print well on A4 or Letter size paper

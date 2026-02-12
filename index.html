@@ -18,7 +18,6 @@
     <link href="assets/vendor/aos/aos.css" rel="stylesheet">
     <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
     <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <link href="assets/css/main.css" rel="stylesheet">
   </head>
 
@@ -32,7 +31,7 @@
     <div class="container-fluid">
       
       <a class="navbar-brand d-flex align-items-center" href="index.html">
-        <img src="assets/img/profile/photo.jpg" alt="Ramu Gurrapu" width="40" height="40" class="rounded-circle me-2">
+        <img src="assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" width="40" height="40" class="rounded-circle me-2">
         <span class="fw-bold fs-4">Ramu Gurrapu</span>
       </a>
   
@@ -160,7 +159,7 @@
                   <span>SRE & MLOps</span>
                 </div>
               </div>
-              <img src="assets/img/profile/photo.jpg" alt="Ramu Gurrapu" class="img-fluid hero-main-image">
+              <img src="assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" class="img-fluid hero-main-image">
               <div class="image-overlay"></div>
             </div>
           </div>
@@ -270,7 +269,94 @@
             
             <!-- Journey Map Visual -->
             <div class="journey-map mb-5" data-aos="zoom-in" data-aos-delay="200">
-              <div id="globalMap" style="width: 100%; height: 500px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);"></div>
+              <div class="global-locations-grid">
+                <div class="row g-4">
+                  
+                  <!-- India -->
+                  <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="location-card">
+                      <div class="location-flag">🇮🇳</div>
+                      <h4>India</h4>
+                      <div class="cities-list">
+                        <span class="city-badge">Hyderabad</span>
+                        <span class="city-badge">Bangalore</span>
+                        <span class="city-badge">Pune</span>
+                      </div>
+                      <p class="location-years">2003-2007, 2010-2019, 2026-Present</p>
+                    </div>
+                  </div>
+
+                  <!-- United Kingdom -->
+                  <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="location-card highlight-location">
+                      <div class="location-flag">🇬🇧</div>
+                      <h4>United Kingdom</h4>
+                      <div class="cities-list">
+                        <span class="city-badge">London</span>
+                      </div>
+                      <p class="location-years">2019-2026</p>
+                      <span class="location-label">Peak Career</span>
+                    </div>
+                  </div>
+
+                  <!-- USA -->
+                  <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="location-card">
+                      <div class="location-flag">🇺🇸</div>
+                      <h4>United States</h4>
+                      <div class="cities-list">
+                        <span class="city-badge">San Jose</span>
+                        <span class="city-badge">San Francisco</span>
+                        <span class="city-badge">Fremont</span>
+                        <span class="city-badge">Atlanta</span>
+                        <span class="city-badge">Salt Lake City</span>
+                        <span class="city-badge">Des Moines</span>
+                        <span class="city-badge">Chicago</span>
+                        <span class="city-badge">Phoenix</span>
+                      </div>
+                      <p class="location-years">Client Visits 2017-2019</p>
+                    </div>
+                  </div>
+
+                  <!-- Canada -->
+                  <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="location-card">
+                      <div class="location-flag">🇨🇦</div>
+                      <h4>Canada</h4>
+                      <div class="cities-list">
+                        <span class="city-badge">Toronto</span>
+                        <span class="city-badge">Vancouver</span>
+                      </div>
+                      <p class="location-years">Client Visits 2017-2019</p>
+                    </div>
+                  </div>
+
+                  <!-- Switzerland -->
+                  <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+                    <div class="location-card">
+                      <div class="location-flag">🇨🇭</div>
+                      <h4>Switzerland</h4>
+                      <div class="cities-list">
+                        <span class="city-badge">Geneva</span>
+                      </div>
+                      <p class="location-years">Client Visits</p>
+                    </div>
+                  </div>
+
+                  <!-- France -->
+                  <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+                    <div class="location-card">
+                      <div class="location-flag">🇫🇷</div>
+                      <h4>France</h4>
+                      <div class="cities-list">
+                        <span class="city-badge">Paris</span>
+                      </div>
+                      <p class="location-years">Client Visits</p>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
             </div>
 
             <!-- Timeline -->
@@ -2150,81 +2236,6 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
-
-  <!-- Google Maps Script -->
-  <script>
-    function initMap() {
-      const locations = [
-        // India
-        { lat: 17.385, lng: 78.4867, title: '🇮🇳 Hyderabad, India', color: '#065cc2', years: '2003-2007, 2010-2019' },
-        { lat: 12.9716, lng: 77.5946, title: '🇮🇳 Bangalore, India', color: '#065cc2', years: '2013' },
-        { lat: 18.5204, lng: 73.8567, title: '🇮🇳 Pune, India', color: '#065cc2', years: '2007-2009' },
-        
-        // UK
-        { lat: 51.5074, lng: -0.1278, title: '🇬🇧 London, UK', color: '#f5576c', years: '2019-2026' },
-        
-        // USA
-        { lat: 37.3382, lng: -121.8863, title: '🇺🇸 San Jose, USA', color: '#0a7fd9', years: 'Client Visits' },
-        { lat: 37.7749, lng: -122.4194, title: '🇺🇸 San Francisco, USA', color: '#0a7fd9', years: 'Client Visits' },
-        { lat: 37.5485, lng: -121.9886, title: '🇺🇸 Fremont, USA', color: '#0a7fd9', years: 'Client Visits' },
-        { lat: 33.7490, lng: -84.3880, title: '🇺🇸 Atlanta, Georgia, USA', color: '#0a7fd9', years: 'Client Visits' },
-        { lat: 40.7608, lng: -111.8910, title: '🇺🇸 Salt Lake City, Utah, USA', color: '#0a7fd9', years: 'Client Visits' },
-        { lat: 41.5868, lng: -93.6250, title: '🇺🇸 Des Moines, USA', color: '#0a7fd9', years: 'Client Visits' },
-        { lat: 41.8781, lng: -87.6298, title: '🇺🇸 Chicago, USA', color: '#0a7fd9', years: 'Client Visits' },
-        { lat: 33.4484, lng: -112.0740, title: '🇺🇸 Phoenix, USA', color: '#0a7fd9', years: 'Client Visits' },
-        
-        // Canada
-        { lat: 43.6532, lng: -79.3832, title: '🇨🇦 Toronto, Canada', color: '#0a7fd9', years: 'Client Visits' },
-        { lat: 49.2827, lng: -123.1207, title: '🇨🇦 Vancouver, Canada', color: '#0a7fd9', years: 'Client Visits' },
-        
-        // Europe
-        { lat: 46.2044, lng: 6.1432, title: '🇨🇭 Geneva, Switzerland', color: '#00b894', years: 'Client Visits' },
-        { lat: 48.8566, lng: 2.3522, title: '🇫🇷 Paris, France', color: '#00b894', years: 'Client Visits' }
-      ];
-
-      const map = new google.maps.Map(document.getElementById('globalMap'), {
-        zoom: 2,
-        center: { lat: 20, lng: 0 },
-        styles: [
-          {
-            featureType: 'water',
-            elementType: 'geometry',
-            stylers: [{ color: '#e9f5ff' }]
-          },
-          {
-            featureType: 'landscape',
-            elementType: 'geometry',
-            stylers: [{ color: '#f5f5f5' }]
-          }
-        ]
-      });
-
-      locations.forEach(location => {
-        const marker = new google.maps.Marker({
-          position: { lat: location.lat, lng: location.lng },
-          map: map,
-          title: location.title,
-          icon: {
-            path: google.maps.SymbolPath.CIRCLE,
-            scale: 8,
-            fillColor: location.color,
-            fillOpacity: 0.9,
-            strokeColor: '#ffffff',
-            strokeWeight: 2
-          }
-        });
-
-        const infoWindow = new google.maps.InfoWindow({
-          content: `<div style="padding: 10px;"><strong>${location.title}</strong><br><small>${location.years}</small></div>`
-        });
-
-        marker.addListener('click', () => {
-          infoWindow.open(map, marker);
-        });
-      });
-    }
-  </script>
-  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBNLrJhOMz6idD09OPEpd1hiU9HkVHNnqE&callback=initMap"></script>
 
 </body>
 </html>
