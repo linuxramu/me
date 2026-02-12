@@ -4658,6 +4658,10 @@ select:focus {
   border: 2px solid color-mix(in srgb, var(--accent-color), transparent 90%);
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
   height: 100%;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
 }
 
 .location-card:hover {
@@ -4681,6 +4685,7 @@ select:focus {
   font-size: 4rem;
   margin-bottom: 15px;
   line-height: 1;
+  flex-shrink: 0;
 }
 
 .location-card h4 {
@@ -4688,6 +4693,7 @@ select:focus {
   font-size: 1.3rem;
   font-weight: 700;
   margin-bottom: 15px;
+  flex-shrink: 0;
 }
 
 .cities-list {
@@ -4695,9 +4701,9 @@ select:focus {
   flex-wrap: wrap;
   gap: 8px;
   justify-content: center;
-  margin-bottom: 15px;
-  min-height: 80px;
-  align-items: flex-start;
+  margin-bottom: 20px;
+  min-height: 100px;
+  align-content: flex-start;
 }
 
 .city-badge {
@@ -4722,6 +4728,9 @@ select:focus {
   font-size: 0.9rem;
   margin: 0;
   font-style: italic;
+  margin-top: auto;
+  padding-top: 10px;
+  flex-shrink: 0;
 }
 
 .location-label {
@@ -4733,6 +4742,7 @@ select:focus {
   font-size: 0.75rem;
   font-weight: 600;
   margin-top: 10px;
+  flex-shrink: 0;
 }
 
 @media (max-width: 768px) {
@@ -4740,12 +4750,12 @@ select:focus {
     font-size: 3rem;
   }
   
-  .location-card h4 {
-    font-size: 1.1rem;
+  .location-card {
+    margin-bottom: 20px;
   }
   
-  .cities-list {
-    min-height: 60px;
+  .location-card h4 {
+    font-size: 1.1rem;
   }
   
   .city-badge {
