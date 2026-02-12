@@ -4651,23 +4651,22 @@ select:focus {
 
 .location-card {
   background: white;
-  border-radius: 15px;
-  padding: 30px 25px;
+  border-radius: 8px;
+  padding: 12px 10px;
   text-align: center;
   transition: all 0.3s ease;
   border: 2px solid color-mix(in srgb, var(--accent-color), transparent 90%);
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
   height: 100%;
-  min-height: 350px;
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  justify-content: space-between;
 }
 
 .location-card:hover {
-  transform: translateY(-10px);
+  transform: translateY(-5px);
   border-color: var(--accent-color);
-  box-shadow: 0 15px 30px rgba(6, 92, 194, 0.2);
+  box-shadow: 0 8px 20px rgba(6, 92, 194, 0.2);
 }
 
 .location-card.highlight-location {
@@ -4678,40 +4677,38 @@ select:focus {
 .location-card.highlight-location:hover {
   background: linear-gradient(135deg, #ffe8e8 0%, #ffd6d6 100%);
   border-color: #f5576c;
-  box-shadow: 0 15px 30px rgba(245, 87, 108, 0.3);
+  box-shadow: 0 8px 20px rgba(245, 87, 108, 0.3);
 }
 
 .location-flag {
-  font-size: 4rem;
-  margin-bottom: 15px;
+  font-size: 1.8rem;
+  margin-bottom: 6px;
   line-height: 1;
-  flex-shrink: 0;
 }
 
 .location-card h4 {
   color: var(--heading-color);
-  font-size: 1.3rem;
+  font-size: 0.9rem;
   font-weight: 700;
-  margin-bottom: 15px;
-  flex-shrink: 0;
+  margin-bottom: 8px;
 }
 
 .cities-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 4px;
   justify-content: center;
-  margin-bottom: 20px;
-  min-height: 100px;
+  margin-bottom: 8px;
+  flex-grow: 1;
   align-content: flex-start;
 }
 
 .city-badge {
   background: linear-gradient(135deg, #f0f7ff 0%, #e8f4ff 100%);
   color: var(--accent-color);
-  padding: 6px 12px;
-  border-radius: 20px;
-  font-size: 0.85rem;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-size: 0.7rem;
   font-weight: 500;
   border: 1px solid color-mix(in srgb, var(--accent-color), transparent 85%);
   transition: all 0.3s ease;
@@ -4725,24 +4722,21 @@ select:focus {
 
 .location-years {
   color: var(--default-color);
-  font-size: 0.9rem;
+  font-size: 0.7rem;
   margin: 0;
   font-style: italic;
   margin-top: auto;
-  padding-top: 10px;
-  flex-shrink: 0;
 }
 
 .location-label {
   display: inline-block;
   background: #f5576c;
   color: white;
-  padding: 4px 12px;
-  border-radius: 12px;
-  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 8px;
+  font-size: 0.65rem;
   font-weight: 600;
-  margin-top: 10px;
-  flex-shrink: 0;
+  margin-top: 5px;
 }
 
 @media (max-width: 768px) {
