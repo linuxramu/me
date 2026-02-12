@@ -269,24 +269,7 @@
             
             <!-- Journey Map Visual -->
             <div class="journey-map mb-5" data-aos="zoom-in" data-aos-delay="200">
-              <div class="map-container">
-                <div class="location-marker india-marker" style="left: 70%; top: 45%;" data-aos="fade-in" data-aos-delay="300">
-                  <div class="marker-dot"></div>
-                  <div class="marker-label">🇮🇳 India</div>
-                </div>
-                <div class="location-marker uk-marker" style="left: 48%; top: 25%;" data-aos="fade-in" data-aos-delay="400">
-                  <div class="marker-dot"></div>
-                  <div class="marker-label">🇬🇧 London, UK</div>
-                </div>
-                <div class="location-marker us-marker" style="left: 20%; top: 30%;" data-aos="fade-in" data-aos-delay="500">
-                  <div class="marker-dot"></div>
-                  <div class="marker-label">🇺🇸🇨🇦 USA & Canada</div>
-                </div>
-                <svg class="connection-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
-                  <path d="M 70 45 Q 60 35, 48 25" stroke="#065cc2" stroke-width="0.3" fill="none" stroke-dasharray="2,2" opacity="0.5"/>
-                  <path d="M 48 25 Q 35 28, 20 30" stroke="#065cc2" stroke-width="0.3" fill="none" stroke-dasharray="2,2" opacity="0.5"/>
-                </svg>
-              </div>
+              <div id="globalMap" style="width: 100%; height: 500px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);"></div>
             </div>
 
             <!-- Timeline -->
@@ -2161,6 +2144,81 @@
   <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/js/main.js"></script>
+
+  <!-- Google Maps Script -->
+  <script>
+    function initMap() {
+      const locations = [
+        // India
+        { lat: 17.385, lng: 78.4867, title: '🇮🇳 Hyderabad, India', color: '#065cc2', years: '2003-2007, 2010-2019' },
+        { lat: 12.9716, lng: 77.5946, title: '🇮🇳 Bangalore, India', color: '#065cc2', years: '2013' },
+        { lat: 18.5204, lng: 73.8567, title: '🇮🇳 Pune, India', color: '#065cc2', years: '2007-2009' },
+        
+        // UK
+        { lat: 51.5074, lng: -0.1278, title: '🇬🇧 London, UK', color: '#f5576c', years: '2019-2026' },
+        
+        // USA
+        { lat: 37.3382, lng: -121.8863, title: '🇺🇸 San Jose, USA', color: '#0a7fd9', years: 'Client Visits' },
+        { lat: 37.7749, lng: -122.4194, title: '🇺🇸 San Francisco, USA', color: '#0a7fd9', years: 'Client Visits' },
+        { lat: 37.5485, lng: -121.9886, title: '🇺🇸 Fremont, USA', color: '#0a7fd9', years: 'Client Visits' },
+        { lat: 33.7490, lng: -84.3880, title: '🇺🇸 Atlanta, Georgia, USA', color: '#0a7fd9', years: 'Client Visits' },
+        { lat: 40.7608, lng: -111.8910, title: '🇺🇸 Salt Lake City, Utah, USA', color: '#0a7fd9', years: 'Client Visits' },
+        { lat: 41.5868, lng: -93.6250, title: '🇺🇸 Des Moines, USA', color: '#0a7fd9', years: 'Client Visits' },
+        { lat: 41.8781, lng: -87.6298, title: '🇺🇸 Chicago, USA', color: '#0a7fd9', years: 'Client Visits' },
+        { lat: 33.4484, lng: -112.0740, title: '🇺🇸 Phoenix, USA', color: '#0a7fd9', years: 'Client Visits' },
+        
+        // Canada
+        { lat: 43.6532, lng: -79.3832, title: '🇨🇦 Toronto, Canada', color: '#0a7fd9', years: 'Client Visits' },
+        { lat: 49.2827, lng: -123.1207, title: '🇨🇦 Vancouver, Canada', color: '#0a7fd9', years: 'Client Visits' },
+        
+        // Europe
+        { lat: 46.2044, lng: 6.1432, title: '🇨🇭 Geneva, Switzerland', color: '#00b894', years: 'Client Visits' },
+        { lat: 48.8566, lng: 2.3522, title: '🇫🇷 Paris, France', color: '#00b894', years: 'Client Visits' }
+      ];
+
+      const map = new google.maps.Map(document.getElementById('globalMap'), {
+        zoom: 2,
+        center: { lat: 20, lng: 0 },
+        styles: [
+          {
+            featureType: 'water',
+            elementType: 'geometry',
+            stylers: [{ color: '#e9f5ff' }]
+          },
+          {
+            featureType: 'landscape',
+            elementType: 'geometry',
+            stylers: [{ color: '#f5f5f5' }]
+          }
+        ]
+      });
+
+      locations.forEach(location => {
+        const marker = new google.maps.Marker({
+          position: { lat: location.lat, lng: location.lng },
+          map: map,
+          title: location.title,
+          icon: {
+            path: google.maps.SymbolPath.CIRCLE,
+            scale: 8,
+            fillColor: location.color,
+            fillOpacity: 0.9,
+            strokeColor: '#ffffff',
+            strokeWeight: 2
+          }
+        });
+
+        const infoWindow = new google.maps.InfoWindow({
+          content: `<div style="padding: 10px;"><strong>${location.title}</strong><br><small>${location.years}</small></div>`
+        });
+
+        marker.addListener('click', () => {
+          infoWindow.open(map, marker);
+        });
+      });
+    }
+  </script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBNLrJhOMz6idD09OPEpd1hiU9HkVHNnqE&callback=initMap"></script>
 
 </body>
 </html>
