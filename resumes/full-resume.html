@@ -261,6 +261,58 @@
             }
         }
         
+        .technical-summary {
+            margin-bottom: 20px;
+        }
+        
+        .tech-section {
+            margin-bottom: 20px;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            page-break-inside: avoid;
+        }
+        
+        .tech-section h3 {
+            color: #065cc2;
+            font-size: 12pt;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #065cc2;
+        }
+        
+        @media (max-width: 768px) {
+            .tech-section h3 {
+                font-size: 11pt;
+            }
+        }
+        
+        .tech-section ul {
+            margin-left: 20px;
+            margin-top: 8px;
+        }
+        
+        .tech-section li {
+            margin-bottom: 6px;
+            line-height: 1.6;
+        }
+        
+        .tech-section li strong {
+            color: #065cc2;
+            font-weight: 600;
+        }
+        
+        @media (max-width: 768px) {
+            .tech-section {
+                padding: 12px;
+            }
+            
+            .tech-section ul {
+                margin-left: 15px;
+            }
+        }
+        
         .experience-item {
             margin-bottom: 20px;
             page-break-inside: avoid;
@@ -429,6 +481,136 @@
         </div>
         <div class="skill-category">
             <strong>Additional Tools:</strong> Cloudflare (DNS & Serverless POCs), SonarQube, Selenium, Nginx, API Management, Service Mesh, Linux Administration, Networking (VNets, Subnets, VPN, Load Balancers)
+        </div>
+    </div>
+    
+    <div class="page-break"></div>
+    
+    <h2>Technical Skills Deep Dive</h2>
+    
+    <div class="technical-summary">
+        <div class="tech-section">
+            <h3>General</h3>
+            <ul>
+                <li>23 years of extensive experience in the IT industry, with a diverse background in roles such as DevOps Consultant, Data Engineer, Front-End Developer, Senior Delivery Manager, QA Architect, and Scrum Master</li>
+                <li>Around 12 years of experience as a DevOps Engineer, working with Microsoft Azure, AWS, GCP, and various DevOps and data technologies</li>
+                <li>Over 4 years of expertise as a dedicated Azure and AWS Data Engineer, specializing in designing and optimizing data pipelines</li>
+                <li>Actively involved in Agile ceremonies, collaborating closely with Application Development teams, Product Owners, and Architecture teams</li>
+                <li>Strong ability to collaborate with diverse teams to drive discussions on cloud adoption, migrations, and cloud readiness assessments</li>
+                <li>Hands-on expertise in cloud technologies for pipelines, infrastructure provisioning, configurations, deployments, data pipelines, and all stages of CI/CD and automation</li>
+                <li>Experience in various cloud service models (IaaS, PaaS, SaaS) with hands-on support for deployment models across private, public, and hybrid clouds</li>
+                <li>Deep understanding of DevOps, GitOps, AIOps, SecOps, MLOps, DataOps, and AI-driven development culture</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>Microsoft Azure</h3>
+            <ul>
+                <li><strong>Compute:</strong> Virtual Machines, VM Scale Sets, Azure Functions, Azure App Service, Azure Batch Service</li>
+                <li><strong>Storage:</strong> Azure File Storage, Azure Tables, Blob Storage, Azure Queues, Cosmos DB, SQL Databases</li>
+                <li><strong>Networking:</strong> VNets, Subnets, CIDR address blocks, DNS settings, security policies, routing, ExpressRoute</li>
+                <li><strong>Authentication & Authorization:</strong> Azure Active Directory (AAD), AD Connect, RBAC, Azure Key Vault, user administration</li>
+                <li><strong>Azure Kubernetes Service (AKS):</strong> Extensive experience in managing and deploying containerized applications</li>
+                <li><strong>PaaS Offerings:</strong> Azure Functions, App Service Plans, Application Insights, Log Analytics Workspace, Container Registries, API Management Service, Monitoring, Web Services, Mobile Services</li>
+                <li><strong>Infrastructure as Code:</strong> ARM Templates, transitioning to Bicep for infrastructure automation</li>
+                <li><strong>Automation & DR:</strong> Skilled in automation, backups, snapshots, and restoration processes</li>
+                <li><strong>Azure Machine Learning:</strong> Azure ML Studio, Notebooks, Data, Jobs, Pipelines, Environments, Compute Clusters, Data Labeling</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>Amazon Web Services (AWS)</h3>
+            <ul>
+                <li><strong>Compute:</strong> EC2, AWS Lambda, AWS App Runner, Lightsail</li>
+                <li><strong>Containers:</strong> Amazon EKS, ECS, AWS Fargate for serverless container orchestration, Amazon ECR for image storage</li>
+                <li><strong>Data Resources:</strong> AWS RDS, DynamoDB, Amazon DocumentDB, Redshift, AWS Glue for data processing and management</li>
+                <li><strong>Storage:</strong> Amazon S3, Elastic File System (EFS)</li>
+                <li><strong>Networking:</strong> VPC, Subnets, Route Tables, Internet Gateway, Peering, Security Groups, Firewalls, VPN configurations</li>
+                <li><strong>API Management:</strong> Amazon API Gateway for managing and securing APIs</li>
+                <li><strong>IAM:</strong> Configuring IAM roles, policies, and permissions for secure access control</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>Google Cloud Platform (GCP)</h3>
+            <ul>
+                <li><strong>Compute:</strong> Compute Engine, Batch, VMware Engine, Kubernetes Engine</li>
+                <li><strong>Storage:</strong> Cloud Storage, Filestore for scalable and reliable data storage</li>
+                <li><strong>Serverless:</strong> Cloud Run, App Engine, Cloud Functions for serverless computing</li>
+                <li><strong>Databases:</strong> Cloud SQL, Datastore, Firestore, Spanner, Database Migration Service, Neo4j, Redis</li>
+                <li><strong>Container & Source Code:</strong> Container Registry, Source Repositories</li>
+                <li><strong>API & Task Management:</strong> API Gateway, Cloud Scheduler, Cloud Tasks for automating workflows</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>Docker & Kubernetes</h3>
+            <ul>
+                <li><strong>Docker:</strong> Strong understanding of Docker, Docker Swarm, Docker Stack for managing containerized applications</li>
+                <li><strong>Container Development:</strong> Writing Dockerfiles and Docker Compose files for efficient container deployment</li>
+                <li><strong>Best Practices:</strong> Industry best practices for packaging and optimizing Docker images</li>
+                <li><strong>Kubernetes Architecture:</strong> Strong understanding of Kubernetes architecture and container orchestration</li>
+                <li><strong>Master Components:</strong> API Server, Controller Manager, Scheduler, Etcd</li>
+                <li><strong>Workloads:</strong> Deployments, StatefulSets, ConfigMaps, Secrets</li>
+                <li><strong>Cluster Management:</strong> Namespaces, Volumes, Nodes, Node Affinity, Horizontal Pod Autoscaler (HPA)</li>
+                <li><strong>Networking:</strong> Services, Load Balancers, Replicas, Shared Resources</li>
+                <li><strong>AKS Expertise:</strong> Deploying microservices, managing Deployments, StatefulSets, Helm Charts, scaling, monitoring logs, node management</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>Infrastructure as Code & Automation</h3>
+            <ul>
+                <li><strong>Terraform:</strong> Extensive hands-on experience in writing Terraform code for provisioning infrastructure</li>
+                <li><strong>Terraform Concepts:</strong> Init, plan, apply, resource management, providers, state files, remote storage, backend configuration, dynamic blocks</li>
+                <li><strong>Multi-Cloud:</strong> Terraform providers for Azure (azurerm), AWS, and GCP</li>
+                <li><strong>Helm:</strong> Writing Helm charts, understanding Helm 2 vs Helm 3, Tiller-less architecture, installation, upgrades, rollbacks</li>
+                <li><strong>Ansible:</strong> Configuration management and automation</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>CI/CD Pipelines</h3>
+            <ul>
+                <li><strong>Jenkins:</strong> Extensive experience in writing declarative pipelines, shared library management, multi-branch pipelines</li>
+                <li><strong>Azure DevOps:</strong> Boards for sprint activities, Repos for source code, Pipelines (Build & Release), Test Plans, Artifacts</li>
+                <li><strong>YAML Pipelines:</strong> Extensive hands-on experience in writing YAML-based pipelines for application CI/CD and infrastructure automation</li>
+                <li><strong>Version Control:</strong> GitHub, GitLab, Bitbucket, Azure Repos, SVN, VSS</li>
+                <li><strong>Git Expertise:</strong> Branching and tagging strategies, pull requests, merges, Git hooks integration</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>Networking</h3>
+            <ul>
+                <li><strong>Core Concepts:</strong> VNets, Subnets, CIDR blocks, DNS settings, VPN Gateway, Peering</li>
+                <li><strong>Advanced:</strong> Routing Tables, ExpressRoute, Azure Backbone, Private Endpoints, Firewalls, Azure Front Door, Load Balancer, Network Watcher</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>Programming & Scripting</h3>
+            <ul>
+                <li><strong>Languages:</strong> Java, Python, Go, Ruby, Shell, PowerShell</li>
+                <li><strong>Code Editors:</strong> VS Code, Eclipse, IntelliJ, PyCharm</li>
+                <li><strong>Python Development:</strong> Building applications using Python Flask and FastAPI frameworks</li>
+                <li><strong>Linux:</strong> Strong understanding of Linux commands, file systems, permissions, log management, debugging, SSH keys, server maintenance</li>
+                <li><strong>Shell Scripting:</strong> Extensive hands-on experience in writing efficient shell scripts for automation</li>
+            </ul>
+        </div>
+        
+        <div class="tech-section">
+            <h3>Additional Tools & Technologies</h3>
+            <ul>
+                <li><strong>Monitoring & Observability:</strong> ELK Stack, Kibana, Prometheus, Grafana</li>
+                <li><strong>Quality & Security:</strong> SonarQube, Selenium, UFT, Cypress</li>
+                <li><strong>Service Mesh:</strong> Istio</li>
+                <li><strong>GitOps:</strong> FluxCD, ArgoCD</li>
+                <li><strong>Web Server:</strong> Nginx</li>
+                <li><strong>Project Management:</strong> Jira, Confluence, VersionOne</li>
+                <li><strong>Data Formats:</strong> JSON, YAML</li>
+                <li><strong>Databases:</strong> SQL, PL/SQL, NoSQL</li>
+            </ul>
         </div>
     </div>
     
