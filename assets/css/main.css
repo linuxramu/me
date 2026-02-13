@@ -4078,6 +4078,17 @@ or: var(--heading-color);
     font-size: 1.5rem !important;
   }
   
+  /* Ensure proper text colors on all backgrounds */
+  .section,
+  section {
+    color: var(--default-color);
+  }
+  
+  .section-title h2,
+  .section-title p {
+    color: var(--heading-color) !important;
+  }
+  
   /* Section Padding */
   section,
   .section {
@@ -4125,6 +4136,15 @@ or: var(--heading-color);
     font-size: 1.75rem !important;
   }
   
+  .about .intro h3,
+  .about .intro h4 {
+    color: var(--heading-color) !important;
+  }
+  
+  .about .intro p {
+    color: var(--default-color) !important;
+  }
+  
   .about .skills-grid .skill-item {
     padding: 15px;
   }
@@ -4140,10 +4160,12 @@ or: var(--heading-color);
   
   .about .skills-grid .skill-item h4 {
     font-size: 16px;
+    color: var(--heading-color) !important;
   }
   
   .about .skills-grid .skill-item p {
     font-size: 13px;
+    color: var(--default-color) !important;
   }
   
   /* Skills Section */
@@ -4153,10 +4175,12 @@ or: var(--heading-color);
   
   .skills .skills-summary h3 {
     font-size: 20px;
+    color: var(--heading-color) !important;
   }
   
   .skills .skills-summary p {
     font-size: 14px;
+    color: var(--default-color) !important;
   }
   
   /* Resume Section */
@@ -4166,27 +4190,33 @@ or: var(--heading-color);
   
   .resume .experience-card .card-header .role-info h3 {
     font-size: 1.1rem;
+    color: var(--heading-color) !important;
   }
   
   .resume .experience-card .card-header .role-info h4 {
     font-size: 0.95rem;
+    color: var(--default-color) !important;
   }
   
   .resume .experience-card .card-body p {
     font-size: 0.9rem;
+    color: var(--default-color) !important;
   }
   
   .resume .experience-card .card-body .achievements li {
     font-size: 0.85rem;
+    color: var(--default-color) !important;
   }
   
   /* Portfolio Section */
   .portfolio .portfolio-entry .entry-content .entry-title {
     font-size: 1rem;
+    color: var(--heading-color) !important;
   }
   
   .portfolio .portfolio-entry .entry-content p {
     font-size: 0.85rem;
+    color: var(--default-color) !important;
   }
   
   /* Contact Section */
@@ -4198,6 +4228,12 @@ or: var(--heading-color);
   .contact .info-box h3,
   .contact .contact-form h3 {
     font-size: 1.5rem !important;
+    color: var(--heading-color) !important;
+  }
+  
+  .contact .info-box p,
+  .contact .contact-form p {
+    color: var(--default-color) !important;
   }
 }
 
@@ -4617,6 +4653,7 @@ select:focus {
   .mission-card h3,
   .thinking-process-card h3 {
     font-size: 1.5rem;
+    color: var(--accent-color) !important;
   }
   
   .achievement-item,
@@ -4625,21 +4662,39 @@ select:focus {
     gap: 10px;
   }
   
+  .achievement-item h5,
+  .capability-item h5 {
+    color: var(--heading-color) !important;
+  }
+  
+  .achievement-item p,
+  .capability-item p {
+    color: var(--default-color) !important;
+  }
+  
   .achievement-item i,
   .capability-item i {
     margin-top: 0;
+    color: var(--accent-color) !important;
   }
   
   .thinking-process-card blockquote p {
     font-size: 1rem;
+    color: var(--heading-color) !important;
+  }
+  
+  .thinking-process-card blockquote .blockquote-footer {
+    color: var(--default-color) !important;
   }
   
   .vision-process-step h5 {
     font-size: 1rem;
+    color: var(--heading-color) !important;
   }
   
   .vision-process-step p {
     font-size: 0.9rem;
+    color: var(--default-color) !important;
   }
 }
 
@@ -4743,19 +4798,52 @@ select:focus {
 
 @media (max-width: 768px) {
   .location-flag {
-    font-size: 3rem;
+    font-size: 1.2rem;
   }
   
   .location-card {
-    margin-bottom: 20px;
+    margin-bottom: 15px;
+    max-width: 100%;
+    padding: 8px 10px;
   }
   
   .location-card h4 {
-    font-size: 1.1rem;
+    font-size: 0.7rem;
   }
   
   .city-badge {
-    font-size: 0.8rem;
-    padding: 5px 10px;
+    font-size: 0.55rem;
+    padding: 2px 5px;
+  }
+  
+  .location-label {
+    font-size: 0.5rem;
+    padding: 2px 5px;
+  }
+}
+
+@media (max-width: 576px) {
+  .location-card {
+    padding: 6px 8px;
+  }
+  
+  .location-flag {
+    font-size: 1rem;
+    margin-bottom: 3px;
+  }
+  
+  .location-card h4 {
+    font-size: 0.65rem;
+    margin-bottom: 4px;
+  }
+  
+  .cities-list {
+    gap: 2px;
+    margin-bottom: 4px;
+  }
+  
+  .city-badge {
+    font-size: 0.5rem;
+    padding: 1px 4px;
   }
 }
