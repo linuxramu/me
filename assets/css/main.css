@@ -4804,46 +4804,52 @@ select:focus {
   .location-card {
     margin-bottom: 15px;
     max-width: 100%;
-    padding: 8px 10px;
+    padding: 12px 14px;
   }
   
   .location-card h4 {
-    font-size: 0.7rem;
+    font-size: 0.85rem;
   }
   
   .city-badge {
-    font-size: 0.55rem;
-    padding: 2px 5px;
+    font-size: 0.6rem;
+    padding: 3px 6px;
   }
   
   .location-label {
-    font-size: 0.5rem;
-    padding: 2px 5px;
+    font-size: 0.55rem;
+    padding: 3px 6px;
   }
 }
 
 @media (max-width: 576px) {
   .location-card {
-    padding: 6px 8px;
+    padding: 10px 12px;
+    max-width: 100%;
   }
   
   .location-flag {
-    font-size: 1rem;
-    margin-bottom: 3px;
+    font-size: 1.5rem;
+    margin-bottom: 5px;
   }
   
   .location-card h4 {
-    font-size: 0.65rem;
-    margin-bottom: 4px;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
   }
   
   .cities-list {
-    gap: 2px;
-    margin-bottom: 4px;
+    gap: 4px;
+    margin-bottom: 6px;
   }
   
   .city-badge {
-    font-size: 0.5rem;
-    padding: 1px 4px;
+    font-size: 0.65rem;
+    padding: 3px 6px;
+  }
+  
+  .location-label {
+    font-size: 0.6rem;
+    padding: 3px 6px;
   }
 }
