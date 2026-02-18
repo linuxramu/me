@@ -106,6 +106,13 @@
             margin-right: 20px;
             object-fit: cover;
             border: 3px solid #065cc2;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .profile-pic:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(6, 92, 194, 0.4);
         }
         
         @media (max-width: 768px) {
@@ -365,7 +372,9 @@
         Download as PDF
     </a>
     <div class="header">
-        <img src="../assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" class="profile-pic">
+        <a href="https://ramu.gurrapu.org" target="_blank">
+            <img src="../assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" class="profile-pic">
+        </a>
         <div class="header-content">
             <h1>Ramu Gurrapu</h1>
             <div class="title">Digital Transformation Leader & Technology Strategist | Mentor and Coach to High-Performing Teams | Cloud, DevOps, Data, GenAI & Agentic AI | Enabling Next-Gen Intelligent Enterprises</div>
