@@ -74,9 +74,9 @@
             
             body {
                 background: white;
-                padding: 15mm;
-                font-size: 10pt;
-                line-height: 1.4;
+                padding: 8mm;
+                font-size: 7pt;
+                line-height: 1.2;
             }
             
             .page-container {
@@ -84,107 +84,110 @@
             }
             
             h1 {
-                font-size: 22pt !important;
-                margin-bottom: 5px !important;
+                font-size: 16pt !important;
+                margin-bottom: 2px !important;
             }
             
             .title {
-                font-size: 10pt !important;
-                margin-bottom: 6px !important;
+                font-size: 7.5pt !important;
+                margin-bottom: 3px !important;
+                line-height: 1.1 !important;
             }
             
             .contact-info {
-                font-size: 9pt !important;
+                font-size: 6.5pt !important;
+                line-height: 1.2 !important;
             }
             
             h2 {
-                font-size: 13pt !important;
-                margin-top: 10px !important;
-                margin-bottom: 6px !important;
+                font-size: 9pt !important;
+                margin-top: 4px !important;
+                margin-bottom: 2px !important;
                 page-break-after: avoid;
             }
             
             .summary {
-                font-size: 9.5pt !important;
-                padding: 10px !important;
-                margin-bottom: 10px !important;
+                font-size: 7pt !important;
+                padding: 4px !important;
+                margin-bottom: 4px !important;
+                line-height: 1.25 !important;
             }
             
             .certifications {
-                padding: 8px 10px !important;
-                margin: 8px 0 !important;
-                font-size: 9pt !important;
+                padding: 3px 5px !important;
+                margin: 3px 0 !important;
+                font-size: 6.5pt !important;
             }
             
             .skills-grid {
-                gap: 6px !important;
-                margin-bottom: 10px !important;
+                gap: 2px !important;
+                margin-bottom: 4px !important;
             }
             
             .skill-item {
-                padding: 5px 8px !important;
-                font-size: 9pt !important;
+                padding: 2px 4px !important;
+                font-size: 6.5pt !important;
             }
             
             .experience-item {
-                margin-bottom: 10px !important;
-                padding: 8px !important;
+                margin-bottom: 3px !important;
+                padding: 3px !important;
                 page-break-inside: avoid;
             }
             
             .job-title {
-                font-size: 10.5pt !important;
+                font-size: 7.5pt !important;
             }
             
             .company {
-                font-size: 9.5pt !important;
+                font-size: 6.5pt !important;
             }
             
             .duration {
-                font-size: 9pt !important;
+                font-size: 6pt !important;
             }
             
             .experience-item ul {
-                margin-left: 18px !important;
-                margin-top: 4px !important;
+                margin-left: 12px !important;
+                margin-top: 1px !important;
             }
             
             .experience-item li {
-                font-size: 9.5pt !important;
-                margin-bottom: 3px !important;
-                line-height: 1.4 !important;
+                font-size: 6.5pt !important;
+                margin-bottom: 1px !important;
+                line-height: 1.2 !important;
             }
             
             .header {
-                padding: 10px !important;
-                margin-bottom: 10px !important;
+                padding: 4px !important;
+                margin-bottom: 4px !important;
             }
             
             .profile-pic {
-                width: 80px !important;
-                height: 80px !important;
-                margin-right: 15px !important;
+                width: 50px !important;
+                height: 50px !important;
+                margin-right: 10px !important;
             }
             
             .education-item {
-                margin-bottom: 6px !important;
+                margin-bottom: 2px !important;
             }
             
             .degree {
-                font-size: 9.5pt !important;
+                font-size: 7pt !important;
             }
             
             .institution {
-                font-size: 9pt !important;
+                font-size: 6pt !important;
             }
             
             .left-column, .right-column {
                 display: block;
             }
             
-            /* Ensure page 1 ends after first 3 roles */
+            /* Remove page breaks - keep everything on one page */
             .experience-item:nth-of-type(3) {
-                page-break-after: always;
+                page-break-after: auto;
             }
         }
         
@@ -566,9 +569,8 @@
             <div class="duration">Nov 2021 - Mar 2026</div>
         </div>
         <ul>
-            <li>Founded and scaled AI-powered EdTech startup from concept to revenue-generating business across UK and India</li>
-            <li>Mentored 100+ students with 50% job placement success, developing curriculum for Azure, AWS, GCP, Kubernetes, Terraform</li>
-            <li>Generated significant revenue through B2C enrollments and B2B corporate training partnerships</li>
+            <li>Founded and scaled AI-powered EdTech startup from concept to revenue-generating business, mentored 100+ students with 50% job placement success</li>
+            <li>Generated significant revenue through B2C enrollments and B2B corporate training partnerships across UK and India</li>
         </ul>
     </div>
     
@@ -582,9 +584,7 @@
         </div>
         <ul>
             <li>Directed platform engineering strategy serving 2M+ users, built and led team of 15+ engineers across platform, DevOps, and SRE functions</li>
-            <li>Architected self-service developer platforms using Terraform, GitOps, and policy-as-code reducing deployment time by 70%</li>
-            <li>Established observability frameworks with Azure Monitor achieving 99.95% uptime SLA</li>
-            <li>Drove cost optimization reducing cloud spend by 30% ($500K+ annual savings) through automation and rightsizing</li>
+            <li>Architected self-service developer platforms using Terraform, GitOps reducing deployment time by 70%, achieved 99.95% uptime, 30% cost reduction ($500K+ savings)</li>
         </ul>
     </div>
     
@@ -598,8 +598,7 @@
         </div>
         <ul>
             <li>Led technical strategy for Financial Planning Platform serving 10M+ customers, built team of 10+ engineers</li>
-            <li>Established DevSecOps standards, security guardrails, and compliance automation for SOC2, PCI-DSS, FCA regulations</li>
-            <li>Architected CI/CD pipelines reducing deployment time by 60%, achieved 99.9% uptime, 25% cost reduction</li>
+            <li>Established DevSecOps standards, security guardrails, compliance automation (SOC2, PCI-DSS, FCA), achieved 99.9% uptime, 25% cost reduction</li>
         </ul>
     </div>
     
@@ -613,8 +612,7 @@
         </div>
         <ul>
             <li>Directed GCP to Azure migration strategy, led team of 8+ engineers with zero-downtime approach</li>
-            <li>Architected Azure Landing Zones with governance, security guardrails, data pipelines processing 5M+ records daily</li>
-            <li>Built CI/CD for .NET Core and AKS reducing deployment time by 65%, achieved 99.95% uptime</li>
+            <li>Architected Azure Landing Zones with governance, security guardrails, data pipelines processing 5M+ records daily, 65% faster deployments</li>
         </ul>
     </div>
     
@@ -627,8 +625,7 @@
             <div class="duration">Jan 2021 - May 2022</div>
         </div>
         <ul>
-            <li>Directed DBaaS platform strategy, built team of 6+ engineers, defined roadmap across Azure, AWS, GCP</li>
-            <li>Architected multi-cloud database platform with security guardrails, 50+ instances, 40% cost reduction</li>
+            <li>Directed DBaaS platform strategy, built team of 6+ engineers, architected multi-cloud database platform with 50+ instances, 40% cost reduction</li>
             <li>Drove adoption across 15+ teams through training and enablement, implemented governance (RBAC, encryption, audit logging)</li>
         </ul>
     </div>
@@ -644,7 +641,6 @@
         <ul>
             <li>Led cloud migration strategy and architecture, directed DevOps transformation across 12+ teams</li>
             <li>Architected Azure infrastructure using Terraform, Bicep, ARM with IaC standards reducing deployment time by 70%</li>
-            <li>Initiated Self-Service Portal enabling infrastructure provisioning with governance and cost controls</li>
         </ul>
     </div>
     
