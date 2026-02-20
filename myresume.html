@@ -29,7 +29,45 @@
             }
             
             .download-button {
-                display: none;
+                display: none !important;
+            }
+            
+            /* Remove shadows and backgrounds for cleaner print */
+            .header {
+                box-shadow: none;
+                background: white;
+            }
+            
+            .profile-pic {
+                box-shadow: none;
+            }
+            
+            .experience-item {
+                box-shadow: none;
+                background: white;
+            }
+            
+            .skill-category {
+                box-shadow: none;
+                background: white;
+            }
+            
+            .certifications {
+                box-shadow: none;
+            }
+            
+            .summary {
+                box-shadow: none;
+                background: white;
+            }
+            
+            /* Ensure page breaks work properly */
+            .experience-item {
+                page-break-inside: avoid;
+            }
+            
+            h2 {
+                page-break-after: avoid;
             }
         }
         
