@@ -24,14 +24,15 @@
         
         @media print {
             @page {
-                margin: 0;
-                size: auto;
+                margin: 10mm 15mm;
+                size: A4;
             }
             
             body {
                 background: white;
-                padding: 12mm;
+                padding: 0;
                 margin: 0;
+                max-width: 100%;
             }
             
             .download-button {
@@ -60,6 +61,7 @@
             
             .certifications {
                 box-shadow: none;
+                background: white;
             }
             
             .summary {
