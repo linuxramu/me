@@ -23,9 +23,15 @@
         }
         
         @media print {
+            @page {
+                margin: 0;
+                size: auto;
+            }
+            
             body {
                 background: white;
                 padding: 12mm;
+                margin: 0;
             }
             
             .download-button {
