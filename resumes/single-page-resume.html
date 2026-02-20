@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ramu Gurrapu - Resume</title>
+    <title>Ramu Gurrapu - Cloud AIOps Senior Architect Resume</title>
     <style>
         * {
             margin: 0;
@@ -13,19 +13,23 @@
         
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            font-size: 9pt;
-            line-height: 1.35;
+            font-size: 10pt;
+            line-height: 1.4;
             color: #333;
             max-width: 210mm;
             margin: 0 auto;
-            padding: 12mm;
+            padding: 15mm;
             background: #f8f9fa;
         }
         
-        @media (max-width: 768px) {
+        @media print {
             body {
-                padding: 10mm;
-                font-size: 9pt;
+                background: white;
+                padding: 12mm;
+            }
+            
+            .download-button {
+                display: none;
             }
         }
         
@@ -58,265 +62,56 @@
             height: 20px;
         }
         
-        @media (max-width: 768px) {
-            .download-button {
-                position: static;
-                margin: 0 auto 20px;
-                width: 100%;
-                justify-content: center;
-            }
-        }
-        
-        @media print {
-            .download-button {
-                display: none;
-            }
-            
-            body {
-                background: white;
-                padding: 12mm;
-                font-size: 9pt;
-                line-height: 1.35;
-                max-width: 100%;
-            }
-            
-            .page-container {
-                display: block;
-            }
-            
-            h1 {
-                font-size: 20pt !important;
-                margin-bottom: 4px !important;
-            }
-            
-            .title {
-                font-size: 9pt !important;
-                margin-bottom: 5px !important;
-                line-height: 1.25 !important;
-            }
-            
-            .contact-info {
-                font-size: 8pt !important;
-                line-height: 1.3 !important;
-            }
-            
-            .contact-info span {
-                margin-right: 12px !important;
-                display: inline-block !important;
-            }
-            
-            h2 {
-                font-size: 11pt !important;
-                margin-top: 8px !important;
-                margin-bottom: 4px !important;
-                page-break-after: avoid;
-            }
-            
-            .summary {
-                font-size: 8.5pt !important;
-                padding: 8px !important;
-                margin-bottom: 6px !important;
-                line-height: 1.4 !important;
-                text-align: justify !important;
-            }
-            
-            .certifications {
-                padding: 5px 8px !important;
-                margin: 5px 0 !important;
-                font-size: 8pt !important;
-                line-height: 1.35 !important;
-            }
-            
-            .skills-grid {
-                gap: 4px !important;
-                margin-bottom: 6px !important;
-            }
-            
-            .skill-item {
-                padding: 4px 6px !important;
-                font-size: 8pt !important;
-                line-height: 1.3 !important;
-            }
-            
-            .experience-item {
-                margin-bottom: 6px !important;
-                padding: 6px 8px !important;
-                page-break-inside: avoid;
-            }
-            
-            .experience-header {
-                margin-bottom: 3px !important;
-            }
-            
-            .job-title {
-                font-size: 9.5pt !important;
-                line-height: 1.3 !important;
-            }
-            
-            .company {
-                font-size: 8.5pt !important;
-                margin-top: 2px !important;
-            }
-            
-            .duration {
-                font-size: 8pt !important;
-                white-space: nowrap !important;
-            }
-            
-            .experience-item ul {
-                margin-left: 16px !important;
-                margin-top: 3px !important;
-            }
-            
-            .experience-item li {
-                font-size: 8.5pt !important;
-                margin-bottom: 2px !important;
-                line-height: 1.4 !important;
-            }
-            
-            .header {
-                padding: 8px !important;
-                margin-bottom: 6px !important;
-            }
-            
-            .profile-pic {
-                width: 70px !important;
-                height: 70px !important;
-                margin-right: 15px !important;
-            }
-            
-            .education-item {
-                margin-bottom: 4px !important;
-            }
-            
-            .degree {
-                font-size: 8.5pt !important;
-                line-height: 1.3 !important;
-            }
-            
-            .institution {
-                font-size: 8pt !important;
-            }
-            
-            /* Additional Experience section - more compact */
-            h2:nth-of-type(3) + .education-item {
-                margin-bottom: 2px !important;
-            }
-            
-            h2:nth-of-type(3) + .education-item .degree {
-                font-size: 8pt !important;
-            }
-            
-            h2:nth-of-type(3) + .education-item .institution {
-                font-size: 7.5pt !important;
-            }
-        }
-        
         .header {
             display: flex;
             align-items: center;
-            margin-bottom: 6px;
-            padding-bottom: 4px;
+            margin-bottom: 8px;
+            padding: 10px;
             border-bottom: 3px solid #065cc2;
             background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
-            padding: 8px;
             border-radius: 8px;
             box-shadow: 0 3px 10px rgba(6, 92, 194, 0.1);
         }
         
-        @media (max-width: 768px) {
-            .header {
-                flex-direction: column;
-                text-align: center;
-            }
-        }
-        
         .profile-pic {
-            width: 70px;
-            height: 70px;
+            width: 80px;
+            height: 80px;
             border-radius: 50%;
             margin-right: 15px;
             object-fit: cover;
             border: 3px solid #065cc2;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            cursor: pointer;
             box-shadow: 0 3px 10px rgba(6, 92, 194, 0.2);
         }
         
-        .profile-pic:hover {
-            transform: scale(1.05);
-            box-shadow: 0 4px 15px rgba(6, 92, 194, 0.4);
-        }
-        
-        @media (max-width: 768px) {
-            .profile-pic {
-                margin-right: 0;
-                margin-bottom: 10px;
-                width: 70px;
-                height: 70px;
-            }
-        }
-        
-        .header-content {
-            flex: 1;
-        }
-        
         h1 {
-            font-size: 20pt;
+            font-size: 24pt;
             color: #065cc2;
             margin-bottom: 4px;
             font-weight: 700;
         }
         
-        @media (max-width: 768px) {
-            h1 {
-                font-size: 20pt;
-            }
-        }
-        
         .title {
-            font-size: 9pt;
+            font-size: 11pt;
             color: #666;
             margin-bottom: 5px;
-            line-height: 1.25;
-        }
-        
-        @media (max-width: 768px) {
-            .title {
-                font-size: 10pt;
-            }
+            line-height: 1.3;
+            font-weight: 600;
         }
         
         .contact-info {
-            font-size: 8pt;
+            font-size: 9pt;
             color: #555;
-            line-height: 1.3;
-        }
-        
-        @media (max-width: 768px) {
-            .contact-info {
-                font-size: 8pt;
-                display: flex;
-                flex-direction: column;
-                gap: 5px;
-            }
+            line-height: 1.4;
         }
         
         .contact-info span {
-            margin-right: 12px;
+            margin-right: 15px;
             display: inline-block;
-        }
-        
-        @media (max-width: 768px) {
-            .contact-info span {
-                margin-right: 0;
-            }
         }
         
         .contact-info a {
             color: #065cc2;
             text-decoration: none;
-            word-break: break-all;
         }
         
         .contact-info a:hover {
@@ -325,213 +120,154 @@
         
         .certifications {
             background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%);
-            padding: 5px 8px;
-            margin: 5px 0;
+            padding: 8px 10px;
+            margin: 8px 0;
             border-left: 4px solid #065cc2;
-            font-size: 8pt;
+            font-size: 9pt;
             border-radius: 5px;
             box-shadow: 0 2px 6px rgba(6, 92, 194, 0.1);
-            line-height: 1.35;
-        }
-        
-        @media (max-width: 768px) {
-            .certifications {
-                font-size: 8pt;
-                padding: 6px 10px;
-            }
         }
         
         h2 {
-            font-size: 11pt;
+            font-size: 13pt;
             color: #065cc2;
-            margin-top: 8px;
-            margin-bottom: 4px;
-            padding-bottom: 1px;
+            margin-top: 12px;
+            margin-bottom: 6px;
+            padding-bottom: 2px;
             border-bottom: 2px solid #065cc2;
             font-weight: 700;
         }
         
-        @media (max-width: 768px) {
-            h2 {
-                font-size: 11pt;
-            }
+        .summary {
+            font-size: 10pt;
+            text-align: justify;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, #ffffff 0%, #f9fbfd 100%);
+            padding: 10px;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            line-height: 1.5;
         }
         
-        .summary {
-            font-size: 8.5pt;
-            text-align: justify;
-            margin-bottom: 6px;
+        .skills-section {
+            margin-bottom: 10px;
+        }
+        
+        .skill-category {
+            margin-bottom: 8px;
             background: linear-gradient(135deg, #ffffff 0%, #f9fbfd 100%);
             padding: 8px;
             border-radius: 6px;
-            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            border-left: 3px solid #065cc2;
+            box-shadow: 0 2px 6px rgba(6, 92, 194, 0.08);
+        }
+        
+        .skill-category strong {
+            color: #065cc2;
+            font-size: 10pt;
+            display: block;
+            margin-bottom: 4px;
+        }
+        
+        .skill-category ul {
+            margin-left: 20px;
+            margin-top: 4px;
+        }
+        
+        .skill-category li {
+            font-size: 9.5pt;
+            margin-bottom: 2px;
             line-height: 1.4;
         }
         
-        @media (max-width: 768px) {
-            .summary {
-                font-size: 8.5pt;
-                padding: 10px;
-            }
-        }
-        
-        .two-column {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 8px;
-            margin-bottom: 0;
-        }
-        
-        @media (max-width: 768px) {
-            .two-column {
-                grid-template-columns: 1fr;
-                gap: 10px;
-            }
-        }
-        
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 4px;
-            margin-bottom: 6px;
-        }
-        
-        @media (max-width: 768px) {
-            .skills-grid {
-                grid-template-columns: 1fr;
-                gap: 6px;
-            }
-        }
-        
-        .skill-item {
-            background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
-            padding: 4px 6px;
-            border-radius: 4px;
-            font-size: 8pt;
-            border-left: 3px solid #065cc2;
-            box-shadow: 0 1px 4px rgba(6, 92, 194, 0.1);
-            line-height: 1.3;
-        }
-        
-        @media (max-width: 768px) {
-            .skill-item {
-                font-size: 7.5pt;
-                padding: 4px 6px;
-            }
-        }
-        
-        .skill-item strong {
-            color: #065cc2;
-        }
-        
         .experience-item {
-            margin-bottom: 6px;
+            margin-bottom: 10px;
             page-break-inside: avoid;
             background: linear-gradient(135deg, #ffffff 0%, #f9fbfd 100%);
-            padding: 6px 8px;
+            padding: 10px;
             border-radius: 6px;
             box-shadow: 0 2px 6px rgba(6, 92, 194, 0.08);
             border-left: 3px solid #065cc2;
-        }
-        
-        @media (max-width: 768px) {
-            .experience-item {
-                padding: 10px;
-            }
         }
         
         .experience-header {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            margin-bottom: 3px;
-        }
-        
-        @media (max-width: 768px) {
-            .experience-header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 5px;
-            }
+            margin-bottom: 4px;
         }
         
         .job-title {
             font-weight: bold;
-            font-size: 9.5pt;
+            font-size: 11pt;
             color: #065cc2;
             line-height: 1.3;
         }
         
         .company {
-            font-size: 8.5pt;
+            font-size: 10pt;
             color: #555;
             margin-top: 2px;
         }
         
         .duration {
-            font-size: 8pt;
+            font-size: 9pt;
             color: #888;
             font-style: italic;
             white-space: nowrap;
         }
         
-        .experience-item ul {
-            margin-left: 16px;
-            margin-top: 3px;
+        .project-section {
+            margin-top: 6px;
+            padding: 8px;
+            background: rgba(6, 92, 194, 0.03);
+            border-radius: 4px;
         }
         
-        .experience-item li {
-            font-size: 8.5pt;
-            margin-bottom: 2px;
-            line-height: 1.4;
-        }
-        
-        .education-item {
+        .project-title {
+            font-weight: 600;
+            color: #065cc2;
+            font-size: 10pt;
             margin-bottom: 4px;
         }
         
-        .degree {
-            font-weight: bold;
-            font-size: 8.5pt;
-            color: #065cc2;
-            line-height: 1.3;
+        .experience-item ul {
+            margin-left: 18px;
+            margin-top: 4px;
         }
         
-        .institution {
-            font-size: 8pt;
-            color: #666;
+        .experience-item li {
+            font-size: 9.5pt;
+            margin-bottom: 3px;
+            line-height: 1.4;
         }
         
-        @media print {
+        .highlight {
+            background: #fff3cd;
+            padding: 1px 3px;
+            border-radius: 2px;
+        }
+        
+        @media (max-width: 768px) {
             body {
                 padding: 10mm;
             }
-            .page-break {
-                page-break-before: always;
-            }
-        }
-        
-        .page-container {
-            display: block;
-        }
-        
-        .left-column, .right-column {
-            display: block;
-        }
-        
-        @media print {
-            .page-container {
-                display: grid;
-                grid-template-columns: 35% 65%;
-                gap: 8mm;
+            
+            .header {
+                flex-direction: column;
+                text-align: center;
             }
             
-            .left-column {
-                grid-column: 1;
+            .profile-pic {
+                margin-right: 0;
+                margin-bottom: 10px;
             }
             
-            .right-column {
-                grid-column: 2;
+            .download-button {
+                position: static;
+                margin: 0 auto 20px;
+                width: 100%;
+                justify-content: center;
             }
         }
     </style>
@@ -544,49 +280,80 @@
         Download as PDF
     </a>
     
-    <div class="page-container">
     <div class="header">
-        <a href="https://ramu.gurrapu.org" target="_blank">
-            <img src="../assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" class="profile-pic">
-        </a>
+        <img src="../assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" class="profile-pic">
         <div class="header-content">
             <h1>Ramu Gurrapu</h1>
-            <div class="title">Engineering Leader & Cloud Strategy Executive | Director/VP - Cloud Infrastructure, DevOps, SRE & AI/ML Platform Engineering</div>
+            <div class="title">Platform Engineering Leader | Cloud Strategy & Architecture | AIOps & Observability</div>
             <div class="contact-info">
-                <span>📧 <a href="mailto:ramuoncloud@gmail.com">ramuoncloud@gmail.com</a></span>
+                <span>📧 <a href="mailto:ramuoncloud@gmail.com">Email</a></span>
                 <span>📱 <a href="tel:+919299991020">+91 9299991020</a></span>
-                <span>🌐 <a href="https://ramu.gurrapu.org" target="_blank">ramu.gurrapu.org</a></span>
-                <span>🔗 <a href="https://linkedin.com/in/ramugurrapu" target="_blank">linkedin.com/in/ramugurrapu</a></span>
-                <span>💻 <a href="https://github.com/linuxramu" target="_blank">github.com/linuxramu</a></span>
-                <span>💻 <a href="https://github.com/techslateramu" target="_blank">github.com/techslateramu</a></span>
+                <span>🌐 <a href="https://ramu.gurrapu.org" target="_blank">Website</a></span>
+                <span>� <a href="https://linkedin.com/in/ramugurrapu" target="_blank">LinkedIn</a></span>
+                <span>💻 <a href="https://github.com/linuxramu" target="_blank">GitHub1</a></span>
+                <span>💻 <a href="https://github.com/techslateramu" target="_blank">GitHub2</a></span>
             </div>
         </div>
     </div>
     
     <div class="certifications">
         <strong>Certifications:</strong>
-        ✅ AWS Solutions Architect Professional | ✅ Azure Solutions Architect Expert | ✅ Google Cloud Architect | ✅ Azure Administrator (AZ-104) | ✅ HashiCorp Terraform Associate | 🎯 <strong>2026:</strong> AWS ML Specialty
+        ✅ AWS Solutions Architect Professional | ✅ Azure Solutions Architect Expert | ✅ Google Professional Cloud Architect | ✅ Azure Administrator (AZ-104) | ✅ HashiCorp Terraform Associate | 🎯 <strong>2026:</strong> AWS ML Specialty
     </div>
     
     <h2>Professional Summary</h2>
     <div class="summary">
-        Strategic technology executive with 23+ years leading enterprise digital transformation across Fortune 500 companies and global financial institutions. Proven track record of building and scaling high-performing engineering teams of 50+, driving $100M+ cloud migration programs, and delivering $10M+ in cost optimizations. Deep expertise in multi-cloud architecture (Azure, AWS, GCP), DevSecOps automation, Site Reliability Engineering (SRE), and AI/ML platform engineering. Successfully founded and scaled TechSlate Limited, an AI-powered EdTech startup serving 100+ students with 50% placement success. Demonstrated ability to architect enterprise-grade platforms serving millions of users while maintaining 99.95%+ uptime SLAs. Expert in establishing security guardrails, compliance frameworks (SOC2, PCI-DSS, FCA), and governance standards. Seeking VP/Director roles in Cloud Strategy Leadership, Platform Engineering, Head of DevOps/Infrastructure/SRE where I can drive innovation, build world-class teams, and deliver transformative business outcomes. <a href="full-resume.html" style="color: #065cc2; text-decoration: underline; font-weight: 600;">View Full Resume →</a>
+        Platform Engineering Leader with <strong>23+ years</strong> building and scaling cloud teams while driving digital transformation across AWS, Azure, and GCP. Led teams of 15+ engineers, managed multi-million dollar budgets, and delivered platforms serving millions of users with 99.9%+ uptime. Deep technical expertise in <span class="highlight">cloud architecture</span>, <span class="highlight">Kubernetes</span>, <span class="highlight">observability/SRE</span>, and <span class="highlight">AI/ML platforms</span>. Track record includes successful cloud migrations, landing zone implementations, and establishing DevOps/SRE practices across Fortune 500 companies. Balance strategic leadership with hands-on technical work—from solution design and customer consulting to writing infrastructure code and automation. Comfortable in both <strong>leadership positions</strong> (Associate Director, Principal Consultant) and <strong>technical roles</strong> delivering complex platform solutions.
     </div>
     
-    <h2>Core Competencies</h2>
-    <div class="skills-grid">
-        <div class="skill-item"><strong>Cloud:</strong> Azure, AWS, GCP</div>
-        <div class="skill-item"><strong>Containers:</strong> Kubernetes, Docker, AKS, EKS, GKE</div>
-        <div class="skill-item"><strong>IaC:</strong> Terraform, Bicep, ARM, CloudFormation</div>
-        <div class="skill-item"><strong>CI/CD:</strong> Jenkins, Azure DevOps, GitHub Actions, GitLab CI/CD</div>
-        <div class="skill-item"><strong>Data:</strong> Databricks, Data Factory, Glue, Redshift</div>
-        <div class="skill-item"><strong>AI/ML:</strong> Azure OpenAI, AWS Bedrock, LangChain</div>
-        <div class="skill-item"><strong>MLOps:</strong> MLflow, Kubeflow, Azure ML, SageMaker</div>
-        <div class="skill-item"><strong>Monitoring:</strong> Prometheus, Grafana, ELK, Azure Monitor</div>
-        <div class="skill-item"><strong>Languages:</strong> Python, Shell, PowerShell, Java</div>
+    <h2>Core Technical Competencies</h2>
+    <div class="skills-section">
+        <div class="skill-category">
+            <strong>Cloud Platform Engineering (AWS & Azure)</strong>
+            <ul>
+                <li><strong>Landing Zones:</strong> Enterprise landing zone design and implementation, multi-account/subscription architecture, network topology (hub-spoke, transit gateway), IAM/RBAC security models, compliance frameworks</li>
+                <li><strong>Hybrid Cloud:</strong> Hybrid connectivity solutions (ExpressRoute, Direct Connect, VPN), multi-cloud strategies, disaster recovery, business continuity planning</li>
+                <li><strong>Infrastructure Automation:</strong> Terraform, Bicep, ARM Templates, CloudFormation, Ansible, infrastructure pipelines</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>Cloud Native & Kubernetes</strong>
+            <ul>
+                <li><strong>Container Platforms:</strong> Kubernetes (EKS, AKS, GKE), Docker, Helm, container security, multi-tenancy</li>
+                <li><strong>Service Mesh & Networking:</strong> Istio, ingress controllers, network policies</li>
+                <li><strong>GitOps & Automation:</strong> ArgoCD, Flux, automated deployments, progressive delivery</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>Observability & SRE</strong>
+            <ul>
+                <li><strong>Monitoring & Logging:</strong> Prometheus, Grafana, ELK Stack, OpenTelemetry, Datadog, AppDynamics, New Relic, Azure Monitor, CloudWatch</li>
+                <li><strong>SRE Practices:</strong> SLI/SLO/SLA frameworks, error budgets, incident response, postmortems, on-call management</li>
+                <li><strong>Intelligent Operations:</strong> Anomaly detection, event correlation, auto-remediation, predictive alerts, capacity planning</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>AI/ML Platform Integration</strong>
+            <ul>
+                <li><strong>Cloud AI Services:</strong> Azure OpenAI, AWS Bedrock, SageMaker, Azure ML, Databricks</li>
+                <li><strong>MLOps:</strong> MLflow, Kubeflow, model deployment pipelines, feature engineering</li>
+                <li><strong>Operational AI:</strong> Automated log analysis, intelligent alerting, RCA automation, knowledge systems</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>Development & Automation</strong>
+            <ul>
+                <li><strong>Languages:</strong> Python, Shell/Bash, PowerShell, Java, Go</li>
+                <li><strong>CI/CD:</strong> Jenkins, GitHub Actions, GitLab CI, Azure DevOps, deployment automation</li>
+            </ul>
+        </div>
     </div>
     
-    <h2>Leadership Experience</h2>
+    <h2>Professional Experience - Project-Wise Details</h2>
     
     <div class="experience-item">
         <div class="experience-header">
@@ -597,65 +364,157 @@
             <div class="duration">Nov 2021 - Mar 2026</div>
         </div>
         <ul>
-            <li>Founded and scaled AI-powered EdTech startup from concept to revenue-generating business, mentored 100+ students with 50% job placement success</li>
-            <li>Generated significant revenue through B2C enrollments and B2B corporate training partnerships across UK and India</li>
+            <li>Founded and scaled AI-powered EdTech startup delivering cloud and DevOps training across UK and India</li>
+            <li>Developed comprehensive curriculum covering Azure, AWS, GCP, Kubernetes, Terraform, CI/CD, and observability tools</li>
+            <li>Mentored 100+ students with 50% job placement success in cloud engineering and DevOps roles</li>
+            <li>Generated significant revenue through B2C enrollments and B2B corporate training partnerships</li>
         </ul>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Director - Platform Engineering & Cloud Infrastructure</div>
+                <div class="job-title">Associate Director / Principal Consultant - Platform Engineering</div>
                 <div class="company">Royal Horticultural Society (RHS)</div>
             </div>
             <div class="duration">Mar 2025 - Mar 2026</div>
         </div>
-        <ul>
-            <li>Directed platform engineering strategy serving 2M+ users, built and led team of 15+ engineers across platform, DevOps, and SRE functions</li>
-            <li>Architected self-service developer platforms using Terraform, GitOps reducing deployment time by 70%, achieved 99.95% uptime, 30% cost reduction ($500K+ savings)</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: AI-Enabled Platform Engineering & Observability Transformation</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Built and led cross-functional team of 15+ engineers across platform engineering, DevOps, and SRE functions with hiring, mentoring, and performance management</li>
+                <li>Defined platform engineering strategy and roadmap aligned with business objectives serving 2M+ users</li>
+                <li>Drove organizational transformation from traditional ops to modern platform engineering culture</li>
+                <li>Managed $2M+ annual platform budget with FinOps accountability achieving 30% cost reduction ($500K+ savings)</li>
+                <li>Led stakeholder management across C-level executives, product teams, and external vendors</li>
+                <li>Established operational excellence practices, incident management processes, and SRE culture</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Architecture & Design:</strong> Designed Azure Landing Zones with hub-spoke network, centralized governance, security policies, and infrastructure-as-code using Terraform and Bicep</li>
+                <li><strong>Kubernetes Platform:</strong> Built AKS container platform with GitOps (ArgoCD), service mesh (Istio), auto-scaling, and multi-tenant architecture</li>
+                <li><strong>Observability & AIOps:</strong> Implemented full observability stack (Azure Monitor, Prometheus, Grafana, ELK) with AI-powered anomaly detection cutting MTTR by 60%</li>
+                <li><strong>SRE Implementation:</strong> Established SLI/SLO/error budget framework, automated incident workflows, chaos testing achieving 99.95% uptime</li>
+                <li><strong>AI Integration:</strong> Integrated Azure OpenAI for intelligent log analysis, automated RCA suggestions, predictive capacity planning, and operational knowledge retrieval</li>
+                <li><strong>Self-Service Platform:</strong> Built developer portal with IaC templates, automated provisioning, approval workflows, cost tracking reducing deployment time 70%</li>
+                <li><strong>Consulting & Training:</strong> Ran architecture workshops, technical training, and consulting sessions on cloud-native practices</li>
+                <li><strong>Hands-on Work:</strong> Wrote Terraform modules, Kubernetes configs, CI/CD pipelines, and Python automation for platform features</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Head of DevSecOps & Cloud Solutions</div>
+                <div class="job-title">Principal Consultant / Sr. Tech Manager - DevSecOps & Cloud Solutions</div>
                 <div class="company">HSBC via Mansion House Consulting</div>
             </div>
             <div class="duration">Sep 2023 - Feb 2025</div>
         </div>
-        <ul>
-            <li>Led technical strategy for Financial Planning Platform serving 10M+ customers, built team of 10+ engineers</li>
-            <li>Established DevSecOps standards, security guardrails, compliance automation (SOC2, PCI-DSS, FCA), achieved 99.9% uptime, 25% cost reduction</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: Legacy Infrastructure Modernization & EKS Migration</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Built and led team of 10+ engineers across DevSecOps, SRE, and cloud engineering for financial platform serving 10M+ customers</li>
+                <li>Defined modernization strategy and roadmap to migrate legacy infrastructure to containerized platform aligned with digital transformation goals</li>
+                <li>Managed vendor relationships, tool evaluations (Datadog, Snyk, SonarQube), and contract negotiations</li>
+                <li>Led cultural transformation from traditional ops to DevSecOps practices across 8+ development teams</li>
+                <li>Drove cost optimization achieving 25% reduction in infrastructure spend through containerization and resource optimization</li>
+                <li>Established incident management, on-call rotations, and postmortem culture improving MTTR by 60%</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Legacy Modernization:</strong> Led modernization of legacy infrastructure running shell scripts on standalone Linux machines to containerized workloads on EKS</li>
+                <li><strong>EKS Platform Build:</strong> Stood up production EKS clusters from scratch, migrated 100+ Jenkins jobs from independent Linux VMs to EKS pods with proper resource management and isolation</li>
+                <li><strong>Jenkins Modernization:</strong> Redesigned Jenkins architecture to run on EKS with dynamic pod provisioning, eliminating dependency on static Linux build servers</li>
+                <li><strong>Container Migration:</strong> Containerized legacy applications and batch jobs, created Docker images, Kubernetes manifests, and Helm charts for deployment automation</li>
+                <li><strong>DevSecOps Pipeline:</strong> Built CI/CD pipelines with Jenkins on EKS, integrated security scanning (Snyk, SonarQube), automated compliance checks for financial services regulations</li>
+                <li><strong>Observability Stack:</strong> Implemented Datadog APM, distributed tracing with OpenTelemetry, centralized logging with ELK for containerized workloads achieving full visibility</li>
+                <li><strong>Automation & Scripting:</strong> Developed Python and Shell automation to migrate legacy scripts to containerized jobs, implemented automated remediation workflows reducing manual interventions by 45%</li>
+                <li><strong>SRE & Reliability:</strong> Established SLO-based monitoring, error budgets, incident response procedures achieving 99.9% uptime with 60% faster deployment cycles</li>
+                <li><strong>Security & Compliance:</strong> Implemented security guardrails, automated compliance validation for SOC2, PCI-DSS, FCA regulations using AWS Config and custom policies</li>
+                <li><strong>Customer Consulting:</strong> Led architecture workshops with development teams, conducted technical reviews, and provided consulting on containerization and cloud-native patterns</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Director - Cloud Migration & Platform Strategy</div>
+                <div class="job-title">Principal Consultant / Associate Director - Cloud Migration</div>
                 <div class="company">Royal Horticultural Society via Client Server</div>
             </div>
             <div class="duration">Aug 2022 - Sep 2023</div>
         </div>
-        <ul>
-            <li>Directed GCP to Azure migration strategy, led team of 8+ engineers with zero-downtime approach</li>
-            <li>Architected Azure Landing Zones with governance, security guardrails, data pipelines processing 5M+ records daily, 65% faster deployments</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: GCP to Azure Migration & Platform Modernization</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Led team of 8+ engineers across cloud migration, platform engineering, and data engineering functions</li>
+                <li>Defined migration strategy and roadmap with executive stakeholders, managed $1.5M+ migration budget</li>
+                <li>Drove organizational change management for GCP to Azure transition across 6+ application teams</li>
+                <li>Established governance framework, operational processes, and knowledge transfer programs</li>
+                <li>Managed vendor relationships with Microsoft, conducted contract negotiations for Azure services</li>
+                <li>Led risk management, mitigation planning, and zero-downtime cutover strategy for production workloads</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Discovery & Assessment:</strong> Led comprehensive discovery phase with application dependency mapping, TCO analysis, migration wave planning, and risk assessment workshops</li>
+                <li><strong>Landing Zone Design:</strong> Hands-on architecture of Azure Landing Zones with management groups, subscription strategy, networking (hub-spoke with Azure Firewall), security baselines (Azure Policy, Defender), and governance policies</li>
+                <li><strong>Kubernetes Migration:</strong> Architected and executed GKE to AKS migration with Helm charts, service mesh implementation (Istio), GitOps workflows (ArgoCD), and automated deployment pipelines</li>
+                <li><strong>Data Platform:</strong> Designed and built Azure data pipelines using Data Factory, Databricks, and Synapse processing 5M+ records daily with data quality monitoring and lineage tracking</li>
+                <li><strong>Observability:</strong> Implemented Azure Monitor, Application Insights, Log Analytics with custom KQL queries, workbooks, and intelligent alerting with action groups</li>
+                <li><strong>CI/CD Modernization:</strong> Migrated from Jenkins to Azure DevOps with infrastructure pipelines (Terraform), automated testing (Pester, Terratest), deployment gates, and approval workflows reducing deployment time by 65%</li>
+                <li><strong>Reliability:</strong> Achieved 99.95% uptime post-migration with automated backup/restore (Azure Backup), DR testing, runbook automation, and incident response procedures</li>
+                <li><strong>Consulting & Training:</strong> Conducted architecture workshops, technical training sessions for development teams, and created comprehensive documentation and operational runbooks</li>
+                <li><strong>Hands-on Implementation:</strong> Personally developed Terraform modules, ARM templates, PowerShell scripts, and Azure DevOps pipelines for migration automation</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Head of Platform Engineering - DBaaS</div>
+                <div class="job-title">Principal Consultant / Sr. Manager - Platform Engineering</div>
                 <div class="company">Credit Suisse via Synechron</div>
             </div>
             <div class="duration">Jan 2021 - May 2022</div>
         </div>
-        <ul>
-            <li>Directed DBaaS platform strategy, built team of 6+ engineers, architected multi-cloud database platform with 50+ instances, 40% cost reduction</li>
-            <li>Drove adoption across 15+ teams through training and enablement, implemented governance (RBAC, encryption, audit logging)</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: Multi-Cloud Database-as-a-Service Platform</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Built and led team of 6+ engineers across platform engineering, database administration, and automation functions</li>
+                <li>Defined DBaaS platform strategy and roadmap aligned with enterprise data management goals serving 15+ internal teams</li>
+                <li>Managed platform budget, vendor relationships (AWS, Azure, GCP), and license optimization achieving 40% cost reduction</li>
+                <li>Drove adoption strategy with stakeholder engagement, training programs, and change management across organization</li>
+                <li>Established SLAs, support model, and operational processes for 50+ database instances</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Platform Architecture:</strong> Architected self-service database provisioning platform with automated lifecycle management (provisioning, scaling, backup/restore, patching), monitoring, and cost allocation</li>
+                <li><strong>Multi-Cloud Strategy:</strong> Designed unified control plane for RDS (PostgreSQL, MySQL), Azure SQL, Cloud SQL with consistent security policies, governance, and API-driven automation</li>
+                <li><strong>Automation:</strong> Hands-on development of Terraform modules, Ansible playbooks, and Python automation for database provisioning, scaling, maintenance windows, and self-healing capabilities</li>
+                <li><strong>Observability:</strong> Integrated Prometheus, Grafana, and CloudWatch for database performance monitoring, query analytics, slow query detection, and capacity planning with predictive alerting</li>
+                <li><strong>Security & Compliance:</strong> Implemented RBAC, encryption at rest/transit (TDE, SSL), audit logging, automated compliance reporting, and security scanning</li>
+                <li><strong>Consulting & Adoption:</strong> Led architecture workshops with application teams, created self-service documentation, conducted training sessions, and provided consulting on database design patterns</li>
+                <li><strong>RFP/RFI Participation:</strong> Contributed to technical evaluations for database technologies and cloud provider selection</li>
+                <li><strong>Hands-on Delivery:</strong> Personally wrote infrastructure code, automation scripts, and integration APIs for platform capabilities</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
@@ -666,47 +525,97 @@
             </div>
             <div class="duration">Apr 2019 - Dec 2021</div>
         </div>
-        <ul>
-            <li>Led cloud migration strategy and architecture, directed DevOps transformation across 12+ teams</li>
-            <li>Architected Azure infrastructure using Terraform, Bicep, ARM with IaC standards reducing deployment time by 70%</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: Azure Cloud Migration & DevOps Transformation</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Directed DevOps transformation across 12+ teams, driving cultural change from traditional ops to DevOps practices</li>
+                <li>Defined cloud strategy and migration roadmap for European Bank for Reconstruction and Development</li>
+                <li>Led change management initiatives, established DevOps CoE (Center of Excellence), and mentored architects and engineers</li>
+                <li>Managed stakeholder relationships across IT leadership, application teams, and business units</li>
+                <li>Established governance framework, operational processes, and best practices for cloud adoption</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Cloud Architecture:</strong> Designed Azure landing zones with networking architecture (hub-spoke, VNet peering), ExpressRoute connectivity for hybrid integration, and Azure AD identity integration</li>
+                <li><strong>Infrastructure as Code:</strong> Hands-on implementation of IaC standards using Terraform, Bicep, and ARM templates with modular design, reusable components, and CI/CD integration</li>
+                <li><strong>DevOps Pipeline:</strong> Built CI/CD pipelines with Azure DevOps, automated testing (unit, integration, security), security scanning (SAST/DAST), and deployment automation reducing deployment time by 70%</li>
+                <li><strong>Kubernetes Platform:</strong> Deployed AKS clusters with monitoring (Azure Monitor), logging (Log Analytics), automated scaling (HPA, cluster autoscaler), and security policies</li>
+                <li><strong>Self-Service Portal:</strong> Architected developer self-service portal for infrastructure provisioning with approval workflows, cost controls, and RBAC integration</li>
+                <li><strong>Observability:</strong> Implemented Azure Monitor, Log Analytics, and Application Insights with custom dashboards, KQL queries, and alerting rules</li>
+                <li><strong>Consulting & Training:</strong> Led architecture workshops, conducted DevOps training sessions, created technical documentation, and provided consulting on cloud-native patterns</li>
+                <li><strong>Hands-on Delivery:</strong> Personally developed Terraform modules, Azure DevOps pipelines, PowerShell scripts, and automation tools</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Senior DevOps Architect - Multi-Client Delivery</div>
+                <div class="job-title">Lead Consultant / Senior DevOps Architect - Multi-Client Delivery</div>
                 <div class="company">Cigniti-India (US/Canada Clients)</div>
             </div>
             <div class="duration">Mar 2017 - Mar 2019</div>
         </div>
-        <ul>
-            <li>Led DevOps transformation for 4+ international clients, generated $2M+ revenue through rapid POCs</li>
-            <li>Architected TFS to Azure DevOps migration for 10+ projects, built Docker strategies reducing costs by 35%</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: Multi-Client DevOps & Cloud Modernization</div>
+            <ul>
+                <li><strong>Scope:</strong> Led DevOps transformation and cloud modernization initiatives for 4+ international clients across banking, healthcare, and retail sectors</li>
+                <li><strong>Cloud Migration:</strong> Architected AWS and Azure migration strategies with lift-and-shift and re-platforming approaches</li>
+                <li><strong>CI/CD Modernization:</strong> Migrated TFS to Azure DevOps for 10+ projects with automated build, test, and deployment pipelines</li>
+                <li><strong>Containerization:</strong> Built Docker and Kubernetes strategies reducing infrastructure costs by 35% and improving deployment velocity</li>
+                <li><strong>Monitoring:</strong> Implemented monitoring solutions using Nagios, Splunk, and cloud-native tools for application and infrastructure visibility</li>
+                <li><strong>Consulting & POCs:</strong> Delivered rapid POCs and technical consulting generating $2M+ revenue through successful client engagements</li>
+            </ul>
+        </div>
     </div>
     
     <h2>Additional Experience</h2>
-    <div class="education-item">
-        <div class="degree">DevOps & Technical Delivery Manager</div>
-        <div class="institution">UnitedHealth Group (Optum) | 2013-2017</div>
+    <div class="experience-item">
+        <div class="job-title">DevOps & Technical Delivery Manager</div>
+        <div class="company">UnitedHealth Group (Optum) | 2013-2017</div>
+        <ul>
+            <li>Led DevOps initiatives and technical delivery for healthcare applications with CI/CD automation and infrastructure management</li>
+        </ul>
     </div>
-    <div class="education-item">
-        <div class="degree">Frontend Developer</div>
-        <div class="institution">CSC, India | 2011-2013</div>
+    
+    <div class="experience-item">
+        <div class="job-title">Frontend Developer</div>
+        <div class="company">CSC, India | 2011-2013</div>
+        <ul>
+            <li>Developed web applications and user interfaces for enterprise clients</li>
+        </ul>
     </div>
-    <div class="education-item">
-        <div class="degree">Developer & SDET</div>
-        <div class="institution">Various Companies | 2003-2011</div>
+    
+    <div class="experience-item">
+        <div class="job-title">Developer & SDET</div>
+        <div class="company">Various Companies (Rofous, Persistent Systems, Capgemini, Cadsys India) | 2003-2011</div>
+        <ul>
+            <li>Software development and test automation across multiple projects and technologies</li>
+        </ul>
     </div>
     
     <h2>Education</h2>
-    <div class="education-item">
-        <div class="degree">Bachelor of Technology - Information Technology</div>
-        <div class="institution">JNTU, Hyderabad, India</div>
+    <div class="experience-item">
+        <div class="job-title">Bachelor of Technology - Information Technology</div>
+        <div class="company">JNTU, Hyderabad, India</div>
     </div>
     
-    </div>
+    <h2>Key Achievements & Differentiators</h2>
+    <div class="experience-item">
+        <ul>
+            <li>✅ <strong>AI-Driven Operations:</strong> Successfully integrated AI/ML capabilities into observability platforms for anomaly detection, predictive alerting, and automated remediation</li>
+            <li>✅ <strong>Enterprise Scale:</strong> Delivered platforms serving 2M-10M+ users with 99.9-99.95% uptime SLAs</li>
+            <li>✅ <strong>Landing Zone Expertise:</strong> Designed and implemented enterprise landing zones across AWS and Azure with comprehensive governance</li>
+            <li>✅ <strong>Kubernetes at Scale:</strong> Architected production-grade Kubernetes platforms (EKS/AKS/GKE) with service mesh, GitOps, and automated operations</li>
+            <li>✅ <strong>Cost Optimization:</strong> Achieved 25-40% cost reductions through FinOps practices and AI-driven optimization</li>
+            <li>✅ <strong>Customer Consulting:</strong> Extensive experience in customer-facing engagements, architecture workshops, and RFP/RFI responses</li>
+            <li>✅ <strong>Team Leadership:</strong> Built and mentored teams of 6-15+ engineers across platform, DevOps, and SRE functions</li>
+        </ul>
     </div>
 </body>
 </html>

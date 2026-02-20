@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ramu Gurrapu - Full Resume</title>
+    <title>Ramu Gurrapu - Cloud AIOps Senior Architect Resume</title>
     <style>
         * {
             margin: 0;
@@ -13,19 +13,23 @@
         
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            font-size: 11pt;
-            line-height: 1.5;
+            font-size: 10pt;
+            line-height: 1.4;
             color: #333;
             max-width: 210mm;
             margin: 0 auto;
-            padding: 20mm;
+            padding: 15mm;
             background: #f8f9fa;
         }
         
-        @media (max-width: 768px) {
+        @media print {
             body {
-                padding: 10mm;
-                font-size: 10pt;
+                background: white;
+                padding: 12mm;
+            }
+            
+            .download-button {
+                display: none;
             }
         }
         
@@ -33,7 +37,7 @@
             position: fixed;
             top: 20px;
             right: 20px;
-            background: #065cc2;
+            background: linear-gradient(135deg, #065cc2 0%, #0449a0 100%);
             color: white;
             padding: 12px 24px;
             border-radius: 50px;
@@ -48,7 +52,7 @@
         }
         
         .download-button:hover {
-            background: #0449a0;
+            background: linear-gradient(135deg, #0449a0 0%, #065cc2 100%);
             transform: translateY(-2px);
             box-shadow: 0 6px 20px rgba(6, 92, 194, 0.4);
         }
@@ -58,118 +62,56 @@
             height: 20px;
         }
         
-        @media (max-width: 768px) {
-            .download-button {
-                position: static;
-                margin: 0 auto 20px;
-                width: 100%;
-                justify-content: center;
-            }
-        }
-        
-        @media print {
-            .download-button {
-                display: none;
-            }
-            
-            body {
-                background: white;
-                padding: 15mm;
-            }
-        }
-        
         .header {
             display: flex;
             align-items: center;
-            margin-bottom: 20px;
-            padding-bottom: 15px;
-            border-bottom: 4px solid #065cc2;
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-        }
-        
-        @media (max-width: 768px) {
-            .header {
-                flex-direction: column;
-                text-align: center;
-            }
+            margin-bottom: 8px;
+            padding: 10px;
+            border-bottom: 3px solid #065cc2;
+            background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(6, 92, 194, 0.1);
         }
         
         .profile-pic {
-            width: 100px;
-            height: 100px;
+            width: 80px;
+            height: 80px;
             border-radius: 50%;
-            margin-right: 25px;
+            margin-right: 15px;
             object-fit: cover;
-            border: 4px solid #065cc2;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            cursor: pointer;
-        }
-        
-        .profile-pic:hover {
-            transform: scale(1.05);
-            box-shadow: 0 4px 15px rgba(6, 92, 194, 0.4);
-        }
-        
-        @media (max-width: 768px) {
-            .profile-pic {
-                margin-right: 0;
-                margin-bottom: 15px;
-                width: 80px;
-                height: 80px;
-            }
-        }
-        
-        .header-content {
-            flex: 1;
+            border: 3px solid #065cc2;
+            box-shadow: 0 3px 10px rgba(6, 92, 194, 0.2);
         }
         
         h1 {
-            font-size: 28pt;
+            font-size: 24pt;
             color: #065cc2;
-            margin-bottom: 8px;
-        }
-        
-        @media (max-width: 768px) {
-            h1 {
-                font-size: 22pt;
-            }
+            margin-bottom: 4px;
+            font-weight: 700;
         }
         
         .title {
-            font-size: 14pt;
+            font-size: 11pt;
             color: #666;
-            margin-bottom: 10px;
-        }
-        
-        @media (max-width: 768px) {
-            .title {
-                font-size: 12pt;
-            }
+            margin-bottom: 5px;
+            line-height: 1.3;
+            font-weight: 600;
         }
         
         .contact-info {
-            font-size: 10pt;
+            font-size: 9pt;
             color: #555;
-            line-height: 1.8;
+            line-height: 1.4;
         }
         
-        @media (max-width: 768px) {
-            .contact-info {
-                font-size: 9pt;
-            }
-        }
-        
-        .contact-info div {
-            margin-bottom: 3px;
+        .contact-info span {
+            margin-right: 15px;
+            display: inline-block;
         }
         
         .contact-info a {
             color: #065cc2;
             text-decoration: none;
-            word-break: break-all;
         }
         
         .contact-info a:hover {
@@ -177,246 +119,155 @@
         }
         
         .certifications {
-            background: #f0f7ff;
-            padding: 12px 15px;
-            margin: 15px 0;
-            border-left: 5px solid #065cc2;
-            font-size: 10pt;
+            background: linear-gradient(135deg, #f0f7ff 0%, #e6f2ff 100%);
+            padding: 8px 10px;
+            margin: 8px 0;
+            border-left: 4px solid #065cc2;
+            font-size: 9pt;
             border-radius: 5px;
-        }
-        
-        @media (max-width: 768px) {
-            .certifications {
-                font-size: 9pt;
-                padding: 10px 12px;
-            }
+            box-shadow: 0 2px 6px rgba(6, 92, 194, 0.1);
         }
         
         h2 {
-            font-size: 16pt;
-            color: #065cc2;
-            margin-top: 20px;
-            margin-bottom: 12px;
-            padding-bottom: 5px;
-            border-bottom: 3px solid #065cc2;
-        }
-        
-        @media (max-width: 768px) {
-            h2 {
-                font-size: 14pt;
-            }
-        }
-        
-        h3 {
             font-size: 13pt;
             color: #065cc2;
-            margin-top: 15px;
-            margin-bottom: 8px;
-        }
-        
-        @media (max-width: 768px) {
-            h3 {
-                font-size: 11pt;
-            }
+            margin-top: 12px;
+            margin-bottom: 6px;
+            padding-bottom: 2px;
+            border-bottom: 2px solid #065cc2;
+            font-weight: 700;
         }
         
         .summary {
-            font-size: 11pt;
+            font-size: 10pt;
             text-align: justify;
-            margin-bottom: 15px;
-            line-height: 1.6;
-            background: white;
-            padding: 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-        }
-        
-        @media (max-width: 768px) {
-            .summary {
-                font-size: 10pt;
-                padding: 12px;
-            }
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, #ffffff 0%, #f9fbfd 100%);
+            padding: 10px;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+            line-height: 1.5;
         }
         
         .skills-section {
-            margin-bottom: 20px;
+            margin-bottom: 10px;
         }
         
         .skill-category {
-            margin-bottom: 12px;
-            padding: 10px;
-            background: white;
-            border-left: 4px solid #065cc2;
-            border-radius: 5px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-        }
-        
-        @media (max-width: 768px) {
-            .skill-category {
-                padding: 8px;
-            }
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, #ffffff 0%, #f9fbfd 100%);
+            padding: 8px;
+            border-radius: 6px;
+            border-left: 3px solid #065cc2;
+            box-shadow: 0 2px 6px rgba(6, 92, 194, 0.08);
         }
         
         .skill-category strong {
             color: #065cc2;
-            font-size: 11pt;
+            font-size: 10pt;
+            display: block;
+            margin-bottom: 4px;
         }
         
-        @media (max-width: 768px) {
-            .skill-category strong {
-                font-size: 10pt;
-            }
-        }
-        
-        .technical-summary {
-            margin-bottom: 20px;
-        }
-        
-        .tech-section {
-            margin-bottom: 20px;
-            background: white;
-            padding: 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-            page-break-inside: avoid;
-        }
-        
-        .tech-section h3 {
-            color: #065cc2;
-            font-size: 12pt;
-            margin-bottom: 10px;
-            padding-bottom: 5px;
-            border-bottom: 2px solid #065cc2;
-        }
-        
-        @media (max-width: 768px) {
-            .tech-section h3 {
-                font-size: 11pt;
-            }
-        }
-        
-        .tech-section ul {
+        .skill-category ul {
             margin-left: 20px;
-            margin-top: 8px;
+            margin-top: 4px;
         }
         
-        .tech-section li {
-            margin-bottom: 6px;
-            line-height: 1.6;
-        }
-        
-        .tech-section li strong {
-            color: #065cc2;
-            font-weight: 600;
-        }
-        
-        @media (max-width: 768px) {
-            .tech-section {
-                padding: 12px;
-            }
-            
-            .tech-section ul {
-                margin-left: 15px;
-            }
+        .skill-category li {
+            font-size: 9.5pt;
+            margin-bottom: 2px;
+            line-height: 1.4;
         }
         
         .experience-item {
-            margin-bottom: 20px;
+            margin-bottom: 10px;
             page-break-inside: avoid;
-            background: white;
-            padding: 15px;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-        }
-        
-        @media (max-width: 768px) {
-            .experience-item {
-                padding: 12px;
-            }
+            background: linear-gradient(135deg, #ffffff 0%, #f9fbfd 100%);
+            padding: 10px;
+            border-radius: 6px;
+            box-shadow: 0 2px 6px rgba(6, 92, 194, 0.08);
+            border-left: 3px solid #065cc2;
         }
         
         .experience-header {
             display: flex;
             justify-content: space-between;
             align-items: baseline;
-            margin-bottom: 8px;
-            background: #f0f7ff;
-            padding: 10px;
-            border-left: 4px solid #065cc2;
-            border-radius: 5px;
-        }
-        
-        @media (max-width: 768px) {
-            .experience-header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 8px;
-            }
+            margin-bottom: 4px;
         }
         
         .job-title {
             font-weight: bold;
-            font-size: 12pt;
+            font-size: 11pt;
             color: #065cc2;
+            line-height: 1.3;
         }
         
         .company {
-            font-size: 11pt;
+            font-size: 10pt;
             color: #555;
             margin-top: 2px;
         }
         
         .duration {
-            font-size: 10pt;
+            font-size: 9pt;
             color: #888;
             font-style: italic;
             white-space: nowrap;
         }
         
-        .project-name {
-            font-weight: bold;
-            color: #333;
-            margin-top: 5px;
-            font-size: 10.5pt;
+        .project-section {
+            margin-top: 6px;
+            padding: 8px;
+            background: rgba(6, 92, 194, 0.03);
+            border-radius: 4px;
+        }
+        
+        .project-title {
+            font-weight: 600;
+            color: #065cc2;
+            font-size: 10pt;
+            margin-bottom: 4px;
         }
         
         .experience-item ul {
-            margin-left: 25px;
-            margin-top: 8px;
+            margin-left: 18px;
+            margin-top: 4px;
         }
         
         .experience-item li {
-            font-size: 10.5pt;
-            margin-bottom: 5px;
-            line-height: 1.5;
+            font-size: 9.5pt;
+            margin-bottom: 3px;
+            line-height: 1.4;
         }
         
-        .education-item {
-            margin-bottom: 12px;
-            padding: 10px;
-            background: #f8f9fa;
-            border-left: 4px solid #065cc2;
+        .highlight {
+            background: #fff3cd;
+            padding: 1px 3px;
+            border-radius: 2px;
         }
         
-        .degree {
-            font-weight: bold;
-            font-size: 11pt;
-            color: #065cc2;
-        }
-        
-        .institution {
-            font-size: 10pt;
-            color: #666;
-            margin-top: 3px;
-        }
-        
-        .page-break {
-            page-break-before: always;
-        }
-        
-        @media print {
+        @media (max-width: 768px) {
             body {
-                padding: 15mm;
+                padding: 10mm;
+            }
+            
+            .header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .profile-pic {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+            
+            .download-button {
+                position: static;
+                margin: 0 auto 20px;
+                width: 100%;
+                justify-content: center;
             }
         }
     </style>
@@ -428,241 +279,81 @@
         </svg>
         Download as PDF
     </a>
+    
     <div class="header">
-        <a href="https://ramu.gurrapu.org" target="_blank">
-            <img src="../assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" class="profile-pic">
-        </a>
+        <img src="../assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" class="profile-pic">
         <div class="header-content">
             <h1>Ramu Gurrapu</h1>
-            <div class="title">Digital Transformation Leader & Technology Strategist | Mentor and Coach to High-Performing Teams | Cloud, DevOps, Data, GenAI & Agentic AI | Enabling Next-Gen Intelligent Enterprises</div>
+            <div class="title">Platform Engineering Leader | Cloud Strategy & Architecture | AIOps & Observability</div>
             <div class="contact-info">
-                <div>📧 Email: <a href="mailto:ramuoncloud@gmail.com">ramuoncloud@gmail.com</a></div>
-                <div>📱 India: <a href="tel:+919299991020">+91 9299991020</a></div>
-                <div>🌐 Website: <a href="https://ramu.gurrapu.org" target="_blank">ramu.gurrapu.org</a></div>
-                <div>🔗 LinkedIn: <a href="https://linkedin.com/in/ramugurrapu" target="_blank">linkedin.com/in/ramugurrapu</a></div>
-                <div>💻 GitHub: <a href="https://github.com/linuxramu" target="_blank">github.com/linuxramu</a> | <a href="https://github.com/techslateramu" target="_blank">github.com/techslateramu</a></div>
+                <span>📧 <a href="mailto:ramuoncloud@gmail.com">Email</a></span>
+                <span>📱 <a href="tel:+919299991020">+91 9299991020</a></span>
+                <span>🌐 <a href="https://ramu.gurrapu.org" target="_blank">Website</a></span>
+                <span>🔗 <a href="https://linkedin.com/in/ramugurrapu" target="_blank">LinkedIn</a></span>
+                <span>💻 <a href="https://github.com/linuxramu" target="_blank">GitHub1</a></span>
+                <span>💻 <a href="https://github.com/techslateramu" target="_blank">GitHub2</a></span>
             </div>
         </div>
     </div>
     
     <div class="certifications">
-        <strong>Professional Certifications:</strong><br>
-        ✅ AWS Certified Solutions Architect – Professional<br>
-        ✅ Microsoft Azure Solutions Architect Expert<br>
-        ✅ Google Professional Cloud Architect<br>
-        ✅ Microsoft Certified: Azure Administrator (AZ-104)<br>
-        ✅ Microsoft Certified: Azure Fundamentals (AZ-900)<br>
-        ✅ HashiCorp Certified: Terraform Associate<br>
-        <br>
-        🎯 <strong>Targeting 2026:</strong> AWS Machine Learning – Specialty OR Azure AI Engineer Associate
+        <strong>Certifications:</strong>
+        ✅ AWS Solutions Architect Professional | ✅ Azure Solutions Architect Expert | ✅ Google Professional Cloud Architect | ✅ Azure Administrator (AZ-104) | ✅ HashiCorp Terraform Associate | 🎯 <strong>2026:</strong> AWS ML Specialty
     </div>
     
     <h2>Professional Summary</h2>
     <div class="summary">
-        Strategic technology executive with 23+ years leading enterprise-scale digital transformation, cloud modernization, and next-generation platform innovation across global organizations. Proven record of driving complex $100M+ transformation programs for Fortune 500 enterprises spanning FinTech, Banking, Healthcare, and Public Sector. Recognized for building and scaling high-performance global engineering organizations, embedding DevOps and SRE operating models, and translating business strategy into technology roadmaps that accelerate growth, resilience, and operational efficiency. Deep expertise across multi-cloud, data platforms, and emerging GenAI and Agentic AI ecosystems. Founder of TechSlate Limited, focused on developing future-ready cloud and AI talent pipelines. Actively seeking VP/Director level positions in Cloud Strategy Leadership, AI/ML Platform Engineering, SRE Leadership, Enterprise Platform Modernization, Head of DevOps, Head of Infrastructure, and Head of SRE.
+        Platform Engineering Leader with <strong>23+ years</strong> building and scaling cloud teams while driving digital transformation across AWS, Azure, and GCP. Led teams of 15+ engineers, managed multi-million dollar budgets, and delivered platforms serving millions of users with 99.9%+ uptime. Deep technical expertise in <span class="highlight">cloud architecture</span>, <span class="highlight">Kubernetes</span>, <span class="highlight">observability/SRE</span>, and <span class="highlight">AI/ML platforms</span>. Track record includes successful cloud migrations, landing zone implementations, and establishing DevOps/SRE practices across Fortune 500 companies. Balance strategic leadership with hands-on technical work—from solution design and customer consulting to writing infrastructure code and automation. Comfortable in both <strong>leadership positions</strong> (Associate Director, Principal Consultant) and <strong>technical roles</strong> delivering complex platform solutions.
     </div>
     
     <h2>Core Technical Competencies</h2>
     <div class="skills-section">
         <div class="skill-category">
-            <strong>Cloud Platforms:</strong> Microsoft Azure (VMs, AKS, Functions, App Service, Storage, Networking, AAD, RBAC, Key Vault), AWS (EC2, Lambda, EKS, ECS, RDS, S3, VPC, IAM), Google Cloud Platform (Compute Engine, GKE, Cloud Storage, Cloud SQL)
+            <strong>Cloud Platform Engineering (AWS & Azure)</strong>
+            <ul>
+                <li><strong>Landing Zones:</strong> Enterprise landing zone design and implementation, multi-account/subscription architecture, network topology (hub-spoke, transit gateway), IAM/RBAC security models, compliance frameworks</li>
+                <li><strong>Hybrid Cloud:</strong> Hybrid connectivity solutions (ExpressRoute, Direct Connect, VPN), multi-cloud strategies, disaster recovery, business continuity planning</li>
+                <li><strong>Infrastructure Automation:</strong> Terraform, Bicep, ARM Templates, CloudFormation, Ansible, infrastructure pipelines</li>
+            </ul>
         </div>
+        
         <div class="skill-category">
-            <strong>Container & Orchestration:</strong> Kubernetes (AKS, EKS, GKE), Docker, Docker Swarm, Helm Charts, Istio, StatefulSets, ConfigMaps, Secrets, HPA
+            <strong>Cloud Native & Kubernetes</strong>
+            <ul>
+                <li><strong>Container Platforms:</strong> Kubernetes (EKS, AKS, GKE), Docker, Helm, container security, multi-tenancy</li>
+                <li><strong>Service Mesh & Networking:</strong> Istio, ingress controllers, network policies</li>
+                <li><strong>GitOps & Automation:</strong> ArgoCD, Flux, automated deployments, progressive delivery</li>
+            </ul>
         </div>
+        
         <div class="skill-category">
-            <strong>Infrastructure as Code:</strong> Terraform (Multi-Cloud), Ansible, ARM Templates, Bicep, CloudFormation
+            <strong>Observability & SRE</strong>
+            <ul>
+                <li><strong>Monitoring & Logging:</strong> Prometheus, Grafana, ELK Stack, OpenTelemetry, Datadog, AppDynamics, New Relic, Azure Monitor, CloudWatch</li>
+                <li><strong>SRE Practices:</strong> SLI/SLO/SLA frameworks, error budgets, incident response, postmortems, on-call management</li>
+                <li><strong>Intelligent Operations:</strong> Anomaly detection, event correlation, auto-remediation, predictive alerts, capacity planning</li>
+            </ul>
         </div>
+        
         <div class="skill-category">
-            <strong>CI/CD & DevOps:</strong> Jenkins (Declarative Pipelines, Shared Libraries), Azure DevOps (YAML Pipelines, Boards, Repos), GitHub Actions, GitLab CI/CD, GitOps (FluxCD, ArgoCD), Git (GitHub, GitLab, Bitbucket)
+            <strong>AI/ML Platform Integration</strong>
+            <ul>
+                <li><strong>Cloud AI Services:</strong> Azure OpenAI, AWS Bedrock, SageMaker, Azure ML, Databricks</li>
+                <li><strong>MLOps:</strong> MLflow, Kubeflow, model deployment pipelines, feature engineering</li>
+                <li><strong>Operational AI:</strong> Automated log analysis, intelligent alerting, RCA automation, knowledge systems</li>
+            </ul>
         </div>
+        
         <div class="skill-category">
-            <strong>Data Engineering:</strong> Azure Databricks, Azure Data Factory, Azure Data Lake, AWS Glue, AWS Redshift, SQL/NoSQL, CosmosDB, DataOps
-        </div>
-        <div class="skill-category">
-            <strong>AI/ML & MLOps:</strong> Azure OpenAI, AWS Bedrock, LangChain, RAG Architectures, MLflow, Kubeflow, Azure ML, SageMaker, Model Versioning, A/B Testing
-        </div>
-        <div class="skill-category">
-            <strong>Programming & Scripting:</strong> Python (Flask, FastAPI), Java, Shell Scripting, PowerShell, Groovy, Go, Ruby
-        </div>
-        <div class="skill-category">
-            <strong>Monitoring & Observability:</strong> Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana), Azure Monitor, Application Insights, Log Analytics
-        </div>
-        <div class="skill-category">
-            <strong>Additional Tools:</strong> Cloudflare (DNS & Serverless POCs), SonarQube, Selenium, Nginx, API Management, Service Mesh, Linux Administration, Networking (VNets, Subnets, VPN, Load Balancers)
-        </div>
-    </div>
-    
-    <div class="page-break"></div>
-    
-    <h2>Technical Skills Deep Dive</h2>
-    
-    <div class="technical-summary">
-        <div class="tech-section">
-            <h3>General</h3>
+            <strong>Development & Automation</strong>
             <ul>
-                <li>23 years of extensive experience in the IT industry, with a diverse background in roles such as DevOps Consultant, Data Engineer, Front-End Developer, Senior Delivery Manager, QA Architect, and Scrum Master</li>
-                <li>Around 12 years of experience as a DevOps Engineer, working with Microsoft Azure, AWS, GCP, and various DevOps and data technologies</li>
-                <li>Over 4 years of expertise as a dedicated Azure and AWS Data Engineer, specializing in designing and optimizing data pipelines</li>
-                <li>Proficient in leveraging Azure services such as Databricks, Azure Data Lake, and Azure Data Factory, as well as AWS services like Redshift and Glue, to streamline data processing and storage solutions</li>
-                <li>Actively involved in Agile ceremonies as part of daily activities, collaborating closely with Application Development teams, Product Owners, and the Architecture team as needed</li>
-                <li>Strong ability to collaborate with diverse teams, including Product, Business, Management, Architecture, and Development teams, to drive discussions on cloud adoption, migrations, and cloud readiness assessments</li>
-                <li>Hands-on expertise in cloud technologies for pipelines, infrastructure provisioning, configurations, deployments, data pipelines, and all stages of CI/CD and automation</li>
-                <li>Experience in various cloud service models, including IaaS, PaaS, and SaaS, with hands-on support for deployment models across private, public, and hybrid clouds</li>
-                <li>Deep understanding of DevOps, GitOps, AIOps, SecOps, MLOps, DataOps, and the AI-driven development culture</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Microsoft Azure</h3>
-            <ul>
-                <li><strong>Compute Components:</strong> Proficient in Virtual Machines, VM Scale Sets, Azure Functions, Azure App Service, and Azure Batch Service</li>
-                <li><strong>Storage Components:</strong> Experienced with Azure File Storage, Azure Tables, Blob Storage, Azure Queues, Cosmos DB, and SQL Databases</li>
-                <li><strong>Networking:</strong> Strong understanding of VNets, Subnets, CIDR address blocks, DNS settings, security policies, routing, and ExpressRoute</li>
-                <li><strong>Authentication & Authorization:</strong> Expertise in Azure Active Directory (AAD), AD Connect, Role-based Access Control (RBAC), Azure Key Vault, and user administration</li>
-                <li><strong>Azure Kubernetes Service (AKS):</strong> Extensive experience in managing and deploying containerized applications</li>
-                <li><strong>Other Azure Services:</strong> Hands-on experience with Resource Groups, AZURE PaaS offerings (Azure Functions, App Service Plans, Application Insights, Log Analytics Workspace, Container Registries, API Management Service, Monitoring, Web Services, and Mobile Services)</li>
-                <li><strong>Infrastructure as Code (IaC):</strong> Strong knowledge of ARM Templates, with an ongoing transition to Bicep for infrastructure automation</li>
-                <li><strong>Automation & Disaster Recovery:</strong> Skilled in automation, backups, snapshots, and restoration processes</li>
-                <li><strong>Azure Machine Learning:</strong> Solid understanding of Azure ML Studio, including Notebooks, Data, Jobs, Pipelines, Environments, Compute Clusters, and Data Labeling</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Amazon Web Services (AWS)</h3>
-            <ul>
-                <li><strong>COMPUTE Components:</strong> Proficient in EC2, AWS Lambda, AWS App Runner, and Lightsail</li>
-                <li><strong>Container Solutions:</strong> Experienced with Amazon EKS and ECS, utilizing AWS Fargate for serverless container orchestration, along with Amazon Elastic Container Registry (ECR) for image storage</li>
-                <li><strong>Data Resources:</strong> Strong expertise in AWS RDS, DynamoDB, Amazon DocumentDB, Redshift, and AWS Glue for data processing and management</li>
-                <li><strong>Storage Services:</strong> Hands-on experience with Amazon S3 and Elastic File System (EFS)</li>
-                <li><strong>Networking Components:</strong> In-depth knowledge of VPC, including Subnets, Route Tables, Internet Gateway, Peering, Security Groups, Firewalls, and VPN configurations</li>
-                <li><strong>API Management:</strong> Experience with Amazon API Gateway for managing and securing APIs</li>
-                <li><strong>Identity & Access Management (IAM):</strong> Proficient in configuring IAM roles, policies, and permissions for secure access control</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Google Cloud Platform (GCP)</h3>
-            <ul>
-                <li><strong>Compute Services:</strong> Proficient in Compute Engine, Batch, VMware Engine, and Kubernetes Engine</li>
-                <li><strong>Storage Services:</strong> Experience with Cloud Storage and Filestore for scalable and reliable data storage</li>
-                <li><strong>Serverless Components:</strong> Hands-on knowledge of Cloud Run, App Engine, and Cloud Functions for serverless computing</li>
-                <li><strong>Databases:</strong> Familiar with Cloud SQL, Datastore, Firestore, Spanner, Database Migration Service, Neo4j, and Redis</li>
-                <li><strong>Container & Source Code Management:</strong> Experience with Container Registry and Source Repositories</li>
-                <li><strong>API & Task Management:</strong> Knowledge of API Gateway, Cloud Scheduler, and Cloud Tasks for automating workflows and managing API services</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Docker & Kubernetes</h3>
-            <ul>
-                <li><strong>Container Orchestration:</strong> Strong understanding of Docker, Docker Swarm, and Docker Stack for managing containerized applications</li>
-                <li><strong>Container Development:</strong> Hands-on experience in writing Dockerfiles and Docker Compose files for efficient container deployment</li>
-                <li><strong>Best Practices:</strong> Familiar with industry best practices for packaging and optimizing Docker images to enhance performance, security, and scalability</li>
-                <li><strong>Kubernetes Architecture:</strong> Strong understanding of Kubernetes architecture and container orchestration</li>
-                <li><strong>Kubernetes Master Components:</strong> Knowledge of key master components, including API Server, Controller Manager, Scheduler, and Etcd</li>
-                <li><strong>Workloads & Configurations:</strong> Hands-on experience in writing Kubernetes deployments, StatefulSets, ConfigMaps, and Secrets</li>
-                <li><strong>Cluster Management:</strong> Good understanding of Namespaces, Volumes, Nodes, Node Affinity, and Horizontal Pod Autoscaler (HPA)</li>
-                <li><strong>Networking & Scaling:</strong> Well-versed in Kubernetes concepts such as Services, Load Balancers, Replicas, and Shared Resources</li>
-                <li><strong>Command-Line Proficiency:</strong> Extensive hands-on experience with KUBECTL commands for cluster management</li>
-                <li><strong>Azure Kubernetes Service (AKS):</strong> Expertise in deploying microservices using AKS, including managing Deployments, StatefulSets, Helm Charts, scaling applications, monitoring logs, and managing nodes (attaching/detaching)</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Terraform - Infrastructure as Code</h3>
-            <ul>
-                <li><strong>Infrastructure Provisioning:</strong> Extensive hands-on experience in writing Terraform code for provisioning infrastructure</li>
-                <li><strong>Terraform Concepts:</strong> Well-versed in Terraform fundamentals, including init, plan, apply, resource management, providers, state files, remote storage, backend configuration, and dynamic blocks</li>
-                <li><strong>Multi-Cloud Expertise:</strong> Strong understanding of Terraform providers for Azure (azurerm), AWS, and GCP, enabling efficient infrastructure deployment across cloud platforms</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Code Repositories & Version Control</h3>
-            <ul>
-                <li><strong>Repository Management:</strong> Strong understanding of centralized and distributed version control systems</li>
-                <li><strong>Version Control Tools:</strong> Hands-on experience with GitHub, GitLab, Bitbucket, Azure Repos, SVN, and VSS</li>
-                <li><strong>Git Expertise:</strong> Proficient in Git, including branching and tagging strategies, pull requests, merges, and integrating Git hooks with CI/CD tools like Jenkins</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Helm - Kubernetes Package Manager</h3>
-            <ul>
-                <li><strong>Helm Chart Development:</strong> Strong understanding and hands-on experience in writing Helm charts for Kubernetes deployments</li>
-                <li><strong>Helm Versions & Architecture:</strong> Familiar with the differences between Helm 2 and Helm 3, including the transition from Tiller-based to Tiller-less architecture</li>
-                <li><strong>Helm Operations:</strong> Proficient in using Helm for installation, upgrades, rollbacks, and implementing deployment strategies</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>CI/CD Pipelines</h3>
-            <ul>
-                <li><strong>Jenkins Pipeline Development:</strong> Extensive experience in writing declarative pipelines using Jenkins for CI/CD automation</li>
-                <li><strong>Shared Library Management:</strong> Knowledge of versioning shared libraries to streamline pipeline maintenance and reuse across multiple projects</li>
-                <li><strong>Multi-Branch Pipelines:</strong> Hands-on implementation of multi-branch pipelines in Jenkins for dynamic and scalable CI/CD workflows</li>
-                <li><strong>Terraform Integration:</strong> Experience in writing Terraform pipelines using Azure DevOps Pipelines for infrastructure automation</li>
-                <li><strong>Azure DevOps & Marketplace:</strong> Familiar with leveraging Azure Marketplace plugins to enhance pipeline functionality and automation</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Azure DevOps</h3>
-            <ul>
-                <li><strong>Azure DevOps Boards:</strong> Strong knowledge of using Azure DevOps Boards for managing day-to-day sprint activities, including backlog management, sprint planning, and task tracking</li>
-                <li><strong>Version Control & Pipelines:</strong> Experience with Azure DevOps Repos for source code management, and Pipelines (Build & Release) for continuous integration and delivery</li>
-                <li><strong>Test Plans & Artifacts:</strong> Proficient in using Azure DevOps Test Plans for managing test cases, and Artifacts for managing package versions</li>
-                <li><strong>Agile Ceremonies with Wiki:</strong> Skilled in utilizing Azure DevOps Wiki to document and track Agile ceremonies, including Sprint Planning, Retrospectives, and Review meetings</li>
-                <li><strong>YAML Pipelines:</strong> Extensive hands-on experience in writing YAML-based pipelines in Azure DevOps for both application CI/CD and infrastructure automation, as well as other utilities</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Networking</h3>
-            <ul>
-                <li><strong>Networking Concepts:</strong> Strong understanding of networking concepts including VNets, Subnets, CIDR blocks, DNS settings, VPN Gateway, and Peering</li>
-                <li><strong>Advanced Networking:</strong> Familiar with Routing Tables, ExpressRoute, Azure Backbone, Private Endpoints, Firewalls, Azure Front Door, Load Balancer, and Network Watcher for managing and optimizing cloud networking</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Coding & Programming</h3>
-            <ul>
-                <li><strong>Programming Languages:</strong> Strong knowledge of programming and scripting languages including Java, Python, Go, Ruby, Shell, and PowerShell</li>
-                <li><strong>Code Editors:</strong> Hands-on experience with code editors such as VS Code, Eclipse, IntelliJ, and PyCharm</li>
-                <li><strong>Python Development:</strong> Extensive experience working with Python, including building applications using Python Flask and FastAPI frameworks</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Linux</h3>
-            <ul>
-                <li><strong>Linux Commands:</strong> Strong understanding of Linux commands, including file systems, folder structure, file permissions, log management, debugging, patches, SSH keys, and server maintenance</li>
-                <li><strong>Shell Scripting:</strong> Extensive hands-on experience in writing efficient shell scripts for automation and system administration tasks</li>
-            </ul>
-        </div>
-        
-        <div class="tech-section">
-            <h3>Additional Tools & Technologies</h3>
-            <ul>
-                <li><strong>Configuration Management:</strong> Ansible for automation and configuration management</li>
-                <li><strong>Databases:</strong> SQL, PL/SQL for relational database management</li>
-                <li><strong>Project Management Tools:</strong> Jira, Confluence, VersionOne for Agile project management and documentation</li>
-                <li><strong>Testing & Quality Assurance:</strong> Selenium, UFT (Unified Functional Testing), Cypress for automated testing</li>
-                <li><strong>Monitoring & Observability:</strong> ELK Stack (Elasticsearch, Logstash, Kibana) for log aggregation and analysis</li>
-                <li><strong>Code Quality:</strong> SonarQube for static code analysis and quality gates</li>
-                <li><strong>Service Mesh:</strong> Istio for microservices traffic management, security, and observability</li>
-                <li><strong>GitOps:</strong> FluxCD for continuous delivery and GitOps workflows</li>
-                <li><strong>Web Server:</strong> Nginx for reverse proxy, load balancing, and web serving</li>
-                <li><strong>Data Formats:</strong> JSON, YAML for configuration and data interchange</li>
+                <li><strong>Languages:</strong> Python, Shell/Bash, PowerShell, Java, Go</li>
+                <li><strong>CI/CD:</strong> Jenkins, GitHub Actions, GitLab CI, Azure DevOps, deployment automation</li>
             </ul>
         </div>
     </div>
     
-    <div class="page-break"></div>
-    
-    <h2>Professional Experience</h2>
+    <h2>Professional Experience - Project-Wise Details</h2>
     
     <div class="experience-item">
         <div class="experience-header">
@@ -672,103 +363,158 @@
             </div>
             <div class="duration">Nov 2021 - Mar 2026</div>
         </div>
-        <div class="project-name">EdTech Leadership & Business Strategy</div>
         <ul>
-            <li>Founded and scaled AI-powered EdTech startup from concept to revenue-generating business, establishing operations across UK and India with focus on experiential cloud and DevOps training</li>
-            <li>Personally mentored 100+ students with 50% job placement success rate in UK Digital Sector, developing comprehensive curriculum covering Azure, AWS, GCP, Kubernetes, Terraform, and CI/CD</li>
-            <li>Designed and implemented AI-driven learning platform with automated progress tracking, personalized learning paths, and real-world project-based assessments</li>
-            <li>Developed horizontal and vertical scaling strategies generating significant revenue through B2C student enrollments and B2B corporate training partnerships</li>
-            <li>Built strategic partnerships with UK enterprises for talent pipeline development, contributing to digital skills gap reduction in cloud and DevOps domains</li>
-            <li>Established technical roadmap, curriculum design, and hands-on mentorship programs combining theoretical knowledge with practical industry experience</li>
-            <li>Managed end-to-end business operations including marketing, sales, delivery, student success, and financial management demonstrating entrepreneurial leadership</li>
+            <li>Founded and scaled AI-powered EdTech startup delivering cloud and DevOps training across UK and India</li>
+            <li>Developed comprehensive curriculum covering Azure, AWS, GCP, Kubernetes, Terraform, CI/CD, and observability tools</li>
+            <li>Mentored 100+ students with 50% job placement success in cloud engineering and DevOps roles</li>
+            <li>Generated significant revenue through B2C enrollments and B2B corporate training partnerships</li>
         </ul>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Director - Platform Engineering & Cloud Infrastructure</div>
-                <div class="company">Royal Horticultural Society (RHS), UK</div>
+                <div class="job-title">Associate Director / Principal Consultant - Platform Engineering</div>
+                <div class="company">Royal Horticultural Society (RHS)</div>
             </div>
             <div class="duration">Mar 2025 - Mar 2026</div>
         </div>
-        <div class="project-name">Platform Engineering & Cloud Modernization Leadership</div>
-        <ul>
-            <li>Directed platform engineering strategy and roadmap, establishing enterprise-wide standards across Azure cloud infrastructure serving 2M+ users</li>
-            <li>Built and led cross-functional engineering team of 15+ engineers across platform, DevOps, and SRE functions with focus on performance and reliability</li>
-            <li>Architected self-service developer platforms using Infrastructure as Code (Terraform), GitOps practices, and policy-as-code guardrails reducing deployment time by 70%</li>
-            <li>Established comprehensive observability and performance monitoring frameworks with Azure Monitor, Application Insights achieving 99.95% uptime SLA</li>
-            <li>Led migration of legacy workloads to containerized platforms (AKS, Azure Container Apps) with zero-downtime strategy and security-first approach</li>
-            <li>Implemented platform security controls including Azure Policy, RBAC, network segmentation, and compliance automation for SOC2/ISO27001 standards</li>
-            <li>Built CI/CD pipelines and deployment automation using Azure DevOps and GitHub Actions for platform services</li>
-            <li>Drove platform cost optimization initiatives reducing cloud spend by 30% ($500K+ annual savings) through resource rightsizing and automation</li>
-            <li>Mentored engineering teams on platform engineering best practices, SRE principles, cloud-native architecture, and established technical excellence culture</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: AI-Enabled Platform Engineering & Observability Transformation</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Built and led cross-functional team of 15+ engineers across platform engineering, DevOps, and SRE functions with hiring, mentoring, and performance management</li>
+                <li>Defined platform engineering strategy and roadmap aligned with business objectives serving 2M+ users</li>
+                <li>Drove organizational transformation from traditional ops to modern platform engineering culture</li>
+                <li>Managed $2M+ annual platform budget with FinOps accountability achieving 30% cost reduction ($500K+ savings)</li>
+                <li>Led stakeholder management across C-level executives, product teams, and external vendors</li>
+                <li>Established operational excellence practices, incident management processes, and SRE culture</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Architecture & Design:</strong> Designed Azure Landing Zones with hub-spoke network, centralized governance, security policies, and infrastructure-as-code using Terraform and Bicep</li>
+                <li><strong>Kubernetes Platform:</strong> Built AKS container platform with GitOps (ArgoCD), service mesh (Istio), auto-scaling, and multi-tenant architecture</li>
+                <li><strong>Observability & AIOps:</strong> Implemented full observability stack (Azure Monitor, Prometheus, Grafana, ELK) with AI-powered anomaly detection cutting MTTR by 60%</li>
+                <li><strong>SRE Implementation:</strong> Established SLI/SLO/error budget framework, automated incident workflows, chaos testing achieving 99.95% uptime</li>
+                <li><strong>AI Integration:</strong> Integrated Azure OpenAI for intelligent log analysis, automated RCA suggestions, predictive capacity planning, and operational knowledge retrieval</li>
+                <li><strong>Self-Service Platform:</strong> Built developer portal with IaC templates, automated provisioning, approval workflows, cost tracking reducing deployment time 70%</li>
+                <li><strong>Consulting & Training:</strong> Ran architecture workshops, technical training, and consulting sessions on cloud-native practices</li>
+                <li><strong>Hands-on Work:</strong> Wrote Terraform modules, Kubernetes configs, CI/CD pipelines, and Python automation for platform features</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Head of DevSecOps & Cloud Solutions</div>
-                <div class="company">HSBC via Mansion House Consulting, UK</div>
+                <div class="job-title">Principal Consultant / Sr. Tech Manager - DevSecOps & Cloud Solutions</div>
+                <div class="company">HSBC via Mansion House Consulting</div>
             </div>
             <div class="duration">Sep 2023 - Feb 2025</div>
         </div>
-        <div class="project-name">Financial Planning Platform (FPU)</div>
-        <ul>
-            <li>Led technical strategy and architecture for Financial Planning Platform transformation serving 10M+ customers, aligning cloud solutions with business objectives and regulatory compliance requirements</li>
-            <li>Established enterprise-wide DevSecOps standards, security guardrails, and compliance automation frameworks ensuring SOC2, PCI-DSS, and FCA regulatory adherence</li>
-            <li>Directed cloud infrastructure strategy on GCP, implementing security controls, data encryption, network segmentation, and zero-trust architecture for financial data processing</li>
-            <li>Built and mentored cross-functional team of 10+ engineers across DevOps, security, and data engineering disciplines with focus on performance and reliability</li>
-            <li>Architected automated CI/CD pipelines using Ansible, Jenkins, and GitOps practices reducing deployment time by 60% while maintaining security and compliance standards</li>
-            <li>Implemented data masking, encryption, and tokenization solutions using Python and Avro conversion ensuring data privacy and regulatory compliance across environments</li>
-            <li>Established performance monitoring and observability frameworks achieving 99.9% uptime SLA and reducing MTTR by 50% through proactive incident management</li>
-            <li>Drove cost optimization initiatives reducing cloud infrastructure spend by 25% through resource rightsizing, automation, and efficient architecture patterns</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: Legacy Infrastructure Modernization & EKS Migration</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Built and led team of 10+ engineers across DevSecOps, SRE, and cloud engineering for financial platform serving 10M+ customers</li>
+                <li>Defined modernization strategy and roadmap to migrate legacy infrastructure to containerized platform aligned with digital transformation goals</li>
+                <li>Managed vendor relationships, tool evaluations (Datadog, Snyk, SonarQube), and contract negotiations</li>
+                <li>Led cultural transformation from traditional ops to DevSecOps practices across 8+ development teams</li>
+                <li>Drove cost optimization achieving 25% reduction in infrastructure spend through containerization and resource optimization</li>
+                <li>Established incident management, on-call rotations, and postmortem culture improving MTTR by 60%</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Legacy Modernization:</strong> Led modernization of legacy infrastructure running shell scripts on standalone Linux machines to containerized workloads on EKS</li>
+                <li><strong>EKS Platform Build:</strong> Stood up production EKS clusters from scratch, migrated 100+ Jenkins jobs from independent Linux VMs to EKS pods with proper resource management and isolation</li>
+                <li><strong>Jenkins Modernization:</strong> Redesigned Jenkins architecture to run on EKS with dynamic pod provisioning, eliminating dependency on static Linux build servers</li>
+                <li><strong>Container Migration:</strong> Containerized legacy applications and batch jobs, created Docker images, Kubernetes manifests, and Helm charts for deployment automation</li>
+                <li><strong>DevSecOps Pipeline:</strong> Built CI/CD pipelines with Jenkins on EKS, integrated security scanning (Snyk, SonarQube), automated compliance checks for financial services regulations</li>
+                <li><strong>Observability Stack:</strong> Implemented Datadog APM, distributed tracing with OpenTelemetry, centralized logging with ELK for containerized workloads achieving full visibility</li>
+                <li><strong>Automation & Scripting:</strong> Developed Python and Shell automation to migrate legacy scripts to containerized jobs, implemented automated remediation workflows reducing manual interventions by 45%</li>
+                <li><strong>SRE & Reliability:</strong> Established SLO-based monitoring, error budgets, incident response procedures achieving 99.9% uptime with 60% faster deployment cycles</li>
+                <li><strong>Security & Compliance:</strong> Implemented security guardrails, automated compliance validation for SOC2, PCI-DSS, FCA regulations using AWS Config and custom policies</li>
+                <li><strong>Customer Consulting:</strong> Led architecture workshops with development teams, conducted technical reviews, and provided consulting on containerization and cloud-native patterns</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Director - Cloud Migration & Platform Strategy</div>
-                <div class="company">Royal Horticultural Society via Client Server, UK</div>
+                <div class="job-title">Principal Consultant / Associate Director - Cloud Migration</div>
+                <div class="company">Royal Horticultural Society via Client Server</div>
             </div>
             <div class="duration">Aug 2022 - Sep 2023</div>
         </div>
-        <div class="project-name">Cloud Design & Migration (RHS Grow)</div>
-        <ul>
-            <li>Directed end-to-end cloud migration strategy from GCP to Azure, defining technical roadmap, risk mitigation, and zero-downtime migration approach for business-critical applications</li>
-            <li>Architected Azure Landing Zones with enterprise governance, security guardrails, and multi-team access controls using Terraform IaC and policy-as-code frameworks</li>
-            <li>Led team of 8+ engineers across cloud, DevOps, and data engineering functions, establishing technical standards and best practices for platform modernization</li>
-            <li>Designed and implemented scalable data pipelines using Python, SQL, and DataOps methodologies processing 5M+ records daily with performance optimization and monitoring</li>
-            <li>Established security architecture including B2C identity management, API Management integration, network segmentation (NSGs, Route Tables, vNets), and compliance controls</li>
-            <li>Built CI/CD pipelines for .NET Core applications and AKS cluster deployments using Azure DevOps and Terraform reducing deployment time by 65%</li>
-            <li>Implemented comprehensive observability with Azure Monitor, Application Insights, Container Insights, and Log Analytics achieving 99.95% uptime SLA</li>
-            <li>Established Hub Services architecture (SonarQube, shared tooling) via Azure Container Instances enabling centralized governance and quality gates across teams</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: GCP to Azure Migration & Platform Modernization</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Led team of 8+ engineers across cloud migration, platform engineering, and data engineering functions</li>
+                <li>Defined migration strategy and roadmap with executive stakeholders, managed $1.5M+ migration budget</li>
+                <li>Drove organizational change management for GCP to Azure transition across 6+ application teams</li>
+                <li>Established governance framework, operational processes, and knowledge transfer programs</li>
+                <li>Managed vendor relationships with Microsoft, conducted contract negotiations for Azure services</li>
+                <li>Led risk management, mitigation planning, and zero-downtime cutover strategy for production workloads</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Discovery & Assessment:</strong> Led comprehensive discovery phase with application dependency mapping, TCO analysis, migration wave planning, and risk assessment workshops</li>
+                <li><strong>Landing Zone Design:</strong> Hands-on architecture of Azure Landing Zones with management groups, subscription strategy, networking (hub-spoke with Azure Firewall), security baselines (Azure Policy, Defender), and governance policies</li>
+                <li><strong>Kubernetes Migration:</strong> Architected and executed GKE to AKS migration with Helm charts, service mesh implementation (Istio), GitOps workflows (ArgoCD), and automated deployment pipelines</li>
+                <li><strong>Data Platform:</strong> Designed and built Azure data pipelines using Data Factory, Databricks, and Synapse processing 5M+ records daily with data quality monitoring and lineage tracking</li>
+                <li><strong>Observability:</strong> Implemented Azure Monitor, Application Insights, Log Analytics with custom KQL queries, workbooks, and intelligent alerting with action groups</li>
+                <li><strong>CI/CD Modernization:</strong> Migrated from Jenkins to Azure DevOps with infrastructure pipelines (Terraform), automated testing (Pester, Terratest), deployment gates, and approval workflows reducing deployment time by 65%</li>
+                <li><strong>Reliability:</strong> Achieved 99.95% uptime post-migration with automated backup/restore (Azure Backup), DR testing, runbook automation, and incident response procedures</li>
+                <li><strong>Consulting & Training:</strong> Conducted architecture workshops, technical training sessions for development teams, and created comprehensive documentation and operational runbooks</li>
+                <li><strong>Hands-on Implementation:</strong> Personally developed Terraform modules, ARM templates, PowerShell scripts, and Azure DevOps pipelines for migration automation</li>
+            </ul>
+        </div>
     </div>
-    
-    <div class="page-break"></div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Head of Platform Engineering - DBaaS</div>
-                <div class="company">Credit Suisse via Synechron (CitiHub)</div>
+                <div class="job-title">Principal Consultant / Sr. Manager - Platform Engineering</div>
+                <div class="company">Credit Suisse via Synechron</div>
             </div>
             <div class="duration">Jan 2021 - May 2022</div>
         </div>
-        <div class="project-name">DBaaS - Database as Service</div>
-        <ul>
-            <li>Directed platform engineering strategy for enterprise DBaaS initiative, defining technical roadmap, governance frameworks, and service delivery models across Azure, AWS, and GCP</li>
-            <li>Architected multi-cloud database platform using Terraform IaC, establishing standardized modules, security guardrails, compliance policies, and cost governance across 50+ database instances</li>
-            <li>Built and led cross-functional team of 6+ platform engineers, establishing technical excellence, code review standards, and knowledge sharing practices</li>
-            <li>Designed self-service catalog with built-in security policies, backup/recovery automation, performance monitoring, and compliance controls reducing provisioning time from weeks to hours</li>
-            <li>Implemented enterprise governance framework including RBAC, network isolation, encryption at rest/transit, audit logging, and regulatory compliance for financial services</li>
-            <li>Established CI/CD pipelines using Azure DevOps automating database deployments, configuration management, and infrastructure updates with zero-downtime strategies</li>
-            <li>Led AKS platform operations including cluster management, workload deployments, Helm chart development, and Kubernetes best practices for containerized database workloads</li>
-            <li>Drove platform adoption across 15+ development teams through training, documentation, and technical enablement reducing database provisioning costs by 40%</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: Multi-Cloud Database-as-a-Service Platform</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Built and led team of 6+ engineers across platform engineering, database administration, and automation functions</li>
+                <li>Defined DBaaS platform strategy and roadmap aligned with enterprise data management goals serving 15+ internal teams</li>
+                <li>Managed platform budget, vendor relationships (AWS, Azure, GCP), and license optimization achieving 40% cost reduction</li>
+                <li>Drove adoption strategy with stakeholder engagement, training programs, and change management across organization</li>
+                <li>Established SLAs, support model, and operational processes for 50+ database instances</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Platform Architecture:</strong> Architected self-service database provisioning platform with automated lifecycle management (provisioning, scaling, backup/restore, patching), monitoring, and cost allocation</li>
+                <li><strong>Multi-Cloud Strategy:</strong> Designed unified control plane for RDS (PostgreSQL, MySQL), Azure SQL, Cloud SQL with consistent security policies, governance, and API-driven automation</li>
+                <li><strong>Automation:</strong> Hands-on development of Terraform modules, Ansible playbooks, and Python automation for database provisioning, scaling, maintenance windows, and self-healing capabilities</li>
+                <li><strong>Observability:</strong> Integrated Prometheus, Grafana, and CloudWatch for database performance monitoring, query analytics, slow query detection, and capacity planning with predictive alerting</li>
+                <li><strong>Security & Compliance:</strong> Implemented RBAC, encryption at rest/transit (TDE, SSL), audit logging, automated compliance reporting, and security scanning</li>
+                <li><strong>Consulting & Adoption:</strong> Led architecture workshops with application teams, created self-service documentation, conducted training sessions, and provided consulting on database design patterns</li>
+                <li><strong>RFP/RFI Participation:</strong> Contributed to technical evaluations for database technologies and cloud provider selection</li>
+                <li><strong>Hands-on Delivery:</strong> Personally wrote infrastructure code, automation scripts, and integration APIs for platform capabilities</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
@@ -779,145 +525,97 @@
             </div>
             <div class="duration">Apr 2019 - Dec 2021</div>
         </div>
-        <div class="project-name">Journey to Cloud (J2C/Monarch)</div>
-        <ul>
-            <li>Led cloud migration strategy and architecture for Journey to Cloud initiative, defining technical roadmap, security frameworks, and governance models for Azure cloud adoption</li>
-            <li>Architected Azure infrastructure using Terraform, Bicep, and ARM templates establishing IaC standards, reusable modules, and multi-environment deployment strategies</li>
-            <li>Directed DevOps transformation across 12+ development teams, establishing CI/CD standards, automation frameworks, and GitOps practices reducing deployment time by 70%</li>
-            <li>Built enterprise CI/CD pipelines for Angular, Java Spring Boot, and Python applications using Jenkins and Azure DevOps with security scanning, automated testing, and compliance gates</li>
-            <li>Initiated and led development of Self-Service Portal enabling teams to provision infrastructure, deploy applications, and manage resources with built-in governance and cost controls</li>
-            <li>Established comprehensive observability and monitoring strategy using ELK stack (Elasticsearch, Logstash, Kibana) and Nagios providing centralized logging and proactive alerting</li>
-            <li>Designed AKS platform architecture including cluster management, Helm chart development, manifest files, and Kubernetes best practices for containerized workloads</li>
-            <li>Mentored engineering teams on Azure cloud services, DevOps practices, Git workflows, and infrastructure automation through regular training sessions and technical enablement</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: Azure Cloud Migration & DevOps Transformation</div>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">👔 Leadership Responsibilities:</strong>
+            <ul>
+                <li>Directed DevOps transformation across 12+ teams, driving cultural change from traditional ops to DevOps practices</li>
+                <li>Defined cloud strategy and migration roadmap for European Bank for Reconstruction and Development</li>
+                <li>Led change management initiatives, established DevOps CoE (Center of Excellence), and mentored architects and engineers</li>
+                <li>Managed stakeholder relationships across IT leadership, application teams, and business units</li>
+                <li>Established governance framework, operational processes, and best practices for cloud adoption</li>
+            </ul>
+            
+            <strong style="color: #065cc2; display: block; margin-top: 8px; margin-bottom: 4px;">🔧 Technical & Consulting Responsibilities:</strong>
+            <ul>
+                <li><strong>Cloud Architecture:</strong> Designed Azure landing zones with networking architecture (hub-spoke, VNet peering), ExpressRoute connectivity for hybrid integration, and Azure AD identity integration</li>
+                <li><strong>Infrastructure as Code:</strong> Hands-on implementation of IaC standards using Terraform, Bicep, and ARM templates with modular design, reusable components, and CI/CD integration</li>
+                <li><strong>DevOps Pipeline:</strong> Built CI/CD pipelines with Azure DevOps, automated testing (unit, integration, security), security scanning (SAST/DAST), and deployment automation reducing deployment time by 70%</li>
+                <li><strong>Kubernetes Platform:</strong> Deployed AKS clusters with monitoring (Azure Monitor), logging (Log Analytics), automated scaling (HPA, cluster autoscaler), and security policies</li>
+                <li><strong>Self-Service Portal:</strong> Architected developer self-service portal for infrastructure provisioning with approval workflows, cost controls, and RBAC integration</li>
+                <li><strong>Observability:</strong> Implemented Azure Monitor, Log Analytics, and Application Insights with custom dashboards, KQL queries, and alerting rules</li>
+                <li><strong>Consulting & Training:</strong> Led architecture workshops, conducted DevOps training sessions, created technical documentation, and provided consulting on cloud-native patterns</li>
+                <li><strong>Hands-on Delivery:</strong> Personally developed Terraform modules, Azure DevOps pipelines, PowerShell scripts, and automation tools</li>
+            </ul>
+        </div>
     </div>
     
     <div class="experience-item">
         <div class="experience-header">
             <div>
-                <div class="job-title">Senior DevOps Architect - Multi-Client Delivery</div>
-                <div class="company">Cigniti-India (Multiple Clients)</div>
+                <div class="job-title">Lead Consultant / Senior DevOps Architect - Multi-Client Delivery</div>
+                <div class="company">Cigniti-India (US/Canada Clients)</div>
             </div>
             <div class="duration">Mar 2017 - Mar 2019</div>
         </div>
-        <div class="project-name">Clients: Fidelis CyberSecurity (US), AeroHive Networks (US), UMUC (US), Teranet (Canada)</div>
-        <ul>
-            <li>Led DevOps transformation strategy for 4+ international clients across cybersecurity, networking, education, and government sectors with focus on automation and cloud adoption</li>
-            <li>Generated $2M+ in revenue by winning back clients through rapid POCs, innovative solutions, and technical excellence demonstrating business impact and client relationship management</li>
-            <li>Architected and executed migration strategy from on-premises TFS to Azure DevOps (VSO) for 10+ projects ensuring zero-downtime transitions and minimal business disruption</li>
-            <li>Designed custom CI/CD solutions tailored to diverse client requirements across multiple tech stacks (Java, .NET, Python, Node.js) with security scanning and automated testing</li>
-            <li>Built Docker-based containerization strategies and deployment automation reducing infrastructure costs by 35% and improving deployment consistency across environments</li>
-            <li>Established observability frameworks using ELK stack with custom Kibana dashboards providing real-time monitoring, logging, and alerting for production systems</li>
-            <li>Configured TFS Build Service infrastructure including build agents, controllers, and distributed build systems for continuous integration at scale</li>
-            <li>Led technical training and enablement programs for client teams on Azure DevOps, Git workflows, CI/CD best practices, and infrastructure automation</li>
-        </ul>
+        
+        <div class="project-section">
+            <div class="project-title">🎯 Project: Multi-Client DevOps & Cloud Modernization</div>
+            <ul>
+                <li><strong>Scope:</strong> Led DevOps transformation and cloud modernization initiatives for 4+ international clients across banking, healthcare, and retail sectors</li>
+                <li><strong>Cloud Migration:</strong> Architected AWS and Azure migration strategies with lift-and-shift and re-platforming approaches</li>
+                <li><strong>CI/CD Modernization:</strong> Migrated TFS to Azure DevOps for 10+ projects with automated build, test, and deployment pipelines</li>
+                <li><strong>Containerization:</strong> Built Docker and Kubernetes strategies reducing infrastructure costs by 35% and improving deployment velocity</li>
+                <li><strong>Monitoring:</strong> Implemented monitoring solutions using Nagios, Splunk, and cloud-native tools for application and infrastructure visibility</li>
+                <li><strong>Consulting & POCs:</strong> Delivered rapid POCs and technical consulting generating $2M+ revenue through successful client engagements</li>
+            </ul>
+        </div>
     </div>
     
-    <div class="page-break"></div>
-    
+    <h2>Additional Experience</h2>
     <div class="experience-item">
-        <div class="experience-header">
-            <div>
-                <div class="job-title">DevOps & Technical Delivery Manager</div>
-                <div class="company">UnitedHealth Group (Optum)</div>
-            </div>
-            <div class="duration">Aug 2013 - Mar 2017</div>
-        </div>
-        <div class="project-name">Intelligent Directory - Health Information Exchange</div>
+        <div class="job-title">DevOps & Technical Delivery Manager</div>
+        <div class="company">UnitedHealth Group (Optum) | 2013-2017</div>
         <ul>
-            <li>Contributed to development of Health Information Exchange (HIE) platform</li>
-            <li>Designed architecture, conducted code reviews, and set up CI/CD tools</li>
-            <li>Led technical delivery and managed cross-functional teams</li>
+            <li>Led DevOps initiatives and technical delivery for healthcare applications with CI/CD automation and infrastructure management</li>
         </ul>
     </div>
     
     <div class="experience-item">
-        <div class="experience-header">
-            <div>
-                <div class="job-title">Frontend Developer</div>
-                <div class="company">CSC, India</div>
-            </div>
-            <div class="duration">Dec 2011 - Aug 2013</div>
-        </div>
-        <div class="project-name">Clients: Sylvan, UMUC</div>
+        <div class="job-title">Frontend Developer</div>
+        <div class="company">CSC, India | 2011-2013</div>
         <ul>
-            <li>Developed responsive frontend interfaces for educational sector clients</li>
-            <li>Ensured cross-browser compatibility and optimized UI performance</li>
+            <li>Developed web applications and user interfaces for enterprise clients</li>
         </ul>
     </div>
     
     <div class="experience-item">
-        <div class="experience-header">
-            <div>
-                <div class="job-title">Lead - Automation</div>
-                <div class="company">Rofous, India</div>
-            </div>
-            <div class="duration">Nov 2010 - Dec 2011</div>
-        </div>
-        <div class="project-name">Client: LinkedIn</div>
+        <div class="job-title">Developer & SDET</div>
+        <div class="company">Various Companies (Rofous, Persistent Systems, Capgemini, Cadsys India) | 2003-2011</div>
         <ul>
-            <li>Led automation testing initiatives for high-traffic social platform features</li>
-            <li>Designed, maintained, and executed automated test scripts to ensure release quality</li>
-        </ul>
-    </div>
-    
-    <div class="experience-item">
-        <div class="experience-header">
-            <div>
-                <div class="job-title">SDET</div>
-                <div class="company">Persistent Systems Pvt Ltd, India</div>
-            </div>
-            <div class="duration">Feb 2010 - Oct 2010</div>
-        </div>
-        <div class="project-name">Client: LabVantage</div>
-        <ul>
-            <li>Managed Quality Assurance processes for Laboratory Information Management Systems (LIMS)</li>
-        </ul>
-    </div>
-    
-    <div class="experience-item">
-        <div class="experience-header">
-            <div>
-                <div class="job-title">Developer & SDET</div>
-                <div class="company">Capgemini, India</div>
-            </div>
-            <div class="duration">Jun 2007 - Jan 2010</div>
-        </div>
-        <div class="project-name">Clients: Morgan Stanley, 21st Century, AIG</div>
-        <ul>
-            <li>Led QA teams for major financial and insurance sector clients</li>
-            <li>Oversaw User Acceptance Testing (UAT) and compliance validation</li>
-        </ul>
-    </div>
-    
-    <div class="experience-item">
-        <div class="experience-header">
-            <div>
-                <div class="job-title">Quality Analyst</div>
-                <div class="company">Cadsys India Pvt Limited</div>
-            </div>
-            <div class="duration">Mar 2003 - Jan 2006</div>
-        </div>
-        <div class="project-name">Client: Apex Covantage</div>
-        <ul>
-            <li>Conducted quality analysis and data validation for engineering projects</li>
-            <li>Maintained strict adherence to quality standards and reporting metrics</li>
+            <li>Software development and test automation across multiple projects and technologies</li>
         </ul>
     </div>
     
     <h2>Education</h2>
-    <div class="education-item">
-        <div class="degree">Bachelor of Technology (B.Tech) - Information Technology</div>
-        <div class="institution">Jawaharlal Nehru Technological University (JNTU), Hyderabad, India</div>
+    <div class="experience-item">
+        <div class="job-title">Bachelor of Technology - Information Technology</div>
+        <div class="company">JNTU, Hyderabad, India</div>
     </div>
     
-    <h2>Key Achievements</h2>
-    <ul>
-        <li>Founded TechSlate Limited, successfully training 100+ students with 50% job placement rate</li>
-        <li>Generated $2M in revenue through rapid POCs and client wins at Cigniti</li>
-        <li>Led successful GCP to Azure migration for Royal Horticultural Society</li>
-        <li>Implemented enterprise-scale DBaaS platform across multiple clouds for Credit Suisse</li>
-        <li>Designed and deployed DevSecOps standards for HSBC's Financial Planning Platform</li>
-    </ul>
+    <h2>Key Achievements & Differentiators</h2>
+    <div class="experience-item">
+        <ul>
+            <li>✅ <strong>AI-Driven Operations:</strong> Successfully integrated AI/ML capabilities into observability platforms for anomaly detection, predictive alerting, and automated remediation</li>
+            <li>✅ <strong>Enterprise Scale:</strong> Delivered platforms serving 2M-10M+ users with 99.9-99.95% uptime SLAs</li>
+            <li>✅ <strong>Landing Zone Expertise:</strong> Designed and implemented enterprise landing zones across AWS and Azure with comprehensive governance</li>
+            <li>✅ <strong>Kubernetes at Scale:</strong> Architected production-grade Kubernetes platforms (EKS/AKS/GKE) with service mesh, GitOps, and automated operations</li>
+            <li>✅ <strong>Cost Optimization:</strong> Achieved 25-40% cost reductions through FinOps practices and AI-driven optimization</li>
+            <li>✅ <strong>Customer Consulting:</strong> Extensive experience in customer-facing engagements, architecture workshops, and RFP/RFI responses</li>
+            <li>✅ <strong>Team Leadership:</strong> Built and mentored teams of 6-15+ engineers across platform, DevOps, and SRE functions</li>
+        </ul>
+    </div>
 </body>
 </html>
