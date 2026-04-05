@@ -20,19 +20,23 @@
             margin: 0 auto;
             padding: 15mm;
             background: #f8f9fa;
+            widows: 3;
+            orphans: 3;
         }
         
         @media print {
             @page {
-                margin: 10mm 15mm;
+                margin: 4mm 6mm;
                 size: A4;
             }
             
             body {
                 background: white;
-                padding: 0;
+                padding: 4mm 6mm;
                 margin: 0;
                 max-width: 100%;
+                font-size: 9pt;
+                line-height: 1.15;
             }
             
             .download-button {
@@ -47,34 +51,95 @@
             .header {
                 box-shadow: none;
                 background: white;
+                margin-bottom: 3px;
+                padding: 6px;
+            }
+            
+            h1 {
+                font-size: 16pt;
+                margin-bottom: 1px;
+            }
+            
+            .title {
+                font-size: 9pt;
+                margin-bottom: 1px;
+            }
+            
+            .contact-info {
+                font-size: 8pt;
             }
             
             .profile-pic {
                 box-shadow: none;
-            }
-            
-            .experience-item {
-                box-shadow: none;
-                background: white;
-            }
-            
-            .skill-category {
-                box-shadow: none;
-                background: white;
+                width: 60px;
+                height: 60px;
+                margin-right: 10px;
             }
             
             .certifications {
                 box-shadow: none;
                 background: white;
+                padding: 3px 4px;
+                margin: 2px 0;
+                font-size: 8.5pt;
             }
             
             .summary {
                 box-shadow: none;
                 background: white;
+                padding: 4px;
+                margin-bottom: 2px;
+                font-size: 9pt;
+                line-height: 1.2;
             }
             
             h2 {
                 page-break-after: avoid;
+                margin-top: 3px;
+                margin-bottom: 2px;
+                font-size: 11pt;
+            }
+            
+            .skills-section {
+                margin-bottom: 2px;
+            }
+            
+            .skill-category {
+                box-shadow: none;
+                background: white;
+                margin-bottom: 2px;
+                padding: 3px;
+                font-size: 8.5pt;
+            }
+            
+            .skill-category strong {
+                margin-bottom: 1px;
+                font-size: 8.5pt;
+            }
+            
+            .skill-category li {
+                font-size: 8pt;
+                margin-bottom: 0px;
+                line-height: 1.15;
+            }
+            
+            .experience-item {
+                box-shadow: none;
+                background: white;
+                margin-bottom: 3px;
+                padding: 4px;
+                page-break-inside: avoid;
+            }
+            
+            .job-title {
+                font-size: 10pt;
+                margin-bottom: 1px;
+            }
+            
+            .experience-item li {
+                font-size: 8pt;
+                margin-bottom: 0.5px;
+                line-height: 1.15;
             }
         }
         
@@ -233,6 +298,8 @@
             border-radius: 6px;
             box-shadow: 0 2px 6px rgba(6, 92, 194, 0.08);
             border-left: 3px solid #065cc2;
+            widows: 2;
+            orphans: 2;
         }
         
         .experience-header {
