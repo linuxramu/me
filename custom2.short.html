@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramu Gurrapu - Platform Engineering & DevOps Leader (Short Profile)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 9.5pt;
+            line-height: 1.35;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 12mm;
+            background: #f8f9fa;
+        }
+        
+        @media print {
+            @page {
+                margin: 8mm 12mm;
+                size: A4;
+            }
+            
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+                font-size: 9pt;
+            }
+            
+            .download-button {
+                display: none !important;
+            }
+            
+            h2 {
+                page-break-after: avoid;
+            }
+        }
+        
+        .download-button {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #065cc2 0%, #0449a0 100%);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(6, 92, 194, 0.3);
+            z-index: 1000;
+            font-size: 9pt;
+        }
+        
+        .header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 6px;
+            padding: 8px;
+            border-bottom: 2px solid #065cc2;
+            background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+            border-radius: 6px;
+        }
+        
+        .profile-pic {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 12px;
+            object-fit: cover;
+            border: 2px solid #065cc2;
+        }
+        
+        h1 {
+            font-size: 18pt;
+            color: #065cc2;
+            margin-bottom: 2px;
+            font-weight: 700;
+        }
+        
+        .title {
+            font-size: 9.5pt;
+            color: #666;
+            margin-bottom: 3px;
+            line-height: 1.2;
+            font-weight: 600;
+        }
+        
+        .contact-info {
+            font-size: 8.5pt;
+            color: #555;
+            line-height: 1.3;
+        }
+        
+        .contact-info span {
+            margin-right: 12px;
+            display: inline-block;
+        }
+        
+        .contact-info a {
+            color: #065cc2;
+            text-decoration: none;
+        }
+        
+        .certifications {
+            background: #f0f7ff;
+            padding: 6px 8px;
+            margin: 6px 0;
+            border-left: 3px solid #065cc2;
+            font-size: 8.5pt;
+            border-radius: 4px;
+            line-height: 1.3;
+        }
+        
+        h2 {
+            font-size: 11pt;
+            color: #065cc2;
+            margin-top: 8px;
+            margin-bottom: 4px;
+            padding-bottom: 1px;
+            border-bottom: 2px solid #065cc2;
+            font-weight: 700;
+        }
+        
+        .summary {
+            font-size: 9.5pt;
+            text-align: justify;
+            margin-bottom: 6px;
+            padding: 8px;
+            background: #ffffff;
+            border-left: 2px solid #065cc2;
+            line-height: 1.35;
+        }
+        
+        .skills-section {
+            margin-bottom: 6px;
+            columns: 2;
+            column-gap: 12px;
+        }
+        
+        .skill-category {
+            margin-bottom: 6px;
+            background: #ffffff;
+            padding: 6px;
+            border-radius: 4px;
+            border-left: 2px solid #065cc2;
+            break-inside: avoid;
+        }
+        
+        .skill-category strong {
+            color: #065cc2;
+            font-size: 9pt;
+            display: block;
+            margin-bottom: 2px;
+        }
+        
+        .skill-category ul {
+            margin-left: 16px;
+            margin-top: 2px;
+        }
+        
+        .skill-category li {
+            font-size: 8.5pt;
+            margin-bottom: 1px;
+            line-height: 1.3;
+        }
+        
+        .experience-item {
+            margin-bottom: 8px;
+            page-break-inside: avoid;
+            background: #ffffff;
+            padding: 8px;
+            border-radius: 4px;
+            border-left: 2px solid #065cc2;
+        }
+        
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 3px;
+        }
+        
+        .job-title {
+            font-weight: 600;
+            font-size: 9.5pt;
+            color: #065cc2;
+            line-height: 1.2;
+        }
+        
+        .company {
+            font-size: 9pt;
+            color: #555;
+            margin-top: 1px;
+        }
+        
+        .duration {
+            font-size: 8.5pt;
+            color: #888;
+            font-style: italic;
+            white-space: nowrap;
+        }
+        
+        .experience-item ul {
+            margin-left: 16px;
+            margin-top: 2px;
+        }
+        
+        .experience-item li {
+            font-size: 8.5pt;
+            margin-bottom: 2px;
+            line-height: 1.3;
+        }
+        
+        strong {
+            color: #065cc2;
+        }
+        
+        .highlight {
+            background: #fff3cd;
+            padding: 0px 2px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <a href="#" class="download-button" onclick="window.print(); return false;">📥 Download PDF</a>
+    
+    <div class="header">
+        <img src="../assets/img/profile/photo1.jpg" alt="Ramu Gurrapu" class="profile-pic">
+        <div class="header-content">
+            <h1>Ramu Gurrapu</h1>
+            <div class="title">Leader, Platform Engineering & Continuous Delivery | Cloud Infrastructure | DevOps & Observability, SRE</div>
+            <div class="contact-info">
+                <span>📧 <a href="mailto:ramuoncloud@gmail.com">ramuoncloud@gmail.com</a></span>
+                <span>📱 +91 9299991020</span>
+                <span>🌐 <a href="https://ramu.gurrapu.org">ramu.gurrapu.org</a></span>
+                <span>💼 <a href="https://linkedin.com/in/ramugurrapu">LinkedIn</a></span>
+            </div>
+        </div>
+    </div>
+    
+    <div class="certifications">
+        <strong>Certifications:</strong> AWS Solutions Architect Professional | Azure Solutions Architect Expert | Google Professional Cloud Architect | Azure Administrator (AZ-104) | HashiCorp Terraform Associate
+    </div>
+    
+    <h2>Professional Summary</h2>
+    <div class="summary">
+        A true leader with excellent technical expertise spanning <strong>23+ years</strong> building world-class platform engineering and continuous delivery systems (2M-10M+ users). Deep expertise across: <span class="highlight">Platform Engineering</span> (infrastructure enabling developers), <span class="highlight">Cloud Infrastructure</span> (multi-cloud operations), <span class="highlight">DevOps & Observability</span> (high-velocity delivery with visibility), <span class="highlight">SRE</span> (resilient systems, failure management). Led teams of 15+ establishing organizational standards and centers of excellence. Architected deployment platforms enabling 50+ teams to release 10-100+ times daily, implemented feature control with instant rollback, designed playbook-driven failure response (60% faster recovery), established production SLOs with automated enforcement. Combines strategic vision with hands-on technical depth—personally architecting systems, writing infrastructure code, solving complex reliability challenges.
+    </div>
+    
+    <h2>Core Technical Expertise</h2>
+    <div class="skills-section">
+        <div class="skill-category">
+            <strong>CI/CD & Release</strong>
+            <ul>
+                <li>Jenkins, GitHub Actions, GitLab CI, Azure DevOps pipelines</li>
+                <li>Progressive rollout (blue-green, canary), instant rollback</li>
+                <li>Automated testing (unit, integration, performance, security)</li>
+                <li>Feature flags, release orchestration</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>Observability & SRE</strong>
+            <ul>
+                <li>Prometheus, Grafana, ELK, Datadog, Azure Monitor</li>
+                <li>SLI/SLO/SLA design, error budget management</li>
+                <li>Distributed tracing (OpenTelemetry), structured logging</li>
+                <li>Intelligent alerting, postmortem-driven improvement</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>Cloud Infrastructure</strong>
+            <ul>
+                <li>AWS, Azure, GCP multi-cloud architecture</li>
+                <li>Landing zones, environment standardization</li>
+                <li>Policy-as-code, security baseline enforcement</li>
+                <li>Disaster recovery, business continuity</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>Kubernetes & Containers</strong>
+            <ul>
+                <li>EKS, AKS, GKE production deployments</li>
+                <li>GitOps automation (ArgoCD, Flux)</li>
+                <li>Service mesh (Istio), security policies</li>
+                <li>Auto-scaling, lifecycle management</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>Infrastructure as Code</strong>
+            <ul>
+                <li>Terraform, Bicep, ARM Templates, CloudFormation</li>
+                <li>Version-controlled, reproducible infrastructure</li>
+                <li>Modular, reusable design patterns</li>
+                <li>Automated compliance validation</li>
+            </ul>
+        </div>
+        
+        <div class="skill-category">
+            <strong>Languages & Automation</strong>
+            <ul>
+                <li>Python, Bash, PowerShell, Go</li>
+                <li>Event-driven automation, self-healing systems</li>
+                <li>Operational tooling, remediation workflows</li>
+                <li>Predictive scaling, FinOps automation</li>
+            </ul>
+        </div>
+    </div>
+    
+    <h2>Professional Experience (Last 5 Roles)</h2>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Role: Senior Director, Platform Engineering & Continuous Delivery</div>
+                <div class="company">Royal Horticultural Society (RHS)</div>
+            </div>
+            <div class="duration">Mar 2025 - Present</div>
+        </div>
+        <ul>
+            <li><strong>Leadership:</strong> Built 15+ engineers across platform, DevOps, SRE; led organizational transformation to DevOps/SRE culture</li>
+            <li><strong>CI/CD Platform:</strong> Architected enterprise CI/CD supporting 50+ teams with multi-stage automated testing, deployment gates</li>
+            <li><strong>Deployment Automation:</strong> Implemented blue-green/canary strategies with automated rollback for zero-downtime releases</li>
+            <li><strong>Feature Flags:</strong> Built platform enabling gradual rollouts, A/B testing, instant kill-switch with real-time observability</li>
+            <li><strong>Observability:</strong> Engineered full stack (Azure Monitor, Prometheus, Grafana, ELK) with intelligent alerting (60% MTTR improvement)</li>
+            <li><strong>SRE Framework:</strong> Established SLI/SLO/error budget framework with chaos testing, achieving 99.95% uptime</li>
+            <li><strong>Infrastructure:</strong> Designed Terraform/Bicep standards ensuring reproducible infrastructure across all environments</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Role: Lead Consultant, DevOps & Site Reliability Engineering</div>
+                <div class="company">HSBC via Mansion House Consulting</div>
+            </div>
+            <div class="duration">Sep 2023 - Feb 2025</div>
+        </div>
+        <ul>
+            <li><strong>Team Leadership:</strong> Built 10+ engineers for financial platform (10M+ customers); drove traditional→continuous integration transformation</li>
+            <li><strong>CI/CD Modernization:</strong> Migrated legacy Jenkins to EKS with dynamic pod provisioning; migrated 100+ Jenkins jobs</li>
+            <li><strong>Deployment Automation:</strong> Advanced pipelines with blue-green/canary, security scanning (Snyk, SonarQube), automated compliance</li>
+            <li><strong>Observability:</strong> Datadog APM, distributed tracing, performance monitoring reducing false positives 40%</li>
+            <li><strong>SRE & Reliability:</strong> SLO-based monitoring, error budgets, chaos engineering; achieved 99.9% uptime with 60% faster cycles</li>
+            <li><strong>Cost Optimization:</strong> 25% infrastructure spend reduction through containerization and deployment efficiency</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Role: Director, Cloud Platform Engineering & Operations</div>
+                <div class="company">Royal Horticultural Society via Client Server</div>
+            </div>
+            <div class="duration">Aug 2022 - Sep 2023</div>
+        </div>
+        <ul>
+            <li><strong>Platform Strategy:</strong> Led 8+ engineers; defined cloud platform ops strategy for 2M+ user platform across 6+ teams</li>
+            <li><strong>Azure Landing Zones:</strong> Hub-spoke topology, centralized governance, policy enforcement, security baselines</li>
+            <li><strong>CI/CD Modernization:</strong> Jenkins→Azure DevOps with multi-stage testing, deployment gates (65% faster deployments)</li>
+            <li><strong>Kubernetes Platform:</strong> AKS with GitOps (ArgoCD), Istio, auto-scaling supporting 50+ teams</li>
+            <li><strong>SRE Implementation:</strong> SLI/SLO/error budget framework, chaos engineering, 99.95% uptime achievement</li>
+            <li><strong>Budget Management:</strong> $1.5M+ operational budget; negotiated Azure contracts; achieved 30% cost reduction</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Role: Director, Platform Operations & Infrastructure Automation</div>
+                <div class="company">Credit Suisse via Synechron</div>
+            </div>
+            <div class="duration">Jan 2021 - May 2022</div>
+        </div>
+        <ul>
+            <li><strong>DBaaS Platform Leadership:</strong> 6+ engineers; database-as-a-service for 15+ internal teams; 50+ production instances</li>
+            <li><strong>Automation:</strong> Terraform-based self-service provisioning (provisioning, scaling, backup/restore, patching)</li>
+            <li><strong>Multi-Cloud Operations:</strong> Unified control plane for RDS, Azure SQL, Cloud SQL with consistent policies</li>
+            <li><strong>Release Automation:</strong> Automated schema promotion, data migrations with validation gates and rollback</li>
+            <li><strong>Observability:</strong> Prometheus/Grafana for performance monitoring, query analytics, capacity planning</li>
+            <li><strong>Cost Leadership:</strong> 40% cost reduction through optimization and resource efficiency</li>
+        </ul>
+    </div>
+    
+    <div class="experience-item">
+        <div class="experience-header">
+            <div>
+                <div class="job-title">Role: Lead Director, Cloud Transformation & DevOps Strategy</div>
+                <div class="company">EBRD via Cigniti-UK</div>
+            </div>
+            <div class="duration">Apr 2019 - Dec 2021</div>
+        </div>
+        <ul>
+            <li><strong>Transformation Leadership:</strong> DevOps transformation across 12+ teams; established DevOps CoE</li>
+            <li><strong>Azure Architecture:</strong> Landing zones with hub-spoke networking, ExpressRoute connectivity, Azure AD integration</li>
+            <li><strong>CI/CD Pipelines:</strong> Azure DevOps supporting 50+ teams with automated testing, deployment gates (70% faster deployments)</li>
+            <li><strong>Kubernetes:</strong> AKS clusters with GitOps automation, monitoring, security policies</li>
+            <li><strong>Self-Service Portal:</strong> Infrastructure provisioning portal with approval workflows, cost controls, RBAC</li>
+            <li><strong>Observability:</strong> Azure Monitor, Log Analytics, custom KQL dashboards, intelligent alerting</li>
+        </ul>
+    </div>
+    
+    <h2>Key Achievements</h2>
+    <div class="experience-item">
+        <ul>
+            <li>✅ <strong>High-Frequency Platforms:</strong> 50+ teams releasing 10-100+ times daily with built-in safety and instant recovery</li>
+            <li>✅ <strong>Feature Control Systems:</strong> Sophisticated feature flags enabling phased rollout and instant kill-switch</li>
+            <li>✅ <strong>Failure Management:</strong> Systematic procedures, playbook documentation (60% faster recovery time)</li>
+            <li>✅ <strong>Production SRE:</strong> SLI/SLO/error budget implementation achieving 99.9-99.95% availability</li>
+            <li>✅ <strong>Multi-Cloud Operations:</strong> AWS, Azure, GCP environments with consistent policies and automation</li>
+            <li>✅ <strong>Cost Optimization:</strong> 25-40% reduction through containerization and deployment efficiency</li>
+            <li>✅ <strong>Team Leadership:</strong> Built, mentored 6-15+ engineers establishing centers of excellence and standards</li>
+            <li>✅ <strong>Enterprise Scale:</strong> Platforms supporting 2M-10M+ users with safe, frequent deployments</li>
+        </ul>
+    </div>
+    
+    <h2>Education & Certifications</h2>
+    <div class="experience-item">
+        <ul style="margin-bottom: 2px;">
+            <li><strong>Bachelor of Technology</strong> in Information Technology - JNTU, Hyderabad, India</li>
+        </ul>
+    </div>
+</body>
+</html>
