@@ -1,27 +1,49 @@
-/* Self-hosted fonts (previously loaded from fonts.googleapis.com).
-   Each family below is a variable font, so one @font-face with a
-   weight range covers every weight the site uses. */
+/* Self-hosted fonts (previously loaded from fonts.googleapis.com). */
 
 @font-face {
   font-family: 'Roboto';
   font-style: normal;
-  font-weight: 300 900;
+  font-weight: 100 900;
   font-display: swap;
   src: url('../fonts/roboto-variable.woff2') format('woff2');
 }
 
 @font-face {
-  font-family: 'Open Sans';
+  font-family: 'Raleway';
   font-style: normal;
-  font-weight: 300 700;
+  font-weight: 100 900;
   font-display: swap;
-  src: url('../fonts/open-sans-variable.woff2') format('woff2');
+  src: url('../fonts/raleway-variable.woff2') format('woff2');
 }
 
 @font-face {
-  font-family: 'Quicksand';
+  font-family: 'Ubuntu';
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 300;
   font-display: swap;
-  src: url('../fonts/quicksand-variable.woff2') format('woff2');
+  src: url('../fonts/ubuntu-300.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/ubuntu-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/ubuntu-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Ubuntu';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/ubuntu-700.woff2') format('woff2');
 }

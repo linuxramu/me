@@ -1,7 +1,7 @@
 /**
-* Template Name: Style
-* Template URL: https://bootstrapmade.com/style-bootstrap-portfolio-template/
-* Updated: Jul 02 2025 with Bootstrap v5.3.7
+* Template Name: MyPage
+* Template URL: https://bootstrapmade.com/mypage-bootstrap-personal-template/
+* Updated: Sep 20 2025 with Bootstrap v5.3.8
 * Author: BootstrapMade.com
 * License: https://bootstrapmade.com/license/
 */
@@ -10,39 +10,24 @@
   "use strict";
 
   /**
-   * Apply .scrolled class to the body as the page is scrolled down
+   * Header toggle
    */
-  function toggleScrolled() {
-    const selectBody = document.querySelector('body');
-    const selectHeader = document.querySelector('#header');
-    if (!selectHeader.classList.contains('scroll-up-sticky') && !selectHeader.classList.contains('sticky-top') && !selectHeader.classList.contains('fixed-top')) return;
-    window.scrollY > 100 ? selectBody.classList.add('scrolled') : selectBody.classList.remove('scrolled');
-  }
+  const headerToggleBtn = document.querySelector('.header-toggle');
 
-  document.addEventListener('scroll', toggleScrolled);
-  window.addEventListener('load', toggleScrolled);
-
-  /**
-   * Mobile nav toggle
-   */
-  const mobileNavToggleBtn = document.querySelector('.mobile-nav-toggle');
-
-  function mobileNavToogle() {
-    document.querySelector('body').classList.toggle('mobile-nav-active');
-    mobileNavToggleBtn.classList.toggle('bi-list');
-    mobileNavToggleBtn.classList.toggle('bi-x');
+  function headerToggle() {
+    document.querySelector('#header').classList.toggle('header-show');
+    headerToggleBtn.classList.toggle('bi-list');
+    headerToggleBtn.classList.toggle('bi-x');
   }
-  if (mobileNavToggleBtn) {
-    mobileNavToggleBtn.addEventListener('click', mobileNavToogle);
-  }
+  headerToggleBtn.addEventListener('click', headerToggle);
 
   /**
    * Hide mobile nav on same-page/hash links
    */
   document.querySelectorAll('#navmenu a').forEach(navmenu => {
     navmenu.addEventListener('click', () => {
-      if (document.querySelector('.mobile-nav-active')) {
-        mobileNavToogle();
+      if (document.querySelector('.header-show')) {
+        headerToggle();
       }
     });
 
@@ -59,6 +44,16 @@
       e.stopImmediatePropagation();
     });
   });
+
+  /**
+   * Preloader
+   */
+  const preloader = document.querySelector('#preloader');
+  if (preloader) {
+    window.addEventListener('load', () => {
+      preloader.remove();
+    });
+  }
 
   /**
    * Scroll top button
@@ -102,22 +97,6 @@
    * Initiate Pure Counter
    */
   new PureCounter();
-
-  /**
-   * Init typed.js
-   */
-  const selectTyped = document.querySelector('.typed');
-  if (selectTyped) {
-    let typed_strings = selectTyped.getAttribute('data-typed-items');
-    typed_strings = typed_strings.split(',');
-    new Typed('.typed', {
-      strings: typed_strings,
-      loop: true,
-      typeSpeed: 100,
-      backSpeed: 50,
-      backDelay: 2000
-    });
-  }
 
   /**
    * Animate the skills items on reveal
@@ -196,15 +175,6 @@
   window.addEventListener("load", initSwiper);
 
   /**
-   * Frequently Asked Questions Toggle
-   */
-  document.querySelectorAll('.faq-item h3, .faq-item .faq-toggle, .faq-item .faq-header').forEach((faqItem) => {
-    faqItem.addEventListener('click', () => {
-      faqItem.parentNode.classList.toggle('faq-active');
-    });
-  });
-
-  /**
    * Correct scrolling position upon page load for URLs containing hash links.
    */
   window.addEventListener('load', function(e) {
@@ -245,77 +215,3 @@
   document.addEventListener('scroll', navmenuScrollspy);
 
 })();
-
-
-/**
- * Contact Form Handler
- */
-document.addEventListener('DOMContentLoaded', function() {
-  const contactForm = document.getElementById('contactForm');
-  
-  if (contactForm) {
-    contactForm.addEventListener('submit', async function(e) {
-      e.preventDefault();
-      
-      const formData = new FormData(contactForm);
-      const loadingDiv = contactForm.querySelector('.loading');
-      const errorDiv = contactForm.querySelector('.error-message');
-      const successDiv = contactForm.querySelector('.sent-message');
-      const submitBtn = contactForm.querySelector('button[type="submit"]');
-      
-      // Check if access key is configured
-      const accessKeyValue = formData.get('access_key');
-      if (accessKeyValue === 'YOUR_ACCESS_KEY_HERE') {
-        errorDiv.textContent = 'Contact form is not configured yet. Please email directly at ramuoncloud@gmail.com';
-        errorDiv.style.display = 'block';
-        return;
-      }
-      
-      // Show loading
-      loadingDiv.style.display = 'block';
-      errorDiv.style.display = 'none';
-      successDiv.style.display = 'none';
-      submitBtn.disabled = true;
-      
-      try {
-        const response = await fetch(contactForm.action, {
-          method: 'POST',
-          body: formData,
-          headers: {
-            'Accept': 'application/json'
-          }
-        });
-        
-        const result = await response.json();
-        
-        // Hide loading
-        loadingDiv.style.display = 'none';
-        
-        if (response.ok && result.success) {
-          // Success - show ONLY success message
-          errorDiv.style.display = 'none';
-          errorDiv.textContent = '';
-          successDiv.style.display = 'block';
-          contactForm.reset();
-          
-          // Hide success message after 5 seconds
-          setTimeout(() => {
-            successDiv.style.display = 'none';
-          }, 5000);
-        } else {
-          // Error - show error message
-          successDiv.style.display = 'none';
-          errorDiv.textContent = 'Something went wrong. Please try again or email directly at ramuoncloud@gmail.com';
-          errorDiv.style.display = 'block';
-        }
-      } catch (error) {
-        loadingDiv.style.display = 'none';
-        successDiv.style.display = 'none';
-        errorDiv.textContent = 'Network error. Please try again or email directly at ramuoncloud@gmail.com';
-        errorDiv.style.display = 'block';
-      } finally {
-        submitBtn.disabled = false;
-      }
-    });
-  }
-});
