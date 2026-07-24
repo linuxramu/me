@@ -91,8 +91,12 @@
       once: true,
       mirror: false
     });
+    // AOS only reveals elements on window's 'load' event by default, which
+    // can hang indefinitely on a slow/blocked resource. Force an immediate
+    // reveal so content never gets stuck at opacity 0.
+    AOS.refresh(true);
   }
-  window.addEventListener('load', aosInit);
+  aosInit();
 
   /**
    * Initiate Pure Counter
